@@ -1,0 +1,207 @@
+{
+ "mois": "2026-04",
+ "source": "Sentinel-2 L2A, ESA Copernicus, via Microsoft Planetary Computer (couleurs naturelles B04, B03, B02)",
+ "etirement": {
+  "bas": 0.0375,
+  "haut": 0.2708,
+  "gamma": 0.85
+ },
+ "numerisees_total": 85,
+ "altitude_numerisees_m": [
+  517.0,
+  1317.5
+ ],
+ "terrain": {
+  "parcelles": [
+   "Z6-0001",
+   "Z6-0002",
+   "Z6-0003",
+   "Z6-0004",
+   "Z6-0005",
+   "Z6-0006",
+   "Z6-0007",
+   "Z6-0008",
+   "Z6-0009",
+   "Z6-0010",
+   "Z6-0011",
+   "Z6-0012",
+   "Z6-0013",
+   "Z6-0014",
+   "Z6-0015"
+  ],
+  "cultures": [
+   "Agrumes",
+   "Blé dur",
+   "Blé tendre",
+   "Jachère",
+   "Luzerne",
+   "Maraîchage",
+   "Maïs",
+   "Olivier",
+   "Orge"
+  ],
+  "emprise_parcelles_m": [
+   2902,
+   3069
+  ],
+  "item": "S2A_MSIL2A_20260427T110651_R137_T29RNQ_20260427T195221",
+  "date": "2026-04-27",
+  "mgrs": "29RNQ",
+  "nuages_scene_pct": 0.081207,
+  "exclus_carre_pct": 0.0,
+  "emprise_utm": [
+   605780,
+   3489860,
+   609380,
+   3493460
+  ],
+  "cote_m": 3600,
+  "fichier": "Livrables/figures/s2_terrain.png"
+ },
+ "numerisees": [
+  {
+   "num_parcelle": "Z6-0091",
+   "superficie_ha": 5.32,
+   "altitude_m": 517.0,
+   "item": "S2A_MSIL2A_20260427T110651_R137_T29SPR_20260427T195221",
+   "date": "2026-04-27",
+   "mgrs": "29SPR",
+   "nuages_scene_pct": 0.000312,
+   "exclus_carre_pct": 0.0,
+   "emprise_utm": [
+    620720,
+    3503790,
+    621920,
+    3504990
+   ],
+   "cote_m": 1200,
+   "fichier": "Livrables/figures/s2_Z6-0091.png"
+  },
+  {
+   "num_parcelle": "Z6-0043",
+   "superficie_ha": 4.25,
+   "altitude_m": 556.6,
+   "item": "S2A_MSIL2A_20260427T110651_R137_T29RNQ_20260427T195221",
+   "date": "2026-04-27",
+   "mgrs": "29RNQ",
+   "nuages_scene_pct": 0.081207,
+   "exclus_carre_pct": 0.0,
+   "emprise_utm": [
+    592370,
+    3488070,
+    593570,
+    3489270
+   ],
+   "cote_m": 1200,
+   "fichier": "Livrables/figures/s2_Z6-0043.png"
+  },
+  {
+   "num_parcelle": "Z6-0087",
+   "superficie_ha": 2.31,
+   "altitude_m": 579.6,
+   "item": "S2A_MSIL2A_20260427T110651_R137_T29RPQ_20260427T195221",
+   "date": "2026-04-27",
+   "mgrs": "29RPQ",
+   "nuages_scene_pct": 0.098895,
+   "exclus_carre_pct": 0.0,
+   "emprise_utm": [
+    618450,
+    3489740,
+    619650,
+    3490940
+   ],
+   "cote_m": 1200,
+   "fichier": "Livrables/figures/s2_Z6-0087.png"
+  },
+  {
+   "num_parcelle": "Z6-0044",
+   "superficie_ha": 3.67,
+   "altitude_m": 605.6,
+   "item": "S2A_MSIL2A_20260427T110651_R137_T29RNQ_20260427T195221",
+   "date": "2026-04-27",
+   "mgrs": "29RNQ",
+   "nuages_scene_pct": 0.081207,
+   "exclus_carre_pct": 0.0,
+   "emprise_utm": [
+    592410,
+    3483770,
+    593610,
+    3484970
+   ],
+   "cote_m": 1200,
+   "fichier": "Livrables/figures/s2_Z6-0044.png"
+  },
+  {
+   "num_parcelle": "Z6-0072",
+   "superficie_ha": 4.4,
+   "altitude_m": 644.5,
+   "item": "S2A_MSIL2A_20260427T110651_R137_T29RPQ_20260427T195221",
+   "date": "2026-04-27",
+   "mgrs": "29RPQ",
+   "nuages_scene_pct": 0.098895,
+   "exclus_carre_pct": 0.0,
+   "emprise_utm": [
+    609650,
+    3482660,
+    610850,
+    3483860
+   ],
+   "cote_m": 1200,
+   "fichier": "Livrables/figures/s2_Z6-0072.png"
+  },
+  {
+   "num_parcelle": "Z6-0050",
+   "superficie_ha": 1.69,
+   "altitude_m": 718.9,
+   "item": "S2A_MSIL2A_20260427T110651_R137_T29RNQ_20260427T195221",
+   "date": "2026-04-27",
+   "mgrs": "29RNQ",
+   "nuages_scene_pct": 0.081207,
+   "exclus_carre_pct": 0.0,
+   "emprise_utm": [
+    603190,
+    3476630,
+    604390,
+    3477830
+   ],
+   "cote_m": 1200,
+   "fichier": "Livrables/figures/s2_Z6-0050.png"
+  },
+  {
+   "num_parcelle": "Z6-0026",
+   "superficie_ha": 4.84,
+   "altitude_m": 781.5,
+   "item": "S2A_MSIL2A_20260427T110651_R137_T29RNQ_20260427T195221",
+   "date": "2026-04-27",
+   "mgrs": "29RNQ",
+   "nuages_scene_pct": 0.081207,
+   "exclus_carre_pct": 0.0,
+   "emprise_utm": [
+    575850,
+    3464630,
+    577050,
+    3465830
+   ],
+   "cote_m": 1200,
+   "fichier": "Livrables/figures/s2_Z6-0026.png"
+  },
+  {
+   "num_parcelle": "Z6-0030",
+   "superficie_ha": 3.28,
+   "altitude_m": 1317.5,
+   "item": "S2A_MSIL2A_20260427T110651_R137_T29RNQ_20260427T195221",
+   "date": "2026-04-27",
+   "mgrs": "29RNQ",
+   "nuages_scene_pct": 0.081207,
+   "exclus_carre_pct": 0.0,
+   "emprise_utm": [
+    590550,
+    3456440,
+    591750,
+    3457640
+   ],
+   "cote_m": 1200,
+   "fichier": "Livrables/figures/s2_Z6-0030.png"
+  }
+ ]
+}

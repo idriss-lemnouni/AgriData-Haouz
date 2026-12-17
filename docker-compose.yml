@@ -1,0 +1,247 @@
+# AgriData Lake Z6 : pile Docker par profils.
+#   socle    : Kafka (3 brokers KRaft), HDFS, TimescaleDB + PostGIS, Valkey, API Flask, outbox, jobs Spark
+#   flux     : spécialisation A, Cassandra + job Spark Structured Streaming + simulateur temps réel
+#   vecteurs : spécialisation D, Qdrant
+# Les profils referentiel (MongoDB, YugabyteDB) et graphe (Neo4j) appartiennent aux spécialisations B et C,
+# non retenues par le groupe 8.
+# Démarrage complet : docker compose --profile socle --profile flux --profile vecteurs up -d
+# Le mot de passe de la base est celui du poste de développement ; le surcharger avec AGRI_DB_PASSWORD.
+name: agridata-z6
+
+x-kafka: &kafka
+  image: apache/kafka:3.9.0
+  profiles: [socle]
+  restart: unless-stopped
+  # Docker Desktop n'accorde ici qu'une seconde d'arrêt (StopTimeout = 1) : le broker était tué avant la fin de son
+  # arrêt contrôlé, puis relisait tous ses journaux au redémarrage (68 journaux en 31 s le 9 décembre).
+  stop_grace_period: 30s
+  environment: &kafka-env
+    CLUSTER_ID: MkU3OEVBNTcwNTJENDM2Qk
+    KAFKA_PROCESS_ROLES: broker,controller
+    KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka1:29093,2@kafka2:29093,3@kafka3:29093
+    KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:29093
+    KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+    KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: PLAINTEXT:PLAINTEXT,CONTROLLER:PLAINTEXT
+    KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
+    KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 3
+    KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 3
+    KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 2
+    KAFKA_DEFAULT_REPLICATION_FACTOR: 3
+    KAFKA_MIN_INSYNC_REPLICAS: 2
+    KAFKA_AUTO_CREATE_TOPICS_ENABLE: "false"
+    KAFKA_LOG_DIRS: /var/lib/kafka/data
+    KAFKA_HEAP_OPTS: -Xms256m -Xmx512m
+    # Quorum KRaft sur disque lent. Le 9 décembre, la VM Docker reposait sur un disque dur de 5 400 tr/min :
+    # une écriture synchronisée de l'état du quorum y prenait 0,9 s en médiane et jusqu'à 5,4 s. Avec les délais
+    # par défaut (élection 1 s, lecture du leader 2 s, enregistrement NoOp toutes les 500 ms), le quorum perdait
+    # son leader en boucle et la création d'un topic échouait. Contrepartie : un broker tué sans arrêt propre n'est
+    # écarté qu'au bout de 18 s (9 s par défaut), un leader du quorum tué au bout de 20 s ; l'arrêt propre (docker
+    # compose stop) transfère ses leaders sans attendre ces délais.
+    KAFKA_CONTROLLER_QUORUM_ELECTION_TIMEOUT_MS: 10000
+    KAFKA_CONTROLLER_QUORUM_FETCH_TIMEOUT_MS: 20000
+    KAFKA_CONTROLLER_QUORUM_ELECTION_BACKOFF_MAX_MS: 3000
+    KAFKA_CONTROLLER_QUORUM_REQUEST_TIMEOUT_MS: 10000
+    KAFKA_METADATA_MAX_IDLE_INTERVAL_MS: 5000
+    KAFKA_BROKER_SESSION_TIMEOUT_MS: 18000
+
+# Une seule image d'exécution, construite par le service web (build) et reprise telle quelle par jobs,
+# flux, simulateur et outbox : cinq constructions parallèles du même nom d'image entreraient en conflit.
+x-runtime: &runtime
+  image: agridata-z6-runtime
+  environment: &runtime-env
+    TZ: UTC
+    KAFKA_BOOTSTRAP: kafka1:9092,kafka2:9092,kafka3:9092
+    TIMESCALE_DSN: postgresql://agri:${AGRI_DB_PASSWORD:-agri_dev}@timescale:5432/agri
+    VALKEY_URL: redis://valkey:6379/0
+    HDFS_ROOT: hdfs://namenode:8020/agri
+    WEBHDFS_URL: http://namenode:9870/webhdfs/v1
+    CASSANDRA_HOST: cassandra
+    QDRANT_URL: http://qdrant:6333
+    IVY_DIR: /projet/data/ivy
+    CHECKPOINTS: /projet/data/checkpoints
+    SPARK_DRIVER_MEMORY: 3g
+    # Client HDFS de Spark : même configuration que le NameNode (dfs.replication = 1 sur un seul DataNode).
+    # Sans elle, Spark écrit en réplication 3 par défaut et chaque bloc reste sous-répliqué.
+    HADOOP_CONF_DIR: /projet/infra/hadoop
+    GEE_PROJECT: ${GEE_PROJECT:-}
+  volumes:
+    - ./data:/projet/data
+    - ./application/data:/projet/application/data
+    - ./infra/core-site.xml:/projet/infra/hadoop/core-site.xml:ro
+    - ./infra/hdfs-site.xml:/projet/infra/hadoop/hdfs-site.xml:ro
+
+services:
+  kafka1:
+    <<: *kafka
+    environment:
+      <<: *kafka-env
+      KAFKA_NODE_ID: 1
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka1:9092
+    volumes: [kafka1:/var/lib/kafka/data]
+  kafka2:
+    <<: *kafka
+    environment:
+      <<: *kafka-env
+      KAFKA_NODE_ID: 2
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka2:9092
+    volumes: [kafka2:/var/lib/kafka/data]
+  kafka3:
+    <<: *kafka
+    environment:
+      <<: *kafka-env
+      KAFKA_NODE_ID: 3
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka3:9092
+    volumes: [kafka3:/var/lib/kafka/data]
+  kafka-init:
+    image: apache/kafka:3.9.0
+    profiles: [socle]
+    depends_on: [kafka1, kafka2, kafka3]
+    entrypoint: [bash, /infra/topics.sh]
+    volumes: [./infra:/infra:ro]
+    restart: "no"
+
+  namenode:
+    image: apache/hadoop:3.4.2
+    profiles: [socle]
+    hostname: namenode
+    user: "0"
+    environment:
+      HADOOP_CONF_DIR: /config
+    entrypoint: [bash, -ec, 'test -d /data/name/current || hdfs namenode -format -nonInteractive; exec hdfs namenode']
+    ports: ["127.0.0.1:9870:9870"]
+    volumes:
+      - namenode:/data/name
+      - ./infra/core-site.xml:/config/core-site.xml:ro
+      - ./infra/hdfs-site.xml:/config/hdfs-site.xml:ro
+      - ./infra/hdfs.sh:/imports/hdfs.sh:ro
+      - ./data:/imports/data:ro
+  datanode:
+    image: apache/hadoop:3.4.2
+    profiles: [socle]
+    hostname: datanode
+    user: "0"
+    environment:
+      HADOOP_CONF_DIR: /config
+    entrypoint: [bash, -ec, 'exec hdfs datanode']
+    depends_on: [namenode]
+    volumes:
+      - datanode:/data/data
+      - ./infra/core-site.xml:/config/core-site.xml:ro
+      - ./infra/hdfs-site.xml:/config/hdfs-site.xml:ro
+
+  timescale:
+    build: infra/timescale
+    image: agridata-z6-timescale
+    profiles: [socle]
+    command: [postgres, -c, shared_preload_libraries=timescaledb, -c, timescaledb.telemetry_level=off]
+    environment:
+      POSTGRES_USER: agri
+      POSTGRES_PASSWORD: ${AGRI_DB_PASSWORD:-agri_dev}
+      POSTGRES_DB: agri
+      TZ: UTC
+      PGTZ: UTC
+    volumes:
+      - timescale:/var/lib/postgresql/data
+      - ./infra/timescale.sql:/docker-entrypoint-initdb.d/20-agri.sql:ro
+    healthcheck:
+      test: [CMD-SHELL, pg_isready -U agri -d agri]
+      interval: 5s
+      retries: 30
+  valkey:
+    image: valkey/valkey:8-alpine
+    profiles: [socle]
+    command: [valkey-server, --appendonly, "yes"]
+    volumes: [valkey:/data]
+
+  web:
+    <<: *runtime
+    build: .
+    profiles: [socle]
+    ports: ["127.0.0.1:5000:5000"]
+    restart: unless-stopped
+    depends_on:
+      timescale:
+        condition: service_healthy
+      valkey:
+        condition: service_started
+  outbox:
+    <<: *runtime
+    profiles: [socle]
+    command: [python, scripts/outbox.py]
+    restart: on-failure
+    depends_on:
+      kafka-init:
+        condition: service_completed_successfully
+  jobs:
+    <<: *runtime
+    profiles: [socle]
+    command: ["true"]
+
+  cassandra:
+    image: cassandra:5.0
+    profiles: [flux]
+    environment:
+      MAX_HEAP_SIZE: 1024M
+      HEAP_NEWSIZE: 256M
+      CASSANDRA_DC: dc1
+      CASSANDRA_ENDPOINT_SNITCH: GossipingPropertyFileSnitch
+    volumes: [cassandra:/var/lib/cassandra]
+    healthcheck:
+      test: [CMD-SHELL, "cqlsh -e 'DESCRIBE KEYSPACES' >/dev/null 2>&1"]
+      interval: 10s
+      retries: 30
+      start_period: 40s
+  cassandra-init:
+    image: cassandra:5.0
+    profiles: [flux]
+    depends_on:
+      cassandra:
+        condition: service_healthy
+    # Délai de requête de 120 s : sous la charge du démarrage, le CREATE TABLE dépassait les 10 s par défaut de cqlsh
+    # (OperationTimedOut le 10 décembre). Les instructions sont en IF NOT EXISTS : relancer le service est sans risque.
+    entrypoint: [cqlsh, cassandra, --request-timeout=120, -f, /infra/cassandra.cql]
+    volumes: [./infra:/infra:ro]
+    restart: "no"
+  flux:
+    <<: *runtime
+    profiles: [flux]
+    # earliest au premier démarrage seulement (sans point de reprise) : le rejeu et l'historique déjà
+    # présents dans capteurs.mesures sont traités ; ensuite, Spark repart de son point de reprise.
+    command: [python, scripts/flux.py, --offset, earliest]
+    restart: on-failure
+    environment:
+      <<: *runtime-env
+      SPARK_DRIVER_MEMORY: 2g
+    depends_on:
+      kafka-init:
+        condition: service_completed_successfully
+      cassandra-init:
+        condition: service_completed_successfully
+      timescale:
+        condition: service_healthy
+  simulateur:
+    <<: *runtime
+    profiles: [flux]
+    command: [python, scripts/simulateur.py, direct]
+    restart: on-failure
+    depends_on:
+      kafka-init:
+        condition: service_completed_successfully
+
+  qdrant:
+    image: qdrant/qdrant:v1.15.5
+    profiles: [vecteurs]
+    volumes: [qdrant:/qdrant/storage]
+
+# Volumes de la pile des parcelles finales (10 décembre), nommés à part : la pile repart de stores vides et
+# les volumes agridata-z6_* de la pile précédente restent intacts sur le poste (docker volume ls).
+volumes:
+  kafka1: {name: agridata-z6-finales_kafka1}
+  kafka2: {name: agridata-z6-finales_kafka2}
+  kafka3: {name: agridata-z6-finales_kafka3}
+  namenode: {name: agridata-z6-finales_namenode}
+  datanode: {name: agridata-z6-finales_datanode}
+  timescale: {name: agridata-z6-finales_timescale}
+  valkey: {name: agridata-z6-finales_valkey}
+  cassandra: {name: agridata-z6-finales_cassandra}
+  qdrant: {name: agridata-z6-finales_qdrant}

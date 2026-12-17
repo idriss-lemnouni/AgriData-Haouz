@@ -1,0 +1,235 @@
+{
+ "mesure_le": "2026-12-10T07:27:58+00:00",
+ "disques": {
+  "kafka": {
+   "capteurs.mesures": {
+    "octets": 3486540291,
+    "par_broker": {
+     "1": 1162180097,
+     "2": 1162180097,
+     "3": 1162180097
+    },
+    "replicas": 18
+   },
+   "alertes": {
+    "octets": 3048276,
+    "par_broker": {
+     "1": 1016092,
+     "2": 1016092,
+     "3": 1016092
+    },
+    "replicas": 18
+   },
+   "parcelles.evenements": {
+    "octets": 0,
+    "par_broker": {
+     "1": 0,
+     "2": 0,
+     "3": 0
+    },
+    "replicas": 18
+   }
+  },
+  "cassandra": {
+   "espace_vivant": 225556281,
+   "espace_total": 225556281,
+   "sstables": 2,
+   "ratio_compression": 0.28053,
+   "partitions_estimees": 3751,
+   "ecritures_locales": 277422,
+   "partition_max_octets": 263210,
+   "partition_moyenne_octets": 249201
+  },
+  "timescale": {
+   "variogrammes": 1933312,
+   "capteurs_5min": 208453632,
+   "meteo_horaire": 21618688,
+   "indices_parcelle": 16171008,
+   "base": 283909143
+  },
+  "hdfs": {
+   "bronze/lst": {
+    "repertoires": 1,
+    "fichiers": 362,
+    "octets": 39329116,
+    "occupe": 39329116
+   },
+   "bronze/viirs": {
+    "repertoires": 1,
+    "fichiers": 244,
+    "octets": 26809093,
+    "occupe": 26809093
+   },
+   "bronze/ndvi": {
+    "repertoires": 1,
+    "fichiers": 95,
+    "octets": 126576025,
+    "occupe": 126576025
+   },
+   "bronze/era5": {
+    "repertoires": 1,
+    "fichiers": 8,
+    "octets": 11341508,
+    "occupe": 11341508
+   },
+   "silver": {
+    "repertoires": 211,
+    "fichiers": 192,
+    "octets": 230444419,
+    "occupe": 230444419
+   },
+   "gold": {
+    "repertoires": 533,
+    "fichiers": 1699,
+    "octets": 64115905,
+    "occupe": 64115905
+   }
+  }
+ },
+ "memoire": {
+  "flux": {
+   "utilise": "1.993GiB",
+   "octets": 2139967455,
+   "cpu": "2.42%"
+  },
+  "simulateur": {
+   "utilise": "16.72MiB",
+   "octets": 17532191,
+   "cpu": "6.77%"
+  },
+  "qdrant": {
+   "utilise": "49.17MiB",
+   "octets": 51558482,
+   "cpu": "0.17%"
+  },
+  "cassandra": {
+   "utilise": "1.734GiB",
+   "octets": 1861868323,
+   "cpu": "13.43%"
+  },
+  "datanode": {
+   "utilise": "266.6MiB",
+   "octets": 279550362,
+   "cpu": "0.18%"
+  },
+  "outbox": {
+   "utilise": "3.043MiB",
+   "octets": 3190817,
+   "cpu": "0.05%"
+  },
+  "web": {
+   "utilise": "372.5MiB",
+   "octets": 390594560,
+   "cpu": "0.14%"
+  },
+  "namenode": {
+   "utilise": "309.6MiB",
+   "octets": 324639130,
+   "cpu": "0.72%"
+  },
+  "kafka3": {
+   "utilise": "326.3MiB",
+   "octets": 342150349,
+   "cpu": "2.33%"
+  },
+  "kafka1": {
+   "utilise": "343.6MiB",
+   "octets": 360290714,
+   "cpu": "1.98%"
+  },
+  "kafka2": {
+   "utilise": "288.2MiB",
+   "octets": 302199603,
+   "cpu": "2.11%"
+  },
+  "timescale": {
+   "utilise": "177.3MiB",
+   "octets": 185912525,
+   "cpu": "0.14%"
+  },
+  "valkey": {
+   "utilise": "10.12MiB",
+   "octets": 10611589,
+   "cpu": "0.21%"
+  }
+ },
+ "routes": {
+  "F1 /": {
+   "statut": 200,
+   "octets": 8185,
+   "mediane_ms": 2.3,
+   "p95_ms": 26.1,
+   "repetitions": 20
+  },
+  "F1 /api/parcelles": {
+   "statut": 200,
+   "octets": 53755,
+   "mediane_ms": 20.4,
+   "p95_ms": 38.0,
+   "repetitions": 20
+  },
+  "F8 /api/capteurs/<num>": {
+   "statut": 200,
+   "octets": 117119,
+   "mediane_ms": 85.4,
+   "p95_ms": 132.4,
+   "repetitions": 20
+  },
+  "F8 /api/capteurs/<num>/brut": {
+   "statut": 200,
+   "octets": 96456,
+   "mediane_ms": 33.1,
+   "p95_ms": 55.0,
+   "repetitions": 20
+  },
+  "F8 /api/alertes": {
+   "statut": 200,
+   "octets": 24219,
+   "mediane_ms": 4.0,
+   "p95_ms": 26.5,
+   "repetitions": 20
+  },
+  "F9 /api/series/<num>": {
+   "statut": 200,
+   "octets": 97971,
+   "mediane_ms": 125.4,
+   "p95_ms": 154.6,
+   "repetitions": 20
+  },
+  "F10 /api/similaires/<num>": {
+   "statut": 200,
+   "octets": 1100,
+   "mediane_ms": 15.2,
+   "p95_ms": 83.1,
+   "repetitions": 20
+  },
+  "F10 /api/suspectes": {
+   "statut": 200,
+   "octets": 20583,
+   "mediane_ms": 4.8,
+   "p95_ms": 25.4,
+   "repetitions": 20
+  },
+  "F12 /api/krigeage/Z6": {
+   "statut": 200,
+   "octets": 43312,
+   "mediane_ms": 43.5,
+   "p95_ms": 58.7,
+   "repetitions": 20
+  },
+  "F12 /api/krigeage/Z6/2026-10": {
+   "statut": 200,
+   "octets": 4817,
+   "mediane_ms": 25.9,
+   "p95_ms": 31.7,
+   "repetitions": 20
+  },
+  "M8 /api/proximite": {
+   "statut": 200,
+   "octets": 511,
+   "mediane_ms": 2.7,
+   "p95_ms": 23.3,
+   "repetitions": 20
+  }
+ }
+}

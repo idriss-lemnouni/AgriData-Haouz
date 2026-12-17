@@ -1,0 +1,21 @@
+# Dépendances Python de l'image d'exécution (Python 3.11).
+# PySpark n'est pas installé par pip : le Dockerfile reprend Spark 3.5.6 (python/ et py4j) de apache/spark.
+Flask>=3.1,<4
+gunicorn>=23,<26
+requests>=2.32,<3
+numpy>=1.26,<2; python_version < "3.12"
+numpy>=2.0,<3; python_version >= "3.12"
+pandas>=2.2,<3
+pyarrow>=14,<20
+scipy>=1.13,<2
+shapely>=2.0,<3
+pyproj>=3.6,<4
+rasterio>=1.4,<2
+matplotlib>=3.8,<4
+Pillow>=10,<13
+openpyxl>=3.1,<4
+earthengine-api>=1.0,<2
+psycopg2-binary>=2.9,<3
+redis>=5,<9
+confluent-kafka>=2.8,<3
+cassandra-driver>=3.29,<4

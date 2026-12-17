@@ -1,0 +1,47 @@
+{
+ "messages": 17293964,
+ "rejets_schema": 0,
+ "duree_s": 571.3,
+ "doublon": {
+  "injectes": 17216,
+  "detectes": 17216,
+  "communs": 17216,
+  "precision": 1.0,
+  "rappel": 1.0
+ },
+ "retard": {
+  "injectes": 34500,
+  "detectes": 34499,
+  "communs": 34498,
+  "precision": 1.0,
+  "rappel": 0.9999
+ },
+ "retard_long": {
+  "injectes": 5273,
+  "detectes": 5272,
+  "communs": 5272,
+  "precision": 1.0,
+  "rappel": 0.9998
+ },
+ "hors_plage": {
+  "injectes": 5268,
+  "detectes": 5268,
+  "communs": 5268,
+  "precision": 1.0,
+  "rappel": 1.0
+ },
+ "pic": {
+  "injectes": 2662,
+  "detectes": 2662,
+  "communs": 2662,
+  "precision": 1.0,
+  "rappel": 1.0
+ },
+ "panne": {
+  "injectees": 29,
+  "detectees": 29,
+  "retrouvees": 29,
+  "rappel": 1.0,
+  "precision": 1.0
+ }
+}

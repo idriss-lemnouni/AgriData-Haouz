@@ -1,0 +1,108 @@
+{
+  "zone": {
+    "surface_km2": 6006.6663418218395,
+    "nom": "Province d’Al Haouz",
+    "source": "FAO GAUL 2025 niveau 2"
+  },
+  "clark_evans_100": {
+    "n": 100,
+    "distance_moyenne_ppv_m": 2294.9088623739303,
+    "distance_attendue_m": 3875.134301486156,
+    "R": 0.5922140199099185,
+    "z": -7.801231636250412
+  },
+  "clark_evans_85": {
+    "n": 85,
+    "distance_moyenne_ppv_m": 2634.299686306474,
+    "distance_attendue_m": 4203.173290650851,
+    "R": 0.6267406799919398,
+    "z": -6.583411568168854
+  },
+  "secteurs_couverts": 17,
+  "secteurs_couverts_nouvelles": 17,
+  "parcelles_par_secteur": {
+    "2-6": {
+      "initiales": 0,
+      "nouvelles": 4
+    },
+    "3-5": {
+      "initiales": 0,
+      "nouvelles": 1
+    },
+    "3-6": {
+      "initiales": 0,
+      "nouvelles": 9
+    },
+    "4-5": {
+      "initiales": 0,
+      "nouvelles": 1
+    },
+    "4-6": {
+      "initiales": 0,
+      "nouvelles": 2
+    },
+    "4-7": {
+      "initiales": 0,
+      "nouvelles": 1
+    },
+    "4-8": {
+      "initiales": 0,
+      "nouvelles": 11
+    },
+    "5-7": {
+      "initiales": 0,
+      "nouvelles": 6
+    },
+    "5-8": {
+      "initiales": 0,
+      "nouvelles": 14
+    },
+    "5-9": {
+      "initiales": 10,
+      "nouvelles": 1
+    },
+    "6-7": {
+      "initiales": 0,
+      "nouvelles": 3
+    },
+    "6-8": {
+      "initiales": 0,
+      "nouvelles": 12
+    },
+    "6-9": {
+      "initiales": 5,
+      "nouvelles": 8
+    },
+    "6-10": {
+      "initiales": 0,
+      "nouvelles": 4
+    },
+    "7-9": {
+      "initiales": 0,
+      "nouvelles": 2
+    },
+    "7-10": {
+      "initiales": 0,
+      "nouvelles": 5
+    },
+    "8-9": {
+      "initiales": 0,
+      "nouvelles": 1
+    }
+  },
+  "distance_min_m": 201.91489045038026,
+  "distance_max_m": 84124.0544679514,
+  "distance_min_nouvelles_m": 1507.1910769213343,
+  "surfaces_nouvelles_ha": {
+    "min": 0.7860937862887905,
+    "mediane": 2.936021230986384,
+    "moyenne": 3.787710011310909,
+    "max": 15.261656829211914,
+    "moins_de_0_5": 0
+  },
+  "surfaces_100_ha": {
+    "min": 0.7860937862887905,
+    "mediane": 3.2250000073763077,
+    "max": 15.261656829211914
+  }
+}

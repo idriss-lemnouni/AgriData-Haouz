@@ -1,0 +1,34 @@
+{
+  "verifie_le": "2026-12-10T07:28:43+00:00",
+  "f5_outbox": true,
+  "parcelles": 100,
+  "hors_province": 0,
+  "f8_statut": 200,
+  "cartes": 11,
+  "composites": 362,
+  "temps_routes_ms": {
+    "/": 21.84,
+    "/api/parcelles": 740.48,
+    "/haouz": 2.91,
+    "/api/krigeage/Z6": 2.23,
+    "/api/krigeage/Z6/2026-10": 0.4,
+    "/api/series/Z6-0002": 281.78,
+    "/ndvi?num=Z6-0002": 2.09,
+    "/static/geostat/zone_z6.geojson": 204.0
+  },
+  "composites_cartes": 41,
+  "annees_modis": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+  ],
+  "evenements_simules": 3604,
+  "simulation_ms": 373.53,
+  "doublons": 4,
+  "aberrants": 1
+}

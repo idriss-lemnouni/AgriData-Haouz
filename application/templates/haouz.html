@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Observatoire Z6, province d’Al Haouz</title>
+    <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='img/favicon.svg') }}">
+    <link rel="preload" href="{{ url_for('static', filename='fonts/barlow-latin-400-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="{{ url_for('static', filename='fonts/barlow-semi-condensed-latin-600-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="{{ url_for('static', filename='vendor/leaflet.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/haouz.css') }}">
+    <script src="{{ url_for('static', filename='vendor/leaflet.js') }}" defer></script>
+    <script src="{{ url_for('static', filename='js/haouz.js') }}" defer></script>
+</head>
+<body>
+    <a class="evitement" href="#panneau">Aller au panneau de la parcelle</a>
+
+    <header id="barre">
+        <a class="cartouche" href="/haouz" aria-label="Observatoire de la zone Z6, accueil">
+            <img src="{{ url_for('static', filename='img/situation.svg') }}" alt="" width="34" height="37">
+            <span>
+                <strong>Observatoire Z6</strong>
+                <small>Province d’Al Haouz, 100 parcelles suivies</small>
+            </span>
+        </a>
+        <p id="etat-flux" class="etat" role="status" data-etat="attente">Flux d’alertes : connexion…</p>
+        <nav class="navigation" aria-label="Applications">
+            <a href="/">Parcelles et géostatistique <span class="code">F1 à F7</span></a>
+            <a href="/haouz" aria-current="page">Observatoire <span class="code">F8 à F12</span></a>
+        </nav>
+    </header>
+
+    <main id="cadre-carte" aria-label="Carte de la zone Z6">
+        <div id="carte" tabindex="0" aria-label="Carte de la zone Z6 : parcelles, carte krigée du mois et alertes"></div>
+
+        <section id="f12" aria-labelledby="titre-f12">
+            <div class="f12-tete">
+                <h2 id="titre-f12">Température de surface, mois par mois <span class="code">F12</span></h2>
+                <strong id="date-carte" class="date-carte" aria-live="polite">—</strong>
+            </div>
+
+            <div class="ruban-mois">
+                <button id="lecture" type="button" class="lecture-bouton" aria-pressed="false" disabled>Lire</button>
+                <div class="ruban" id="ruban">
+                    <div id="bandes" class="bandes" aria-hidden="true"></div>
+                    <input id="mois" type="range" min="0" max="0" value="0" step="1" aria-label="Mois de la carte krigée" disabled>
+                    <div id="annees" class="annees" aria-hidden="true"></div>
+                </div>
+            </div>
+            <p class="ruban-note">Chaque bande est un mois, de janvier 2019 à octobre 2026, teintée par la température moyenne de sa carte krigée.</p>
+
+            <div class="legende">
+                <span id="vmin" class="valeur">—</span>
+                <span id="degrade" class="degrade" aria-hidden="true"></span>
+                <span id="vmax" class="valeur">—</span>
+                <span class="discret">LST diurne, échelle propre au mois</span>
+                <span id="etat-contexte" class="discret"></span>
+                <span class="liens-carte"><a id="lien-tif" hidden>GeoTIFF du mois</a><a id="lien-incertitude" hidden>Écart-type de krigeage</a></span>
+            </div>
+
+            <dl id="parametres" class="parametres" aria-live="polite">Lecture du manifeste des cartes…</dl>
+            <div id="portees" class="portees"></div>
+
+            <details id="variantes">
+                <summary>Les 12 variogrammes du mois et la règle de choix <span class="code">M4</span></summary>
+                <p id="regle" class="discret"></p>
+                <p id="meilleur" class="discret"></p>
+                <div id="table-variantes"></div>
+                <p id="source-parametres" class="source"></p>
+                <p id="source-images" class="source"></p>
+            </details>
+        </section>
+    </main>
+
+    <aside id="panneau" aria-label="Parcelle, profils et alertes" tabindex="-1">
+        <section class="bloc" aria-labelledby="titre-parcelle">
+            <h2 id="titre-parcelle">Parcelle</h2>
+            <select id="parcelle" aria-label="Parcelle à afficher"><option value="">Choisir une parcelle…</option></select>
+            <p id="fiche" class="fiche"></p>
+            <p id="alerte-parcelle" class="alerte" role="status" hidden></p>
+            <div id="onglets" class="onglets" role="tablist" aria-label="Données de la parcelle">
+                <button type="button" role="tab" id="onglet-capteurs" aria-controls="vue-capteurs" aria-selected="true">Capteurs en direct <span class="code">F8</span></button>
+                <button type="button" role="tab" id="onglet-series" aria-controls="vue-series" aria-selected="false" tabindex="-1">NDVI et LST depuis 2019 <span class="code">F9</span></button>
+            </div>
+            <div id="vue-capteurs" class="vue" role="tabpanel" aria-labelledby="onglet-capteurs" tabindex="0"></div>
+            <div id="vue-series" class="vue" role="tabpanel" aria-labelledby="onglet-series" tabindex="0" hidden></div>
+        </section>
+
+        <section class="bloc" aria-labelledby="titre-f10">
+            <h2 id="titre-f10">Parcelles au profil de végétation semblable <span class="code">F10</span></h2>
+            <div class="ligne">
+                <label for="campagne">Campagne</label>
+                <select id="campagne"></select>
+                <button id="similaires" type="button" class="principal">Chercher les 10 plus proches</button>
+            </div>
+            <p id="etat-voisins" class="discret" role="status"></p>
+            <ol id="voisins" class="liste"></ol>
+            <label class="case"><input type="checkbox" id="case-suspectes"> Montrer les parcelles dont la culture déclarée paraît douteuse</label>
+            <div id="suspectes" class="suspectes" aria-live="polite"></div>
+        </section>
+
+        <section class="bloc" aria-labelledby="titre-alertes">
+            <div class="entete">
+                <h2 id="titre-alertes">Alertes du flux</h2>
+                <button id="effacer-alertes" type="button">Retirer les couleurs de la carte</button>
+            </div>
+            <ul class="types" aria-label="Couleurs des alertes sur la carte">
+                <li data-type="gel"><b>Gel</b> deux heures sous 0 °C</li>
+                <li data-type="stress_hydrique"><b>Stress hydrique</b> humidité du sol sous le seuil de la culture</li>
+                <li data-type="capteur_muet"><b>Capteur muet</b> 30 minutes sans mesure</li>
+            </ul>
+            <ol id="alertes" class="liste alertes"></ol>
+            <p class="vide discret">Aucune alerte reçue depuis l’ouverture de la page.</p>
+        </section>
+    </aside>
+
+    <footer id="pied">
+        <h2 class="visuellement-masque">Sources</h2>
+        <ul>
+            <li>LST : MODIS MOD11A2.061 et VIIRS VNP21A2.002, NASA LP DAAC</li>
+            <li>NDVI : Copernicus Sentinel-2 L2A</li>
+            <li>Météo : ERA5-Land, Copernicus C3S</li>
+            <li>Limite de la province : FAO GAUL 2025</li>
+            <li>Fonds de carte : Esri</li>
+        </ul>
+    </footer>
+</body>
+</html>

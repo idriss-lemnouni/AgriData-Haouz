@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="pays" viewBox="0 0 20 20"><path d="M3 7V3h4M13 3h4v4M17 13v4h-4M7 17H3v-4"/></symbol>
+  <symbol id="zone" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7"/><path d="M10 8v4M8 10h4"/></symbol>
+  <symbol id="polygone" viewBox="0 0 20 20"><path d="M4 6l9-3 4 8-7 6-6-3z"/><path d="M3 5h2v2H3zM12 2h2v2h-2zM16 10h2v2h-2zM9 16h2v2H9zM3 13h2v2H3z" fill="currentColor"/></symbol>
+  <symbol id="annuler" viewBox="0 0 20 20"><path d="M5 5l10 10M15 5L5 15"/></symbol>
+  <symbol id="feuille" viewBox="0 0 20 20"><path d="M4 16C4 8 8 4 16 4c0 8-4 12-10 11M4 17l7-8"/></symbol>
+  <symbol id="cible" viewBox="0 0 20 20"><circle cx="10" cy="10" r="5"/><path d="M10 2v5M10 13v5M2 10h5M13 10h5"/></symbol>
+  <symbol id="grille" viewBox="0 0 20 20"><path d="M3 3h14v14H3zM3 8h14M3 12.5h14M8 3v14M12.5 3v14"/></symbol>
+  <symbol id="ecran" viewBox="0 0 20 20"><path d="M2 4h16v10H2zM10 14v3M6 17h8"/></symbol>
+  <symbol id="volet" viewBox="0 0 20 20"><path d="M3 4h14v12H3zM10 2v16M7.5 10H5M5 10l1.2-1.2M5 10l1.2 1.2M12.5 10H15M15 10l-1.2-1.2M15 10l-1.2 1.2"/></symbol>
+  <symbol id="favori" viewBox="0 0 20 20"><path d="M3 3h6v6H3zM11 3h6v6h-6zM3 11h6v6H3zM11 11h6v6h-6z" fill="currentColor"/></symbol>
+</svg>

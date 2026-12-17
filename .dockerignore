@@ -1,0 +1,14 @@
+__pycache__
+**/__pycache__
+.venv
+tmp*
+data/bronze
+data/lake
+data/ivy
+data/checkpoints
+data/gold
+scripts/sorties
+Références
+Livrables
+infra/timescale
+archive

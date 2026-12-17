@@ -1,0 +1,1678 @@
+{
+ "m1_debit": {
+  "mesure_le": "2026-12-10T07:43:30+00:00",
+  "topic": "Z6.demo.debit.67deb908",
+  "configuration": "6 partitions, réplication 3, min.insync.replicas 2 ; supprimé après la mesure",
+  "producteur": "acks=all, idempotence, lz4, linger.ms 20, batch.size 256 Kio (simulateur.PRODUCTEUR)",
+  "messages": 576056,
+  "heures_simulees": 24,
+  "parcelles": 100,
+  "octets_json": 99044434,
+  "remarque": "les défauts injectés (doublons, retards, valeurs hors plage) sont des messages ordinaires pour Kafka",
+  "generation_s": 4.9,
+  "production_s": 13.62,
+  "production_msg_s": 42309,
+  "production_mo_s": 7.27,
+  "erreurs_envoi": 0,
+  "premieres_erreurs": [],
+  "non_confirmes": 0,
+  "messages_dans_topic": 576056,
+  "relus": 576056,
+  "relecture_complete": true,
+  "manquants": 0,
+  "premiers_manquants": [],
+  "doublons": 0,
+  "inversions_ordre_par_cle": 0,
+  "sans_seq": 0,
+  "par_partition": {
+   "0": 69189,
+   "1": 98002,
+   "2": 91728,
+   "3": 98020,
+   "4": 121089,
+   "5": 98028
+  },
+  "consommation_s": 4.44,
+  "consommation_msg_s": 129750
+ },
+ "m1_rejeu": {
+  "mesure_le": "2026-12-10T07:46:15+00:00",
+  "topic": "capteurs.mesures",
+  "retention_jours": 14.0,
+  "depuis": "début du topic",
+  "offsets": {
+   "0": {
+    "debut": 0,
+    "fin": 2443526,
+    "reprise": 0
+   },
+   "1": {
+    "debut": 0,
+    "fin": 3461508,
+    "reprise": 0
+   },
+   "2": {
+    "debut": 0,
+    "fin": 3257624,
+    "reprise": 0
+   },
+   "3": {
+    "debut": 0,
+    "fin": 3461912,
+    "reprise": 0
+   },
+   "4": {
+    "debut": 0,
+    "fin": 4276649,
+    "reprise": 0
+   },
+   "5": {
+    "debut": 0,
+    "fin": 3462186,
+    "reprise": 0
+   }
+  },
+  "messages_conserves": 20363405,
+  "a_relire": 1000000,
+  "relus": 1000000,
+  "json_invalides": 0,
+  "periode_relue": [
+   "2026-11-05T00:00:00Z",
+   "2026-11-07T08:33:00Z"
+  ],
+  "parcelles": 100,
+  "par_capteur": {
+   "t_air": 250054,
+   "t_sol": 250051,
+   "hum_sol": 249928,
+   "pluie": 249967
+  },
+  "relecture_s": 5.78,
+  "relecture_msg_s": 172878
+ },
+ "m5_cassandra": {
+  "mesure_le": "2026-12-10T05:00:51+00:00",
+  "parcelle": "Z6-0042",
+  "fenetre": [
+   "2026-12-09T05:00:00+00:00",
+   "2026-12-10T05:00:00+00:00"
+  ],
+  "partitions": [
+   [
+    "Z6-0042",
+    "2026-12-09"
+   ],
+   [
+    "Z6-0042",
+    "2026-12-10"
+   ]
+  ],
+  "lignes": 5760,
+  "par_capteur": {
+   "hum_sol": 1440,
+   "pluie": 1440,
+   "t_air": 1440,
+   "t_sol": 1440
+  },
+  "par_qualite": {
+   "ok": 5757,
+   "hors_plage": 3
+  },
+  "premiere_lecture_ms": 656.43,
+  "mediane_ms": 44.44,
+  "p95_ms": 67.3,
+  "repetitions": 20,
+  "ttl_restant_jours": 90.0,
+  "ttl_initial_jours": 90,
+  "trace_duree_ms": 177.53,
+  "trace": [
+   "Acquiring sstable references",
+   "Skipped 1/4 non-slice-intersecting sstables, included 0 due to tombstones",
+   "Bloom filter allows skipping sstable 128",
+   "Bloom filter allows skipping sstable 127",
+   "Bloom filter allows skipping sstable 126",
+   "Merged data from memtables and 0 sstables",
+   "Read 1204 live rows and 0 tombstone cells"
+  ],
+  "sans_allow_filtering": "Error from server: code=2200 [Invalid query] message=\"PRIMARY KEY column \"capteur\" cannot be restricted (preceding column \"ts\" is restricted by a non-EQ relation)\""
+ },
+ "m3_gel": {
+  "mesure_le": "2026-12-10T05:04:16+00:00",
+  "parcelle": "Z6-0042",
+  "minutes_froides": 130,
+  "messages": 520,
+  "debut_froid": "2026-12-10T02:54:00Z",
+  "fin_froid": "2026-12-10T05:03:00Z",
+  "envoi_s": 0.16,
+  "retard_horloge_flux_s": 45.4,
+  "sse": "connecté",
+  "fenetres_recalculees": 92,
+  "detection_apres_envoi_s": 4.28,
+  "valkey_apres_envoi_s": 4.28,
+  "sse_apres_envoi_s": 4.28,
+  "objectif_moins_de_10_s": true,
+  "alerte": {
+   "version_schema": 1,
+   "type": "gel",
+   "num_parcelle": "Z6-0042",
+   "ts": "2026-12-10T04:53:00Z",
+   "id_message": "8f7c16aa-3f95-5701-b492-d6b3cf32e9b2",
+   "detecte_le": "2026-12-10T05:03:50.955955Z",
+   "debut_froid": "2026-12-10T02:54:00+00:00"
+  }
+ },
+ "m1_panne_verification": {
+  "mesure_le": "2026-12-10T07:57:33+00:00",
+  "topic": "Z6.demo.panne.38ebe5cf",
+  "produits": 180000,
+  "acquittes": 180000,
+  "echecs_envoi": 0,
+  "topic_supprime": true,
+  "messages_dans_topic": 180000,
+  "relus": 180000,
+  "relecture_complete": true,
+  "manquants": 0,
+  "premiers_manquants": [],
+  "doublons": 0,
+  "inversions_ordre_par_cle": 0,
+  "sans_seq": 0,
+  "par_partition": {
+   "0": 21600,
+   "1": 30600,
+   "2": 28800,
+   "3": 30600,
+   "4": 37800,
+   "5": 30600
+  },
+  "consommation_s": 1.04,
+  "consommation_msg_s": 173126
+ },
+ "m5_timescale": {
+  "mesure_le": "2026-12-10T07:25:40+00:00",
+  "hypertables": {
+   "duree_ms": 261.26,
+   "nb_lignes": 4,
+   "colonnes": [
+    "hypertable_name",
+    "num_chunks",
+    "compression_enabled"
+   ],
+   "lignes": [
+    [
+     "capteurs_5min",
+     6,
+     true
+    ],
+    [
+     "indices_parcelle",
+     9,
+     true
+    ],
+    [
+     "meteo_horaire",
+     34,
+     true
+    ],
+    [
+     "variogrammes",
+     9,
+     false
+    ]
+   ]
+  },
+  "explain_f8_24h": {
+   "duree_ms": 14.14,
+   "planification_ms": 8.963,
+   "execution_ms": 3.277,
+   "chunks_dans_le_plan": 6,
+   "chunks_jamais_executes": 5,
+   "chunks_exclus": 4,
+   "plan": [
+    "Sort (actual time=2.918..2.962 rows=1156 loops=1)",
+    "  Sort Key: capteurs_5min.\"time\"",
+    "  Sort Method: quicksort  Memory: 103kB",
+    "  Buffers: shared hit=905 dirtied=4",
+    "  InitPlan 2 (returns $1)",
+    "    ->  Result (actual time=0.058..0.066 rows=1 loops=1)",
+    "          Buffers: shared hit=4 dirtied=1",
+    "          InitPlan 1 (returns $0)",
+    "            ->  Limit (actual time=0.056..0.064 rows=1 loops=1)",
+    "                  Buffers: shared hit=4 dirtied=1",
+    "                  ->  Custom Scan (ChunkAppend) on capteurs_5min capteurs_5min_1 (actual time=0.055..0.063 rows=1 loops=1)",
+    "                        Order: capteurs_5min_1.\"time\" DESC",
+    "                        Buffers: shared hit=4 dirtied=1",
+    "                        ->  Index Only Scan using _hyper_1_8_chunk_capteurs_5min_time_idx on _hyper_1_8_chunk _hyper_1_8_chunk_1 (actual time=0.054..0.059 rows=1 loops=1)",
+    "                              Index Cond: (\"time\" IS NOT NULL)",
+    "                              Heap Fetches: 1",
+    "                              Buffers: shared hit=4 dirtied=1",
+    "                        ->  Index Only Scan using _hyper_1_6_chunk_capteurs_5min_time_idx on _hyper_1_6_chunk _hyper_1_6_chunk_1 (never executed)",
+    "                              Index Cond: (\"time\" IS NOT NULL)",
+    "                              Heap Fetches: 0",
+    "                        ->  Sort (never executed)",
+    "                              Sort Key: _hyper_1_5_chunk_1.\"time\" DESC",
+    "                              ->  Custom Scan (DecompressChunk) on _hyper_1_5_chunk _hyper_1_5_chunk_1 (never executed)",
+    "                                    Vectorized Filter: (\"time\" IS NOT NULL)",
+    "                                    ->  Seq Scan on compress_hyper_7_21_chunk compress_hyper_7_21_chunk_1 (never executed)",
+    "                        ->  Sort (never executed)",
+    "                              Sort Key: _hyper_1_4_chunk_1.\"time\" DESC",
+    "                              ->  Custom Scan (DecompressChunk) on _hyper_1_4_chunk _hyper_1_4_chunk_1 (never executed)",
+    "                                    Vectorized Filter: (\"time\" IS NOT NULL)",
+    "                                    ->  Seq Scan on compress_hyper_7_20_chunk compress_hyper_7_20_chunk_1 (never executed)",
+    "                        ->  Sort (never executed)",
+    "                              Sort Key: _hyper_1_3_chunk_1.\"time\" DESC",
+    "                              ->  Custom Scan (DecompressChunk) on _hyper_1_3_chunk _hyper_1_3_chunk_1 (never executed)",
+    "                                    Vectorized Filter: (\"time\" IS NOT NULL)",
+    "                                    ->  Seq Scan on compress_hyper_7_19_chunk compress_hyper_7_19_chunk_1 (never executed)",
+    "                        ->  Sort (never executed)",
+    "                              Sort Key: _hyper_1_1_chunk_1.\"time\" DESC",
+    "                              ->  Custom Scan (DecompressChunk) on _hyper_1_1_chunk _hyper_1_1_chunk_1 (never executed)",
+    "                                    Vectorized Filter: (\"time\" IS NOT NULL)",
+    "                                    ->  Seq Scan on compress_hyper_7_18_chunk compress_hyper_7_18_chunk_1 (never executed)",
+    "  ->  Custom Scan (ChunkAppend) on capteurs_5min (actual time=0.240..2.591 rows=1156 loops=1)",
+    "        Chunks excluded during startup: 0",
+    "        Chunks excluded during runtime: 4",
+    "        Buffers: shared hit=898 dirtied=3",
+    "        ->  Custom Scan (DecompressChunk) on _hyper_1_1_chunk (never executed)",
+    "              Filter: (\"time\" >= ($1 - '24:00:00'::interval))",
+    "              ->  Index Scan using compress_hyper_7_18_chunk_num_parcelle_capteur__ts_meta_min_idx on compress_hyper_7_18_chunk (never executed)",
+    "                    Index Cond: ((num_parcelle = 'Z6-0042'::text) AND (_ts_meta_max_1 >= ($1 - '24:00:00'::interval)))",
+    "        ->  Custom Scan (DecompressChunk) on _hyper_1_3_chunk (never executed)",
+    "              Filter: (\"time\" >= ($1 - '24:00:00'::interval))",
+    "              ->  Index Scan using compress_hyper_7_19_chunk_num_parcelle_capteur__ts_meta_min_idx on compress_hyper_7_19_chunk (never executed)",
+    "                    Index Cond: ((num_parcelle = 'Z6-0042'::text) AND (_ts_meta_max_1 >= ($1 - '24:00:00'::interval)))",
+    "        ->  Custom Scan (DecompressChunk) on _hyper_1_4_chunk (never executed)",
+    "              Filter: (\"time\" >= ($1 - '24:00:00'::interval))",
+    "              ->  Index Scan using compress_hyper_7_20_chunk_num_parcelle_capteur__ts_meta_min_idx on compress_hyper_7_20_chunk (never executed)",
+    "                    Index Cond: ((num_parcelle = 'Z6-0042'::text) AND (_ts_meta_max_1 >= ($1 - '24:00:00'::interval)))",
+    "        ->  Custom Scan (DecompressChunk) on _hyper_1_5_chunk (never executed)",
+    "              Filter: (\"time\" >= ($1 - '24:00:00'::interval))",
+    "              ->  Index Scan using compress_hyper_7_21_chunk_num_parcelle_capteur__ts_meta_min_idx on compress_hyper_7_21_chunk (never executed)",
+    "                    Index Cond: ((num_parcelle = 'Z6-0042'::text) AND (_ts_meta_max_1 >= ($1 - '24:00:00'::interval)))",
+    "        ->  Bitmap Heap Scan on _hyper_1_6_chunk (actual time=0.152..1.917 rows=812 loops=1)",
+    "              Recheck Cond: ((num_parcelle = 'Z6-0042'::text) AND (\"time\" >= ($1 - '24:00:00'::interval)))",
+    "              Heap Blocks: exact=713",
+    "              Buffers: shared hit=717",
+    "              ->  Bitmap Index Scan on _hyper_1_6_chunk_capteurs_5min_num_parcelle_time_idx (actual time=0.098..0.098 rows=1088 loops=1)",
+    "                    Index Cond: ((num_parcelle = 'Z6-0042'::text) AND (\"time\" >= ($1 - '24:00:00'::interval)))",
+    "                    Buffers: shared hit=4",
+    "        ->  Bitmap Heap Scan on _hyper_1_8_chunk (actual time=0.039..0.485 rows=344 loops=1)",
+    "              Recheck Cond: ((num_parcelle = 'Z6-0042'::text) AND (\"time\" >= ($1 - '24:00:00'::interval)))",
+    "              Heap Blocks: exact=165",
+    "              Buffers: shared hit=167 dirtied=3",
+    "              ->  Bitmap Index Scan on _hyper_1_8_chunk_capteurs_5min_num_parcelle_time_idx (actual time=0.026..0.026 rows=344 loops=1)",
+    "                    Index Cond: ((num_parcelle = 'Z6-0042'::text) AND (\"time\" >= ($1 - '24:00:00'::interval)))",
+    "                    Buffers: shared hit=2",
+    "Planning:",
+    "  Buffers: shared hit=1764",
+    "Planning Time: 8.963 ms",
+    "Execution Time: 3.277 ms"
+   ]
+  },
+  "capteurs_1j": {
+   "duree_ms": 742.06,
+   "nb_lignes": 8,
+   "colonnes": [
+    "jour",
+    "capteur",
+    "moy",
+    "mini",
+    "maxi",
+    "n"
+   ],
+   "lignes": [
+    [
+     "2026-12-10",
+     "hum_sol",
+     13.88,
+     7.9,
+     19.1,
+     430
+    ],
+    [
+     "2026-12-10",
+     "pluie",
+     0.0,
+     0.0,
+     0.0,
+     430
+    ],
+    [
+     "2026-12-10",
+     "t_air",
+     11.5,
+     -2.88,
+     17.89,
+     430
+    ],
+    [
+     "2026-12-10",
+     "t_sol",
+     16.12,
+     13.71,
+     17.57,
+     430
+    ],
+    [
+     "2026-12-09",
+     "hum_sol",
+     13.75,
+     12.0,
+     15.5,
+     1438
+    ],
+    [
+     "2026-12-09",
+     "pluie",
+     0.0,
+     0.0,
+     0.2,
+     1440
+    ],
+    [
+     "2026-12-09",
+     "t_air",
+     19.47,
+     4.71,
+     24.81,
+     1440
+    ],
+    [
+     "2026-12-09",
+     "t_sol",
+     19.65,
+     15.61,
+     25.59,
+     1439
+    ]
+   ]
+  },
+  "postgis_cellules": {
+   "duree_ms": 1129.22,
+   "nb_lignes": 23,
+   "colonnes": [
+    "cellule",
+    "parcelles",
+    "distance_moyenne_m"
+   ],
+   "lignes": [
+    [
+     "C0",
+     1,
+     3355.0
+    ],
+    [
+     "C1",
+     1,
+     6346.0
+    ],
+    [
+     "C10",
+     3,
+     3578.0
+    ],
+    [
+     "C11",
+     6,
+     3337.0
+    ],
+    [
+     "C12",
+     9,
+     4148.0
+    ],
+    [
+     "C13",
+     19,
+     4510.0
+    ],
+    [
+     "C14",
+     12,
+     3652.0
+    ],
+    [
+     "C15",
+     1,
+     6367.0
+    ],
+    [
+     "C16",
+     9,
+     5194.0
+    ],
+    [
+     "C17",
+     4,
+     4930.0
+    ],
+    [
+     "C18",
+     8,
+     4207.0
+    ],
+    [
+     "C19",
+     1,
+     6184.0
+    ],
+    [
+     "C2",
+     2,
+     4266.0
+    ],
+    [
+     "C20",
+     1,
+     5491.0
+    ],
+    [
+     "C21",
+     2,
+     5274.0
+    ],
+    [
+     "C22",
+     1,
+     6251.0
+    ],
+    [
+     "C3",
+     5,
+     2475.0
+    ],
+    [
+     "C4",
+     4,
+     3410.0
+    ],
+    [
+     "C5",
+     2,
+     2384.0
+    ],
+    [
+     "C6",
+     2,
+     5081.0
+    ],
+    [
+     "C7",
+     1,
+     2482.0
+    ],
+    [
+     "C8",
+     2,
+     2632.0
+    ],
+    [
+     "C9",
+     4,
+     3850.0
+    ]
+   ]
+  },
+  "correlation_ndvi_degres_jours": {
+   "duree_ms": 289.46,
+   "nb_lignes": 72,
+   "colonnes": [
+    "culture",
+    "campagne",
+    "parcelles",
+    "dates",
+    "r_campagne",
+    "r_croissance"
+   ],
+   "lignes": [
+    [
+     "Agrumes",
+     "2018-2019",
+     2,
+     74,
+     -0.08,
+     0.81
+    ],
+    [
+     "Agrumes",
+     "2019-2020",
+     2,
+     110,
+     -0.35,
+     0.06
+    ],
+    [
+     "Agrumes",
+     "2020-2021",
+     2,
+     119,
+     0.13,
+     -0.02
+    ],
+    [
+     "Agrumes",
+     "2021-2022",
+     2,
+     109,
+     0.04,
+     0.07
+    ],
+    [
+     "Agrumes",
+     "2022-2023",
+     2,
+     115,
+     0.17,
+     0.06
+    ],
+    [
+     "Agrumes",
+     "2023-2024",
+     2,
+     113,
+     0.12,
+     0.39
+    ],
+    [
+     "Agrumes",
+     "2024-2025",
+     2,
+     115,
+     0.3,
+     0.28
+    ],
+    [
+     "Agrumes",
+     "2025-2026",
+     2,
+     129,
+     -0.13,
+     0.22
+    ],
+    [
+     "Agrumes",
+     "2026-2027",
+     2,
+     30,
+     0.55,
+     0.55
+    ],
+    [
+     "Blé dur",
+     "2018-2019",
+     2,
+     74,
+     0.06,
+     0.18
+    ],
+    [
+     "Blé dur",
+     "2019-2020",
+     2,
+     112,
+     -0.36,
+     -0.1
+    ],
+    [
+     "Blé dur",
+     "2020-2021",
+     2,
+     118,
+     0.13,
+     0.1
+    ],
+    [
+     "Blé dur",
+     "2021-2022",
+     2,
+     109,
+     0.09,
+     0.28
+    ],
+    [
+     "Blé dur",
+     "2022-2023",
+     2,
+     116,
+     0.19,
+     0.3
+    ],
+    [
+     "Blé dur",
+     "2023-2024",
+     2,
+     110,
+     0.14,
+     0.47
+    ],
+    [
+     "Blé dur",
+     "2024-2025",
+     2,
+     119,
+     0.17,
+     0.23
+    ],
+    [
+     "Blé dur",
+     "2025-2026",
+     2,
+     129,
+     0.14,
+     0.45
+    ],
+    [
+     "Blé dur",
+     "2026-2027",
+     2,
+     30,
+     -0.02,
+     -0.45
+    ],
+    [
+     "Blé tendre",
+     "2018-2019",
+     1,
+     35,
+     -0.83,
+     0.77
+    ],
+    [
+     "Blé tendre",
+     "2019-2020",
+     1,
+     54,
+     -0.64,
+     0.95
+    ],
+    [
+     "Blé tendre",
+     "2020-2021",
+     1,
+     47,
+     -0.5,
+     0.89
+    ],
+    [
+     "Blé tendre",
+     "2021-2022",
+     1,
+     45,
+     -0.42,
+     0.89
+    ],
+    [
+     "Blé tendre",
+     "2022-2023",
+     1,
+     55,
+     -0.68,
+     0.87
+    ],
+    [
+     "Blé tendre",
+     "2023-2024",
+     1,
+     54,
+     -0.69,
+     0.94
+    ],
+    [
+     "Blé tendre",
+     "2024-2025",
+     1,
+     56,
+     -0.7,
+     0.8
+    ],
+    [
+     "Blé tendre",
+     "2025-2026",
+     1,
+     65,
+     -0.18,
+     0.94
+    ],
+    [
+     "Blé tendre",
+     "2026-2027",
+     1,
+     15,
+     0.86,
+     0.85
+    ],
+    [
+     "Luzerne",
+     "2018-2019",
+     1,
+     37,
+     -0.91,
+     null
+    ],
+    [
+     "Luzerne",
+     "2019-2020",
+     1,
+     55,
+     -0.84,
+     0.88
+    ],
+    [
+     "Luzerne",
+     "2020-2021",
+     1,
+     62,
+     0.56,
+     0.71
+    ],
+    [
+     "Luzerne",
+     "2021-2022",
+     1,
+     56,
+     -0.24,
+     0.21
+    ],
+    [
+     "Luzerne",
+     "2022-2023",
+     1,
+     57,
+     0.33,
+     0.74
+    ],
+    [
+     "Luzerne",
+     "2023-2024",
+     1,
+     58,
+     0.22,
+     0.92
+    ],
+    [
+     "Luzerne",
+     "2024-2025",
+     1,
+     56,
+     0.15,
+     0.85
+    ],
+    [
+     "Luzerne",
+     "2025-2026",
+     1,
+     65,
+     -0.1,
+     0.69
+    ],
+    [
+     "Luzerne",
+     "2026-2027",
+     1,
+     15,
+     0.87,
+     0.84
+    ],
+    [
+     "Maraîchage",
+     "2018-2019",
+     1,
+     37,
+     0.16,
+     0.96
+    ],
+    [
+     "Maraîchage",
+     "2019-2020",
+     1,
+     56,
+     0.33,
+     0.48
+    ],
+    [
+     "Maraîchage",
+     "2020-2021",
+     1,
+     59,
+     0.25,
+     0.33
+    ],
+    [
+     "Maraîchage",
+     "2021-2022",
+     1,
+     56,
+     0.49,
+     0.47
+    ],
+    [
+     "Maraîchage",
+     "2022-2023",
+     1,
+     56,
+     0.35,
+     0.23
+    ],
+    [
+     "Maraîchage",
+     "2023-2024",
+     1,
+     56,
+     0.13,
+     0.5
+    ],
+    [
+     "Maraîchage",
+     "2024-2025",
+     1,
+     56,
+     0.16,
+     0.05
+    ],
+    [
+     "Maraîchage",
+     "2025-2026",
+     1,
+     66,
+     -0.37,
+     0.35
+    ],
+    [
+     "Maraîchage",
+     "2026-2027",
+     1,
+     15,
+     0.99,
+     0.99
+    ],
+    [
+     "Maïs",
+     "2018-2019",
+     1,
+     37,
+     -0.91,
+     0.8
+    ],
+    [
+     "Maïs",
+     "2019-2020",
+     1,
+     54,
+     -0.73,
+     0.41
+    ],
+    [
+     "Maïs",
+     "2020-2021",
+     1,
+     61,
+     0.38,
+     0.55
+    ],
+    [
+     "Maïs",
+     "2021-2022",
+     1,
+     55,
+     -0.27,
+     0.35
+    ],
+    [
+     "Maïs",
+     "2022-2023",
+     1,
+     57,
+     0.12,
+     0.57
+    ],
+    [
+     "Maïs",
+     "2023-2024",
+     1,
+     59,
+     0.18,
+     0.88
+    ],
+    [
+     "Maïs",
+     "2024-2025",
+     1,
+     56,
+     -0.12,
+     0.66
+    ],
+    [
+     "Maïs",
+     "2025-2026",
+     1,
+     64,
+     0.05,
+     0.59
+    ],
+    [
+     "Maïs",
+     "2026-2027",
+     1,
+     16,
+     0.02,
+     0.26
+    ],
+    [
+     "Olivier",
+     "2018-2019",
+     4,
+     148,
+     -0.16,
+     0.51
+    ],
+    [
+     "Olivier",
+     "2019-2020",
+     4,
+     226,
+     -0.29,
+     0.17
+    ],
+    [
+     "Olivier",
+     "2020-2021",
+     4,
+     239,
+     0.07,
+     0.28
+    ],
+    [
+     "Olivier",
+     "2021-2022",
+     4,
+     217,
+     -0.04,
+     0.4
+    ],
+    [
+     "Olivier",
+     "2022-2023",
+     4,
+     227,
+     0.15,
+     0.34
+    ],
+    [
+     "Olivier",
+     "2023-2024",
+     4,
+     223,
+     -0.1,
+     0.44
+    ],
+    [
+     "Olivier",
+     "2024-2025",
+     4,
+     233,
+     -0.27,
+     0.03
+    ],
+    [
+     "Olivier",
+     "2025-2026",
+     4,
+     262,
+     -0.03,
+     0.42
+    ],
+    [
+     "Olivier",
+     "2026-2027",
+     4,
+     59,
+     0.2,
+     -0.01
+    ],
+    [
+     "Orge",
+     "2018-2019",
+     2,
+     74,
+     -0.85,
+     0.46
+    ],
+    [
+     "Orge",
+     "2019-2020",
+     2,
+     112,
+     -0.65,
+     0.77
+    ],
+    [
+     "Orge",
+     "2020-2021",
+     2,
+     120,
+     -0.16,
+     -0.22
+    ],
+    [
+     "Orge",
+     "2021-2022",
+     2,
+     107,
+     -0.26,
+     -0.24
+    ],
+    [
+     "Orge",
+     "2022-2023",
+     2,
+     112,
+     -0.17,
+     -0.07
+    ],
+    [
+     "Orge",
+     "2023-2024",
+     2,
+     115,
+     -0.33,
+     0.34
+    ],
+    [
+     "Orge",
+     "2024-2025",
+     2,
+     114,
+     -0.39,
+     0.16
+    ],
+    [
+     "Orge",
+     "2025-2026",
+     2,
+     130,
+     0.01,
+     0.79
+    ],
+    [
+     "Orge",
+     "2026-2027",
+     2,
+     32,
+     0.2,
+     0.64
+    ]
+   ]
+  },
+  "compression_capteurs": {
+   "duree_ms": 155.17,
+   "nb_lignes": 1,
+   "colonnes": [
+    "chunks_compresses"
+   ],
+   "lignes": [
+    [
+     4
+    ]
+   ]
+  },
+  "compression_meteo": {
+   "duree_ms": 48046.06,
+   "nb_lignes": 1,
+   "colonnes": [
+    "chunks_compresses"
+   ],
+   "lignes": [
+    [
+     33
+    ]
+   ]
+  },
+  "compression_taux": {
+   "duree_ms": 399.49,
+   "nb_lignes": 2,
+   "colonnes": [
+    "hypertable",
+    "avant",
+    "apres",
+    "taux"
+   ],
+   "lignes": [
+    [
+     "capteurs_5min",
+     "528 MB",
+     "59 MB",
+     9.0
+    ],
+    [
+     "meteo_horaire",
+     "181 MB",
+     "20 MB",
+     9.2
+    ]
+   ]
+  },
+  "portee_saison": {
+   "duree_ms": 17.1,
+   "nb_lignes": 12,
+   "colonnes": [
+    "mois",
+    "annees",
+    "portee_km_mediane",
+    "min_km",
+    "max_km"
+   ],
+   "lignes": [
+    [
+     1,
+     8,
+     31.2,
+     21.4,
+     46.1
+    ],
+    [
+     2,
+     8,
+     35.3,
+     29.0,
+     55.5
+    ],
+    [
+     3,
+     8,
+     29.5,
+     17.7,
+     61.7
+    ],
+    [
+     4,
+     8,
+     24.2,
+     15.7,
+     35.7
+    ],
+    [
+     5,
+     8,
+     21.3,
+     14.4,
+     27.3
+    ],
+    [
+     6,
+     8,
+     15.6,
+     13.1,
+     30.9
+    ],
+    [
+     7,
+     8,
+     15.2,
+     12.4,
+     21.9
+    ],
+    [
+     8,
+     8,
+     14.0,
+     12.5,
+     16.6
+    ],
+    [
+     9,
+     8,
+     16.6,
+     13.5,
+     22.0
+    ],
+    [
+     10,
+     7,
+     17.4,
+     14.4,
+     26.1
+    ],
+    [
+     11,
+     7,
+     19.9,
+     15.9,
+     42.3
+    ],
+    [
+     12,
+     7,
+     29.8,
+     16.5,
+     33.9
+    ]
+   ]
+  },
+  "octobre_2026": {
+   "duree_ms": 0.87,
+   "nb_lignes": 12,
+   "colonnes": [
+    "time",
+    "rang",
+    "modele",
+    "methode",
+    "pepite",
+    "palier",
+    "portee_m",
+    "pente",
+    "rmse",
+    "rmsse",
+    "rmse_blocs",
+    "rmsse_blocs",
+    "admissible",
+    "retenu"
+   ],
+   "lignes": [
+    [
+     "2026-10-01",
+     1,
+     "gaussian",
+     "ordinary",
+     0.1938,
+     1.1655,
+     26076.0,
+     null,
+     0.625,
+     1.191,
+     0.7706,
+     1.099,
+     true,
+     true
+    ],
+    [
+     "2026-10-01",
+     2,
+     "exponential",
+     "ordinary",
+     0.0,
+     1.263,
+     43435.0,
+     null,
+     0.6118,
+     1.229,
+     0.8018,
+     0.978,
+     true,
+     false
+    ],
+    [
+     "2026-10-01",
+     3,
+     "linear",
+     "ordinary",
+     0.3784,
+     null,
+     null,
+     0.02287,
+     0.6322,
+     0.869,
+     0.8138,
+     0.884,
+     true,
+     false
+    ],
+    [
+     "2026-10-01",
+     4,
+     "exponential",
+     "universal",
+     0.0,
+     0.8537,
+     26441.0,
+     null,
+     0.5696,
+     1.154,
+     1.0112,
+     1.235,
+     true,
+     false
+    ],
+    [
+     "2026-10-01",
+     5,
+     "exponential",
+     "external",
+     0.0,
+     0.7725,
+     20534.0,
+     null,
+     0.5987,
+     1.072,
+     1.0211,
+     1.154,
+     true,
+     false
+    ],
+    [
+     "2026-10-01",
+     6,
+     "linear",
+     "external",
+     0.4953,
+     null,
+     null,
+     0.00786,
+     0.7129,
+     0.876,
+     1.0958,
+     1.292,
+     true,
+     false
+    ],
+    [
+     "2026-10-01",
+     7,
+     "gaussian",
+     "external",
+     0.1637,
+     0.7597,
+     15664.0,
+     null,
+     0.6122,
+     1.131,
+     1.1047,
+     1.286,
+     true,
+     false
+    ],
+    [
+     "2026-10-01",
+     8,
+     "spherical",
+     "ordinary",
+     0.019,
+     1.165,
+     30545.0,
+     null,
+     0.5886,
+     1.315,
+     0.7919,
+     1.047,
+     false,
+     false
+    ],
+    [
+     "2026-10-01",
+     9,
+     "linear",
+     "universal",
+     0.4341,
+     null,
+     null,
+     0.01227,
+     0.6314,
+     0.866,
+     1.0447,
+     1.302,
+     false,
+     false
+    ],
+    [
+     "2026-10-01",
+     10,
+     "gaussian",
+     "universal",
+     0.2204,
+     0.8206,
+     19276.0,
+     null,
+     0.5881,
+     1.048,
+     1.0924,
+     1.356,
+     false,
+     false
+    ],
+    [
+     "2026-10-01",
+     11,
+     "spherical",
+     "universal",
+     0.1404,
+     0.8278,
+     24146.0,
+     null,
+     0.5595,
+     0.994,
+     1.1084,
+     1.364,
+     false,
+     false
+    ],
+    [
+     "2026-10-01",
+     12,
+     "spherical",
+     "external",
+     0.0366,
+     0.7561,
+     17810.0,
+     null,
+     0.5881,
+     1.159,
+     1.1198,
+     1.303,
+     false,
+     false
+    ]
+   ]
+  }
+ },
+ "m8_cache": {
+  "mesure_le": "2026-12-10T05:44:03+00:00",
+  "f6_ndvi": {
+   "cle": "ndvi:Z6-0042:2026-10-01:2026-10-31",
+   "chauffe": "16 requêtes réparties sur les 2 processus gunicorn",
+   "ttl_s": 86400,
+   "quota_minute": null,
+   "appels": [
+    {
+     "statut": 200,
+     "x_cache": "MISS",
+     "server_timing": "ndvi;dur=13494.5",
+     "client_ms": 13497.2,
+     "corps": {
+      "debut": "2026-10-01",
+      "fin": "2026-10-31",
+      "nb_images": 3,
+      "ndvi_moyen": 0.5950931636504324,
+      "num_parcelle": "Z6-0042",
+      "source": "Sentinel-2 L2A, Microsoft Planetary Computer"
+     }
+    },
+    {
+     "statut": 200,
+     "x_cache": "HIT",
+     "server_timing": "ndvi;dur=152.2",
+     "client_ms": 154.57,
+     "corps": {
+      "debut": "2026-10-01",
+      "fin": "2026-10-31",
+      "nb_images": 3,
+      "ndvi_moyen": 0.5950931636504324,
+      "num_parcelle": "Z6-0042",
+      "source": "Sentinel-2 L2A, Microsoft Planetary Computer"
+     }
+    }
+   ]
+  },
+  "geosearch": {
+   "cle": "parcelles:geo",
+   "membres": 100,
+   "centre": [
+    -8.03724,
+    31.50995
+   ],
+   "rayon_km": 2,
+   "trouvees": 1,
+   "plus_proches": [
+    [
+     "Z6-0042",
+     0.0
+    ]
+   ],
+   "mediane_ms": 0.19,
+   "p95_ms": 0.3,
+   "repetitions": 200,
+   "api_statut": 200,
+   "api_ms": 13.71
+  },
+  "qdrant": {
+   "collection": "phenologie",
+   "points": 698,
+   "dimension": 36,
+   "distance": "Euclid",
+   "point": 600422025,
+   "campagne": "2025-2026",
+   "voisins": [
+    [
+     "Z6-0096",
+     "Autre",
+     0.245
+    ],
+    [
+     "Z6-0020",
+     "Autre",
+     0.2686
+    ],
+    [
+     "Z6-0038",
+     "Autre",
+     0.2949
+    ],
+    [
+     "Z6-0094",
+     "Autre",
+     0.2984
+    ],
+    [
+     "Z6-0028",
+     "Autre",
+     0.3129
+    ],
+    [
+     "Z6-0089",
+     "Autre",
+     0.3166
+    ],
+    [
+     "Z6-0033",
+     "Autre",
+     0.3244
+    ],
+    [
+     "Z6-0017",
+     "Autre",
+     0.3362
+    ],
+    [
+     "Z6-0045",
+     "Autre",
+     0.3464
+    ],
+    [
+     "Z6-0090",
+     "Autre",
+     0.3535
+    ]
+   ],
+   "mediane_ms": 47.95,
+   "p95_ms": 51.53,
+   "repetitions": 20,
+   "api_statut": 200,
+   "api_ms": 190.52
+  },
+  "valkey": {
+   "cles": 3785,
+   "memoire": "2.18M",
+   "pic": "2.44M",
+   "politique": "noeviction",
+   "par_prefixe": {
+    "alerte:vue": 3560,
+    "capteur:last": 100,
+    "capteur:vu": 100,
+    "stress": 14,
+    "parcelles:geo": 1,
+    "flux:dernier_lot": 1,
+    "parcelles:cultures": 1,
+    "ndvi": 1,
+    "gel:minutes": 1,
+    "phenologie:suspectes": 1,
+    "flux:horloge": 1,
+    "qualite:flux": 1,
+    "gee:quota": 1,
+    "flux:debit": 1,
+    "alertes:recentes": 1
+   },
+   "octets_capteur_last": 232
+  }
+ },
+ "volumes": {
+  "mesure_le": "2026-12-10T07:26:30+00:00",
+  "kafka_messages": {
+   "capteurs.mesures": 20355005,
+   "parcelles.evenements": 0,
+   "alertes": 3636
+  },
+  "hdfs": {
+   "bronze/lst": {
+    "fichiers": 362,
+    "octets": 39329116,
+    "occupe": 39329116
+   },
+   "bronze/viirs": {
+    "fichiers": 244,
+    "octets": 26809093,
+    "occupe": 26809093
+   },
+   "bronze/ndvi": {
+    "fichiers": 95,
+    "octets": 126576025,
+    "occupe": 126576025
+   },
+   "bronze/era5": {
+    "fichiers": 8,
+    "octets": 11341508,
+    "occupe": 11341508
+   },
+   "silver": {
+    "fichiers": 192,
+    "octets": 230444419,
+    "occupe": 230444419
+   },
+   "gold": {
+    "fichiers": 1701,
+    "octets": 64086335,
+    "occupe": 64086335
+   }
+  },
+  "hdfs_lignes_bronze": {
+   "lst_VIIRS_SNPP": 1977620,
+   "lst_MODIS": 2934010,
+   "ndvi_pixels": 21366344
+  },
+  "timescale_lignes": {
+   "capteurs_5min": 4066028,
+   "meteo_horaire": 1598040,
+   "indices_parcelle": 84224,
+   "variogrammes": 5448,
+   "parcelles": 100
+  },
+  "cassandra": {
+   "lignes": 20334461,
+   "partitions_lues": 3600,
+   "partitions_non_vides": 3600,
+   "echecs": 0,
+   "partitions_recomptees": 0,
+   "comptage_s": 28.4
+  },
+  "qdrant_points": 698,
+  "valkey_cles": 3861,
+  "enregistrements_ingeres": 48231019,
+  "seuil_30_millions_atteint": true
+ }
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "AgriData Haouz: a streaming and satellite data lake for 100 parcels in Al Haouz province"
+authors:
+  - family-names: Lemnouni
+    given-names: Idriss
+    affiliation: "Institut Agronomique et Vétérinaire Hassan II"
+date-released: 2026-12-10
+repository-code: "https://github.com/idriss-lemnouni/AgriData-Haouz"
+keywords: [big data, kafka, spark, geostatistics, kriging, remote sensing, sentinel-2, modis, agriculture, morocco]

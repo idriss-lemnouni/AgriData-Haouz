@@ -1,0 +1,246 @@
+{
+  "n": 100,
+  "missing": 0,
+  "mean": 26.204761852654563,
+  "median": 26.203328370802787,
+  "min": 22.482903225806474,
+  "max": 28.05361898152776,
+  "spread": 5.5707157557212845,
+  "var": 0.7974747164175664,
+  "sd": 0.8930143987739315,
+  "q1": 25.767679155810846,
+  "q3": 26.77678844497677,
+  "iqr": 1.0091092891659237,
+  "skew": -0.8713387927996545,
+  "excess_kurtosis": 2.2271330752805714,
+  "normality": {
+    "h0": "Distribution marginale normale sous indépendance",
+    "alpha": 0.05,
+    "W": 0.9620028506398093,
+    "p": 0.005601018344580212,
+    "W_residual": 0.9856914756228008,
+    "p_residual": 0.3557857661682645,
+    "W_residual_xy_altitude": 0.9892616596420895,
+    "p_residual_xy_altitude": 0.6052669863974969,
+    "transformations": {
+      "log": 0.0007278236733437579,
+      "box_cox": 0.9915183405719158,
+      "yeo_johnson": 0.9914193291250124
+    }
+  },
+  "dominant_pixels": 92,
+  "independent_support_count": 134,
+  "altitude_min": 517.033203125,
+  "altitude_max": 1317.537841796875,
+  "altitude_mean": 644.3010186767578,
+  "trend_xy": {
+    "coefficients": [
+      24.81380429020687,
+      -0.399471886295368,
+      0.5843797794487733
+    ],
+    "r2": 0.19831413555826083,
+    "F": 11.997511745168902,
+    "p_value": 2.209047039405884e-05,
+    "coefficient_p_values": [
+      1.8981482186103577e-91,
+      7.633650212595206e-06,
+      1.1717512221991901e-05
+    ]
+  },
+  "trend_xy_altitude": {
+    "coefficients": [
+      25.70008999130757,
+      -0.26439322405468263,
+      0.16887434317101405,
+      -0.2865232004284622
+    ],
+    "r2": 0.23123720264026637,
+    "F": 9.625323324570259,
+    "p_value": 1.2899182757441506e-05,
+    "coefficient_p_values": [
+      2.065804893791009e-69,
+      0.01481263769083407,
+      0.4829123048015053,
+      0.045369239125556994
+    ]
+  },
+  "trend_xy_altitude_cote": {
+    "coefficients": [
+      97.76524224000305,
+      3.5237156710431634,
+      -1.4884796210223514,
+      -0.04951731827343545,
+      -44.408852894905465
+    ],
+    "r2": 0.3562962349551676,
+    "F": 13.14585379129462,
+    "p_value": 1.4656288426728616e-08,
+    "coefficient_p_values": [
+      7.73667111273415e-08,
+      0.00013875762633762354,
+      0.0011616605366593438,
+      0.7266105967129766,
+      4.1985746548428584e-05
+    ]
+  },
+  "altitude_simple": {
+    "slope_per_100m": -0.2456024389959403,
+    "intercept": 27.78718086900037,
+    "r2": 0.11322920139736965,
+    "p_value": 0.0006192483087210562
+  },
+  "correlations": {
+    "altitude_x": -0.4551586008659953,
+    "altitude_y": -0.8057160631813178,
+    "altitude_cote": -0.2277767079436246,
+    "lst_cote": -0.27894342598971994
+  },
+  "vif_xy_altitude": {
+    "u": 5.136766063542101,
+    "v": 11.608707305052128,
+    "altitude": 4.680717104074853
+  },
+  "changement_signe": {
+    "b_x": false,
+    "b_y": false,
+    "altitude": false
+  },
+  "distance_cote_km": {
+    "min": 123.41143722732521,
+    "max": 180.12982073525134
+  },
+  "decision_derive": {
+    "retenue": "universal",
+    "gain_r2_altitude": 0.03292306708200554,
+    "seuil_gain": 0.1,
+    "vif_max": 11.608707305052128,
+    "seuil_vif": 5.0,
+    "cote_retenue": false,
+    "p_cote": 4.1985746548428584e-05
+  },
+  "spearman_altitude": [
+    -0.040744807893932915,
+    0.6873214898462708
+  ],
+  "min_pair_m": 201.91489045038026,
+  "max_pair_m": 84124.0544679514,
+  "suspected_method": {
+    "moustaches_c": [
+      24.25401522206196,
+      28.290452378725654
+    ],
+    "ecarts_voisines_seuils_c": [
+      -1.1989339459506883,
+      1.2731317801811977
+    ],
+    "voisines": 5,
+    "residus": "universal"
+  },
+  "suspected_details": [
+    {
+      "parcel_id": "Z6-030",
+      "temperature_c": 22.482903225806474,
+      "altitude_m": 1317.537841796875,
+      "hors_moustaches": true,
+      "ecart_voisines_c": -2.432200698032088,
+      "ecart_atypique": true,
+      "distance_voisines_km": 12.852923607643406,
+      "voisines": [
+        "Z6-032",
+        "Z6-031",
+        "Z6-020",
+        "Z6-029",
+        "Z6-033"
+      ]
+    },
+    {
+      "parcel_id": "Z6-031",
+      "temperature_c": 24.613225806451638,
+      "altitude_m": 673.2167358398438,
+      "hors_moustaches": false,
+      "ecart_voisines_c": -1.2191154364000716,
+      "ecart_atypique": true,
+      "distance_voisines_km": 5.112187998299403,
+      "voisines": [
+        "Z6-029",
+        "Z6-032",
+        "Z6-028",
+        "Z6-026",
+        "Z6-027"
+      ]
+    },
+    {
+      "parcel_id": "Z6-050",
+      "temperature_c": 28.05361898152776,
+      "altitude_m": 718.9378051757812,
+      "hors_moustaches": false,
+      "ecart_voisines_c": 1.2736012908913046,
+      "ecart_atypique": true,
+      "distance_voisines_km": 3.9073116479550527,
+      "voisines": [
+        "Z6-049",
+        "Z6-048",
+        "Z6-062",
+        "Z6-047",
+        "Z6-057"
+      ]
+    },
+    {
+      "parcel_id": "Z6-067",
+      "temperature_c": 24.21938347381611,
+      "altitude_m": 761.11328125,
+      "hors_moustaches": true,
+      "ecart_voisines_c": -1.242988594982735,
+      "ecart_atypique": true,
+      "distance_voisines_km": 4.560063514747953,
+      "voisines": [
+        "Z6-066",
+        "Z6-068",
+        "Z6-074",
+        "Z6-076",
+        "Z6-069"
+      ]
+    },
+    {
+      "parcel_id": "Z6-068",
+      "temperature_c": 24.067419354838737,
+      "altitude_m": 772.3168334960938,
+      "hors_moustaches": true,
+      "ecart_voisines_c": -0.8204688422606659,
+      "ecart_atypique": false,
+      "distance_voisines_km": 5.800351887856572,
+      "voisines": [
+        "Z6-067",
+        "Z6-076",
+        "Z6-074",
+        "Z6-066",
+        "Z6-080"
+      ]
+    },
+    {
+      "parcel_id": "Z6-074",
+      "temperature_c": 24.722483640036888,
+      "altitude_m": 688.4171142578125,
+      "hors_moustaches": false,
+      "ecart_voisines_c": -1.278966116453276,
+      "ecart_atypique": true,
+      "distance_voisines_km": 3.621633610023911,
+      "voisines": [
+        "Z6-072",
+        "Z6-076",
+        "Z6-069",
+        "Z6-067",
+        "Z6-070"
+      ]
+    }
+  ],
+  "suspected": [
+    "Z6-030",
+    "Z6-031",
+    "Z6-050",
+    "Z6-067",
+    "Z6-068",
+    "Z6-074"
+  ]
+}

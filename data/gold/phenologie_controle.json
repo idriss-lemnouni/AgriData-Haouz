@@ -1,0 +1,1270 @@
+{
+ "suspectes": [
+  {
+   "num_parcelle": "Z6-0003",
+   "campagne": "2019-2020",
+   "culture": "Blé dur",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.3333
+  },
+  {
+   "num_parcelle": "Z6-0003",
+   "campagne": "2020-2021",
+   "culture": "Blé dur",
+   "culture_majoritaire": "Olivier",
+   "votes": 8,
+   "voisins": 10,
+   "distance_moyenne": 0.3829
+  },
+  {
+   "num_parcelle": "Z6-0003",
+   "campagne": "2021-2022",
+   "culture": "Blé dur",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.3269
+  },
+  {
+   "num_parcelle": "Z6-0003",
+   "campagne": "2023-2024",
+   "culture": "Blé dur",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.3166
+  },
+  {
+   "num_parcelle": "Z6-0005",
+   "campagne": "2022-2023",
+   "culture": "Blé tendre",
+   "culture_majoritaire": "Olivier",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.5196
+  },
+  {
+   "num_parcelle": "Z6-0005",
+   "campagne": "2023-2024",
+   "culture": "Blé tendre",
+   "culture_majoritaire": "Olivier",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.4467
+  },
+  {
+   "num_parcelle": "Z6-0005",
+   "campagne": "2024-2025",
+   "culture": "Blé tendre",
+   "culture_majoritaire": "Olivier",
+   "votes": 8,
+   "voisins": 10,
+   "distance_moyenne": 0.3801
+  },
+  {
+   "num_parcelle": "Z6-0007",
+   "campagne": "2019-2020",
+   "culture": "Maraîchage",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.3542
+  },
+  {
+   "num_parcelle": "Z6-0007",
+   "campagne": "2020-2021",
+   "culture": "Maraîchage",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.3935
+  },
+  {
+   "num_parcelle": "Z6-0007",
+   "campagne": "2024-2025",
+   "culture": "Maraîchage",
+   "culture_majoritaire": "Agrumes",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5503
+  },
+  {
+   "num_parcelle": "Z6-0007",
+   "campagne": "2025-2026",
+   "culture": "Maraîchage",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 1.0308
+  },
+  {
+   "num_parcelle": "Z6-0010",
+   "campagne": "2023-2024",
+   "culture": "Blé dur",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.3656
+  },
+  {
+   "num_parcelle": "Z6-0013",
+   "campagne": "2023-2024",
+   "culture": "Agrumes",
+   "culture_majoritaire": "Olivier",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.3826
+  },
+  {
+   "num_parcelle": "Z6-0014",
+   "campagne": "2025-2026",
+   "culture": "Jachère",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.6562
+  },
+  {
+   "num_parcelle": "Z6-0015",
+   "campagne": "2025-2026",
+   "culture": "Olivier",
+   "culture_majoritaire": "Blé tendre",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5804
+  }
+ ],
+ "accord": {
+  "Agrumes": {
+   "accord": 0,
+   "evalues": 14,
+   "taux": 0.0
+  },
+  "Blé dur": {
+   "accord": 0,
+   "evalues": 14,
+   "taux": 0.0
+  },
+  "Blé tendre": {
+   "accord": 0,
+   "evalues": 7,
+   "taux": 0.0
+  },
+  "Jachère": {
+   "accord": 0,
+   "evalues": 7,
+   "taux": 0.0
+  },
+  "Luzerne": {
+   "accord": 0,
+   "evalues": 7,
+   "taux": 0.0
+  },
+  "Maraîchage": {
+   "accord": 0,
+   "evalues": 7,
+   "taux": 0.0
+  },
+  "Maïs": {
+   "accord": 0,
+   "evalues": 7,
+   "taux": 0.0
+  },
+  "Olivier": {
+   "accord": 6,
+   "evalues": 28,
+   "taux": 0.214
+  },
+  "Orge": {
+   "accord": 0,
+   "evalues": 14,
+   "taux": 0.0
+  }
+ },
+ "suggestions": [
+  {
+   "num_parcelle": "Z6-0016",
+   "campagne": "2019-2020",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.3574
+  },
+  {
+   "num_parcelle": "Z6-0017",
+   "campagne": "2019-2020",
+   "culture": "Autre",
+   "culture_majoritaire": "Blé tendre",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.4949
+  },
+  {
+   "num_parcelle": "Z6-0018",
+   "campagne": "2019-2020",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.3971
+  },
+  {
+   "num_parcelle": "Z6-0018",
+   "campagne": "2020-2021",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.4098
+  },
+  {
+   "num_parcelle": "Z6-0019",
+   "campagne": "2024-2025",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.7822
+  },
+  {
+   "num_parcelle": "Z6-0020",
+   "campagne": "2020-2021",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5491
+  },
+  {
+   "num_parcelle": "Z6-0021",
+   "campagne": "2022-2023",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.6562
+  },
+  {
+   "num_parcelle": "Z6-0021",
+   "campagne": "2025-2026",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.593
+  },
+  {
+   "num_parcelle": "Z6-0022",
+   "campagne": "2019-2020",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.7918
+  },
+  {
+   "num_parcelle": "Z6-0022",
+   "campagne": "2021-2022",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.6731
+  },
+  {
+   "num_parcelle": "Z6-0024",
+   "campagne": "2019-2020",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.7062
+  },
+  {
+   "num_parcelle": "Z6-0024",
+   "campagne": "2020-2021",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.7607
+  },
+  {
+   "num_parcelle": "Z6-0024",
+   "campagne": "2021-2022",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.718
+  },
+  {
+   "num_parcelle": "Z6-0024",
+   "campagne": "2022-2023",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.6966
+  },
+  {
+   "num_parcelle": "Z6-0024",
+   "campagne": "2023-2024",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.671
+  },
+  {
+   "num_parcelle": "Z6-0024",
+   "campagne": "2024-2025",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.7087
+  },
+  {
+   "num_parcelle": "Z6-0024",
+   "campagne": "2025-2026",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.6413
+  },
+  {
+   "num_parcelle": "Z6-0025",
+   "campagne": "2019-2020",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.545
+  },
+  {
+   "num_parcelle": "Z6-0025",
+   "campagne": "2020-2021",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5547
+  },
+  {
+   "num_parcelle": "Z6-0025",
+   "campagne": "2022-2023",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5728
+  },
+  {
+   "num_parcelle": "Z6-0026",
+   "campagne": "2020-2021",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5832
+  },
+  {
+   "num_parcelle": "Z6-0026",
+   "campagne": "2022-2023",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.6356
+  },
+  {
+   "num_parcelle": "Z6-0026",
+   "campagne": "2024-2025",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.6308
+  },
+  {
+   "num_parcelle": "Z6-0028",
+   "campagne": "2019-2020",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.4088
+  },
+  {
+   "num_parcelle": "Z6-0028",
+   "campagne": "2020-2021",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.3391
+  },
+  {
+   "num_parcelle": "Z6-0029",
+   "campagne": "2025-2026",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.6306
+  },
+  {
+   "num_parcelle": "Z6-0031",
+   "campagne": "2019-2020",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.5779
+  },
+  {
+   "num_parcelle": "Z6-0032",
+   "campagne": "2022-2023",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.507
+  },
+  {
+   "num_parcelle": "Z6-0034",
+   "campagne": "2019-2020",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.4549
+  },
+  {
+   "num_parcelle": "Z6-0034",
+   "campagne": "2024-2025",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5499
+  },
+  {
+   "num_parcelle": "Z6-0036",
+   "campagne": "2019-2020",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5936
+  },
+  {
+   "num_parcelle": "Z6-0036",
+   "campagne": "2021-2022",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.6252
+  },
+  {
+   "num_parcelle": "Z6-0037",
+   "campagne": "2025-2026",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.6241
+  },
+  {
+   "num_parcelle": "Z6-0038",
+   "campagne": "2019-2020",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.6395
+  },
+  {
+   "num_parcelle": "Z6-0038",
+   "campagne": "2020-2021",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5914
+  },
+  {
+   "num_parcelle": "Z6-0039",
+   "campagne": "2022-2023",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.3709
+  },
+  {
+   "num_parcelle": "Z6-0041",
+   "campagne": "2024-2025",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5135
+  },
+  {
+   "num_parcelle": "Z6-0042",
+   "campagne": "2019-2020",
+   "culture": "Autre",
+   "culture_majoritaire": "Blé tendre",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5964
+  },
+  {
+   "num_parcelle": "Z6-0045",
+   "campagne": "2020-2021",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.6396
+  },
+  {
+   "num_parcelle": "Z6-0046",
+   "campagne": "2019-2020",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.6482
+  },
+  {
+   "num_parcelle": "Z6-0047",
+   "campagne": "2020-2021",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.6081
+  },
+  {
+   "num_parcelle": "Z6-0048",
+   "campagne": "2022-2023",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5294
+  },
+  {
+   "num_parcelle": "Z6-0048",
+   "campagne": "2023-2024",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.3264
+  },
+  {
+   "num_parcelle": "Z6-0049",
+   "campagne": "2019-2020",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.5753
+  },
+  {
+   "num_parcelle": "Z6-0049",
+   "campagne": "2020-2021",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.6258
+  },
+  {
+   "num_parcelle": "Z6-0049",
+   "campagne": "2022-2023",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5703
+  },
+  {
+   "num_parcelle": "Z6-0049",
+   "campagne": "2023-2024",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5357
+  },
+  {
+   "num_parcelle": "Z6-0049",
+   "campagne": "2024-2025",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5675
+  },
+  {
+   "num_parcelle": "Z6-0051",
+   "campagne": "2019-2020",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.5811
+  },
+  {
+   "num_parcelle": "Z6-0051",
+   "campagne": "2020-2021",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.6041
+  },
+  {
+   "num_parcelle": "Z6-0051",
+   "campagne": "2021-2022",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5604
+  },
+  {
+   "num_parcelle": "Z6-0052",
+   "campagne": "2021-2022",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.7101
+  },
+  {
+   "num_parcelle": "Z6-0052",
+   "campagne": "2022-2023",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5845
+  },
+  {
+   "num_parcelle": "Z6-0053",
+   "campagne": "2019-2020",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 8,
+   "voisins": 10,
+   "distance_moyenne": 0.4002
+  },
+  {
+   "num_parcelle": "Z6-0053",
+   "campagne": "2023-2024",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.3599
+  },
+  {
+   "num_parcelle": "Z6-0054",
+   "campagne": "2023-2024",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.3696
+  },
+  {
+   "num_parcelle": "Z6-0055",
+   "campagne": "2020-2021",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.6787
+  },
+  {
+   "num_parcelle": "Z6-0055",
+   "campagne": "2024-2025",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5484
+  },
+  {
+   "num_parcelle": "Z6-0059",
+   "campagne": "2020-2021",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.4689
+  },
+  {
+   "num_parcelle": "Z6-0060",
+   "campagne": "2019-2020",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.6075
+  },
+  {
+   "num_parcelle": "Z6-0060",
+   "campagne": "2020-2021",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.5645
+  },
+  {
+   "num_parcelle": "Z6-0060",
+   "campagne": "2021-2022",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5348
+  },
+  {
+   "num_parcelle": "Z6-0060",
+   "campagne": "2024-2025",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.4972
+  },
+  {
+   "num_parcelle": "Z6-0061",
+   "campagne": "2019-2020",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.7858
+  },
+  {
+   "num_parcelle": "Z6-0061",
+   "campagne": "2020-2021",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.7207
+  },
+  {
+   "num_parcelle": "Z6-0061",
+   "campagne": "2021-2022",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.6109
+  },
+  {
+   "num_parcelle": "Z6-0061",
+   "campagne": "2022-2023",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.6063
+  },
+  {
+   "num_parcelle": "Z6-0061",
+   "campagne": "2023-2024",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5235
+  },
+  {
+   "num_parcelle": "Z6-0061",
+   "campagne": "2024-2025",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5078
+  },
+  {
+   "num_parcelle": "Z6-0062",
+   "campagne": "2020-2021",
+   "culture": "Autre",
+   "culture_majoritaire": "Blé tendre",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.4801
+  },
+  {
+   "num_parcelle": "Z6-0065",
+   "campagne": "2019-2020",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.522
+  },
+  {
+   "num_parcelle": "Z6-0065",
+   "campagne": "2020-2021",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.5557
+  },
+  {
+   "num_parcelle": "Z6-0065",
+   "campagne": "2023-2024",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5803
+  },
+  {
+   "num_parcelle": "Z6-0071",
+   "campagne": "2022-2023",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5054
+  },
+  {
+   "num_parcelle": "Z6-0071",
+   "campagne": "2023-2024",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.4147
+  },
+  {
+   "num_parcelle": "Z6-0074",
+   "campagne": "2024-2025",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5035
+  },
+  {
+   "num_parcelle": "Z6-0075",
+   "campagne": "2019-2020",
+   "culture": "Autre",
+   "culture_majoritaire": "Blé tendre",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.4047
+  },
+  {
+   "num_parcelle": "Z6-0075",
+   "campagne": "2022-2023",
+   "culture": "Autre",
+   "culture_majoritaire": "Blé tendre",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.4261
+  },
+  {
+   "num_parcelle": "Z6-0076",
+   "campagne": "2022-2023",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5699
+  },
+  {
+   "num_parcelle": "Z6-0078",
+   "campagne": "2019-2020",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.474
+  },
+  {
+   "num_parcelle": "Z6-0078",
+   "campagne": "2021-2022",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.3951
+  },
+  {
+   "num_parcelle": "Z6-0079",
+   "campagne": "2019-2020",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5427
+  },
+  {
+   "num_parcelle": "Z6-0079",
+   "campagne": "2020-2021",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5531
+  },
+  {
+   "num_parcelle": "Z6-0079",
+   "campagne": "2023-2024",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5865
+  },
+  {
+   "num_parcelle": "Z6-0079",
+   "campagne": "2024-2025",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.5374
+  },
+  {
+   "num_parcelle": "Z6-0080",
+   "campagne": "2019-2020",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.6777
+  },
+  {
+   "num_parcelle": "Z6-0080",
+   "campagne": "2020-2021",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.6213
+  },
+  {
+   "num_parcelle": "Z6-0081",
+   "campagne": "2025-2026",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.4975
+  },
+  {
+   "num_parcelle": "Z6-0083",
+   "campagne": "2021-2022",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.3257
+  },
+  {
+   "num_parcelle": "Z6-0087",
+   "campagne": "2021-2022",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.4346
+  },
+  {
+   "num_parcelle": "Z6-0088",
+   "campagne": "2022-2023",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.3474
+  },
+  {
+   "num_parcelle": "Z6-0090",
+   "campagne": "2020-2021",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5652
+  },
+  {
+   "num_parcelle": "Z6-0091",
+   "campagne": "2024-2025",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.7215
+  },
+  {
+   "num_parcelle": "Z6-0092",
+   "campagne": "2022-2023",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.8767
+  },
+  {
+   "num_parcelle": "Z6-0092",
+   "campagne": "2023-2024",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.8166
+  },
+  {
+   "num_parcelle": "Z6-0092",
+   "campagne": "2024-2025",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.6702
+  },
+  {
+   "num_parcelle": "Z6-0093",
+   "campagne": "2023-2024",
+   "culture": "Autre",
+   "culture_majoritaire": "Olivier",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.7378
+  },
+  {
+   "num_parcelle": "Z6-0094",
+   "campagne": "2019-2020",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5325
+  },
+  {
+   "num_parcelle": "Z6-0095",
+   "campagne": "2020-2021",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5665
+  },
+  {
+   "num_parcelle": "Z6-0095",
+   "campagne": "2021-2022",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5555
+  },
+  {
+   "num_parcelle": "Z6-0095",
+   "campagne": "2022-2023",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.558
+  },
+  {
+   "num_parcelle": "Z6-0095",
+   "campagne": "2025-2026",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.6443
+  },
+  {
+   "num_parcelle": "Z6-0096",
+   "campagne": "2020-2021",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.5883
+  },
+  {
+   "num_parcelle": "Z6-0097",
+   "campagne": "2025-2026",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.7105
+  },
+  {
+   "num_parcelle": "Z6-0098",
+   "campagne": "2023-2024",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.7063
+  },
+  {
+   "num_parcelle": "Z6-0098",
+   "campagne": "2024-2025",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.7575
+  },
+  {
+   "num_parcelle": "Z6-0098",
+   "campagne": "2025-2026",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.8126
+  },
+  {
+   "num_parcelle": "Z6-0100",
+   "campagne": "2019-2020",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5824
+  },
+  {
+   "num_parcelle": "Z6-0100",
+   "campagne": "2020-2021",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.6017
+  },
+  {
+   "num_parcelle": "Z6-0100",
+   "campagne": "2021-2022",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.6782
+  },
+  {
+   "num_parcelle": "Z6-0100",
+   "campagne": "2022-2023",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 7,
+   "voisins": 10,
+   "distance_moyenne": 0.5425
+  },
+  {
+   "num_parcelle": "Z6-0100",
+   "campagne": "2024-2025",
+   "culture": "Autre",
+   "culture_majoritaire": "Orge",
+   "votes": 6,
+   "voisins": 10,
+   "distance_moyenne": 0.5996
+  }
+ ],
+ "voisinage": {
+  "*": {
+   "voisins": 1050,
+   "meme_campagne": 0.359,
+   "meme_culture": 0.051,
+   "hasard_campagne": 0.143,
+   "hasard_culture": 0.086
+  },
+  "Agrumes": {
+   "voisins": 140,
+   "meme_campagne": 0.4,
+   "meme_culture": 0.0,
+   "hasard_campagne": 0.143,
+   "hasard_culture": 0.071
+  },
+  "Blé dur": {
+   "voisins": 140,
+   "meme_campagne": 0.379,
+   "meme_culture": 0.0,
+   "hasard_campagne": 0.143,
+   "hasard_culture": 0.071
+  },
+  "Blé tendre": {
+   "voisins": 70,
+   "meme_campagne": 0.157,
+   "meme_culture": 0.0,
+   "hasard_campagne": 0.143,
+   "hasard_culture": 0.0
+  },
+  "Jachère": {
+   "voisins": 70,
+   "meme_campagne": 0.171,
+   "meme_culture": 0.0,
+   "hasard_campagne": 0.143,
+   "hasard_culture": 0.0
+  },
+  "Luzerne": {
+   "voisins": 70,
+   "meme_campagne": 0.471,
+   "meme_culture": 0.0,
+   "hasard_campagne": 0.143,
+   "hasard_culture": 0.0
+  },
+  "Maraîchage": {
+   "voisins": 70,
+   "meme_campagne": 0.371,
+   "meme_culture": 0.0,
+   "hasard_campagne": 0.143,
+   "hasard_culture": 0.0
+  },
+  "Maïs": {
+   "voisins": 70,
+   "meme_campagne": 0.529,
+   "meme_culture": 0.0,
+   "hasard_campagne": 0.143,
+   "hasard_culture": 0.0
+  },
+  "Olivier": {
+   "voisins": 280,
+   "meme_campagne": 0.343,
+   "meme_culture": 0.182,
+   "hasard_campagne": 0.143,
+   "hasard_culture": 0.214
+  },
+  "Orge": {
+   "voisins": 140,
+   "meme_campagne": 0.379,
+   "meme_culture": 0.021,
+   "hasard_campagne": 0.143,
+   "hasard_culture": 0.071
+  }
+ },
+ "profils": 698,
+ "requete_ms_mediane": 1.7
+}

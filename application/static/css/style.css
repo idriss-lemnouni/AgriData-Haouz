@@ -1,0 +1,288 @@
+/* AgriParcelles (F1 à F7). Même langage que l'Observatoire (haouz.css) : la page est une feuille de carte, avec
+   un cartouche, des outils groupés en marge haute et, en marge basse, la lecture des coordonnées sous le curseur. */
+@font-face { font-family: "Barlow"; font-weight: 400; font-display: swap; src: url("../fonts/barlow-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Barlow"; font-weight: 500; font-display: swap; src: url("../fonts/barlow-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Barlow"; font-weight: 600; font-display: swap; src: url("../fonts/barlow-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Barlow Semi Condensed"; font-weight: 500; font-display: swap; src: url("../fonts/barlow-semi-condensed-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Barlow Semi Condensed"; font-weight: 600; font-display: swap; src: url("../fonts/barlow-semi-condensed-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Grec"; font-weight: 400; src: url("../fonts/ibm-plex-sans-greek-400-normal.woff2") format("woff2"); unicode-range: U+370-3FF; }
+
+:root {
+    --encre: #1d2a2e;
+    --encre-2: #56666a;
+    --encre-3: #7d8b8e;
+    --marge: #f4f6f5;
+    --fond: #e3e9e7;
+    --blanc: #fff;
+    --trait: #c8d1cf;
+    --trait-doux: #dfe5e3;
+    --seguia: #0d6a78;
+    --seguia-fonce: #0a5260;
+    --seguia-pale: #dcedef;
+    --olivier: #5f7426;
+    --chaud: #b0472b;
+    --erreur: #a1261c;
+    --texte: "Grec", "Barlow", system-ui, sans-serif;
+    --titre: "Grec", "Barlow Semi Condensed", "Barlow", system-ui, sans-serif;
+    --rayon: 4px;
+    font-size: 15px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    height: 100vh;
+    height: 100dvh;
+    display: grid;
+    grid-template: "barre barre" auto "plan panneau" 1fr "etat etat" auto / minmax(0, 1fr) auto;
+    font: 1rem/1.45 var(--texte);
+    font-variant-numeric: tabular-nums lining-nums;
+    color: var(--encre);
+    background: var(--fond);
+    overflow: hidden;
+}
+
+[hidden] { display: none !important; }
+h1, h2, h3, p, dl, dd, table { margin: 0; }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--seguia-fonce); text-underline-offset: 3px; }
+
+button {
+    display: inline-flex;
+    align-items: center;
+    gap: .4em;
+    min-height: 2rem;
+    padding: .25em .65em;
+    border: 1px solid var(--trait);
+    border-radius: var(--rayon);
+    background: var(--blanc);
+    cursor: pointer;
+    transition: border-color .12s, background-color .12s;
+}
+button:hover { border-color: var(--encre-2); }
+button:disabled { opacity: .45; cursor: default; }
+button.principal, #ouvrir-geostat { border-color: var(--seguia); background: var(--seguia); color: var(--blanc); font-weight: 500; }
+button.principal:hover, #ouvrir-geostat:hover { border-color: var(--seguia-fonce); background: var(--seguia-fonce); }
+button[aria-pressed="true"] { border-color: var(--encre); background: var(--encre); color: var(--blanc); }
+:focus-visible { outline: 2px solid var(--seguia); outline-offset: 2px; }
+#ouvrir-geostat:focus-visible { outline-color: var(--encre); }
+
+input, select { min-height: 2rem; padding: .2em .5em; border: 1px solid var(--trait); border-radius: var(--rayon); background: var(--blanc); }
+input[readonly] { background: var(--marge); }
+input[type="checkbox"], input[type="range"] { min-height: 0; padding: 0; accent-color: var(--seguia); }
+.erreur { color: var(--erreur); }
+.icone { width: 1.15em; height: 1.15em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Code de la fonction du cahier des charges */
+.code {
+    display: inline-block;
+    padding: 0 .35em;
+    border: 1px solid currentColor;
+    border-radius: 3px;
+    font: 500 .72rem/1.5 var(--texte);
+    opacity: .8;
+    white-space: nowrap;
+}
+
+/* ---------- Cartouche et outils ---------- */
+
+#barre {
+    grid-area: barre;
+    display: flex;
+    align-items: center;
+    gap: .5rem 1.1rem;
+    padding: .45rem 1rem;
+    border-bottom: 1px solid var(--encre);
+    background: var(--marge);
+}
+.cartouche { display: flex; align-items: center; gap: .65rem; color: inherit; text-decoration: none; white-space: nowrap; }
+.cartouche img { display: block; width: 34px; height: auto; }
+.cartouche strong { display: block; font: 600 1.3rem/1.05 var(--titre); }
+.cartouche small { display: block; font-size: .85rem; color: var(--encre-2); }
+.outils { display: flex; gap: .7rem; }
+.groupe { display: flex; }
+.groupe button { border-radius: 0; white-space: nowrap; }
+.groupe button + button { margin-left: -1px; }
+.groupe button:first-child { border-radius: var(--rayon) 0 0 var(--rayon); }
+.groupe button:last-child { border-radius: 0 var(--rayon) var(--rayon) 0; }
+.groupe button:hover, .groupe button:focus-visible { position: relative; z-index: 1; }
+
+/* F4 : la saisie de coordonnées vit dans la barre d'état, comme dans un SIG. Ancrée à droite, elle ne bouge pas
+   quand la lecture du curseur change de largeur. */
+#form-coordonnees { display: flex; gap: .4rem; align-items: center; padding-left: 1.6rem; border-left: 1px solid var(--trait); white-space: nowrap; }
+#form-coordonnees label { display: flex; align-items: center; gap: .3rem; color: var(--encre-2); }
+#form-coordonnees input { width: 5.4rem; min-height: 1.6rem; padding-block: 0; color: var(--encre); }
+#form-coordonnees button { min-height: 1.6rem; padding-block: 0; }
+#erreur-coordonnees { margin: 0 0 0 .4rem; font-weight: 600; }
+#erreur-coordonnees:empty { display: none; }
+#ouvrir-geostat { margin-left: auto; padding: .35em .8em; white-space: nowrap; }
+#vers-observatoire { display: inline-flex; align-items: center; gap: .4em; padding: .35em .2em; border-bottom: 2px solid transparent; color: var(--encre-2); text-decoration: none; white-space: nowrap; }
+#vers-observatoire:hover { border-bottom-color: var(--seguia); color: var(--encre); }
+
+/* ---------- Carte ---------- */
+
+#plan { grid-area: plan; position: relative; min-width: 0; min-height: 0; }
+#map { height: 100%; background: #d6ddda; font-family: var(--texte); }
+.contour-maroc { stroke: #f4f1e6; }
+.zone-z6 { stroke: #f5c451; stroke-dasharray: 7 5; }
+.parcelle { stroke: #f2dc5c; fill: #f2dc5c; }
+/* À l'échelle de la province, une parcelle de 3 ha ne couvre que quelques pixels : un trait épais la garde visible. */
+.zoom-faible .parcelle { stroke-width: 7px; stroke-linejoin: round; }
+.fond-local .contour-maroc { stroke: var(--encre-2); }
+.fond-local .zone-z6 { stroke: var(--encre); }
+.fond-local .parcelle { stroke: var(--olivier); fill: var(--olivier); }
+.mode-geostat .zone-z6 { display: none; }
+.mode-geostat .parcelle { stroke: var(--encre); stroke-width: 1px; fill-opacity: 0; }
+.parcelle.choisie { stroke: #19b7c4; stroke-width: 5px; }
+.contour-f7 { stroke: var(--encre); stroke-width: 1.6px; }
+.selection, .selection .leaflet-interactive { cursor: crosshair; }
+#map .leaflet-bar, #map .leaflet-control-layers { border: 1px solid var(--encre); border-radius: var(--rayon); box-shadow: none; }
+#map .leaflet-bar a { color: var(--encre); background: var(--marge); border-radius: 0; }
+#map .leaflet-control-layers-expanded { padding: .5rem .75rem; background: var(--marge); color: var(--encre); line-height: 1.6; }
+#map .leaflet-control-scale-line { background: rgba(244, 246, 245, .88); border-color: var(--encre); color: var(--encre); text-shadow: none; }
+#map .leaflet-popup-content-wrapper { border-radius: var(--rayon); box-shadow: 0 0 0 1px var(--encre); background: var(--marge); color: var(--encre); }
+#map .leaflet-popup-tip { box-shadow: 0 0 0 1px var(--encre); background: var(--marge); }
+#map .leaflet-popup-content { margin: .8rem 1rem; font-size: 1rem; line-height: 1.45; }
+#map .leaflet-popup-content p { margin: .4rem 0 0; }
+.leaflet-tooltip { border: 1px solid var(--encre); border-radius: var(--rayon); box-shadow: none; font-family: var(--texte); }
+.fiche h3 { font: 600 1.15rem/1.2 var(--titre); }
+.fiche dl, dl.mesures { display: grid; grid-template-columns: auto 1fr; gap: .1rem .9rem; margin-top: .4rem; }
+.fiche dt, dl.mesures dt { color: var(--encre-2); }
+.fiche .estimation { font-weight: 600; font-size: 1.15rem; white-space: nowrap; }
+.fiche dl.chiffres dd, dl.mesures dd { text-align: right; white-space: nowrap; }
+.fiche dl.chiffres dd.texte { grid-column: 1 / -1; text-align: left; white-space: normal; }
+.actions { display: flex; gap: .45rem; justify-content: flex-end; margin-top: .7rem; }
+
+/* Volet de comparaison température / incertitude */
+.volet { position: absolute; top: 0; bottom: 0; z-index: 650; width: 0; border-left: 2px solid var(--encre); cursor: ew-resize; touch-action: none; }
+.volet::before { content: "↔"; position: absolute; top: 50%; left: -1.15rem; width: 2.2rem; height: 2.2rem; display: grid; place-items: center; border-radius: 50%; background: var(--encre); color: var(--blanc); font: 1.15rem var(--texte); }
+.volet span { position: absolute; top: .7rem; padding: .25em .6em; border-radius: var(--rayon); background: var(--encre); color: var(--blanc); white-space: nowrap; }
+.volet span:first-child { right: .6rem; }
+.volet span:last-child { left: .6rem; }
+
+/* ---------- Panneau F7 ---------- */
+
+#geostat-panel { grid-area: panneau; display: flex; flex-direction: column; width: 31rem; min-height: 0; border-left: 1px solid var(--encre); background: var(--marge); }
+#geostat-panel > header { display: flex; align-items: start; gap: .5rem; padding: .9rem 1.05rem .3rem; }
+#geostat-panel > header div { flex: 1; }
+#geostat-panel h2 { font: 600 1.45rem/1.15 var(--titre); }
+#geostat-panel header p, .note { color: var(--encre-2); }
+#f7-variante { padding: 0 1.05rem .6rem; }
+#f7-variante button { margin-top: .3rem; }
+#geostat-panel [role="tablist"] { display: flex; gap: .2rem; padding: 0 1.05rem; border-bottom: 1px solid var(--trait); }
+#geostat-panel [role="tab"] { min-height: 0; margin-bottom: -1px; padding: .4em .45em; border: 0; border-bottom: 2px solid transparent; border-radius: 0; background: none; color: var(--encre-2); }
+#geostat-panel [role="tab"]:hover { color: var(--encre); border-bottom-color: var(--trait); }
+#geostat-panel [role="tab"][aria-selected="true"] { color: var(--encre); border-bottom-color: var(--seguia); font-weight: 600; }
+.rubriques { flex: 1; overflow-y: auto; padding: .2rem 1.05rem 1.1rem; }
+#geostat-panel h3 { margin: 1rem 0 .4rem; font: 600 1.05rem/1.25 var(--titre); }
+.bloc { display: grid; gap: .45rem; justify-items: start; padding-top: .9rem; border-top: 1px solid var(--trait); }
+.case { display: flex; gap: .5rem; align-items: center; cursor: pointer; }
+
+.couche { padding: .8rem 0; border-bottom: 1px solid var(--trait-doux); }
+.couche:last-child { border: 0; }
+.couche-titre { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+.couche-titre .case { font-weight: 600; }
+.curseur { font-weight: 600; white-space: nowrap; }
+.opacite { display: grid; grid-template-columns: auto 1fr 3.2rem; gap: .6rem; align-items: center; margin: .35rem 0 .5rem; color: var(--encre-2); }
+.opacite output { text-align: right; }
+.classes { width: 100%; border-collapse: collapse; font-size: .92rem; }
+.classes td { height: 1.5rem; padding: 0; }
+.classes td:first-child { width: 1.8rem; }
+.classes td:nth-child(2) { width: 1%; padding: 0 .8em 0 .6em; white-space: nowrap; }
+.classes td:last-child { width: 3.2rem; text-align: right; color: var(--encre-2); }
+.classes i { display: block; height: 1.5rem; }
+.classes b { display: block; height: .8rem; background: var(--trait); }
+.classes tr.courant td { background: var(--seguia-pale); font-weight: 600; }
+.classes tr.courant td:first-child { box-shadow: -4px 0 0 var(--encre); }
+.classes tr.courant b { background: var(--encre-2); }
+
+.graphique { display: block; width: 100%; font: 11px var(--texte); fill: var(--encre-2); }
+.graphique .valeur { fill: var(--encre); font-weight: 600; }
+.graphique .axe { stroke: var(--encre); }
+.graphique .maille { stroke: var(--trait); stroke-dasharray: 2 3; }
+.graphique .repere { stroke: var(--chaud); stroke-dasharray: 5 4; }
+.graphique .courbe { fill: none; stroke: var(--seguia); stroke-width: 2; }
+.graphique .mesure { fill: var(--encre); fill-opacity: .75; }
+.formule { padding: .5rem .75rem; border-left: 3px solid var(--seguia); background: var(--blanc); font-size: .98rem; }
+
+.tableau { width: 100%; border-collapse: collapse; font-size: .88rem; }
+.tableau th { padding: .3rem .25rem; text-align: right; font-weight: 600; font-size: .8rem; color: var(--encre-2); border-bottom: 1px solid var(--encre); }
+.tableau th:first-child { text-align: left; }
+.tableau td { padding: .25rem .25rem; text-align: right; border-bottom: 1px solid var(--trait-doux); }
+.tableau td:first-child { text-align: left; }
+.tableau td button, .tableau td button[aria-pressed="true"] { min-height: 0; padding: .15em .3em; border-color: transparent; background: none; color: inherit; white-space: nowrap; font-weight: inherit; }
+.tableau tbody tr { cursor: pointer; }
+.tableau tbody tr:hover td { background: var(--blanc); }
+.tableau tr.retenu td { font-weight: 600; }
+.tableau tr.retenu td:first-child { box-shadow: inset 3px 0 0 var(--seguia); }
+.tableau tr.affiche td { background: var(--seguia-pale); }
+.liste-parcelles { display: grid; grid-template-columns: 1fr 1fr; gap: .3rem; margin: 0; padding: 0; list-style: none; }
+.liste-parcelles button { width: 100%; justify-content: space-between; }
+.liste-parcelles span { color: var(--encre-2); }
+
+/* ---------- Marge basse : lecture sous le curseur ---------- */
+
+#etat-carte { grid-area: etat; display: flex; gap: 1.6rem; align-items: center; min-height: 2rem; padding: .2rem 1rem; border-top: 1px solid var(--encre); background: var(--marge); white-space: pre; overflow: hidden; font-size: .92rem; }
+#etat-carte .lecture { display: none; font-weight: 600; }
+#coordonnees, #coordonnees-utm, #etat-carte .lecture { font-variant-numeric: tabular-nums; }
+.mode-geostat #etat-carte .lecture { display: inline; }
+#message { min-width: 0; margin-left: auto; color: var(--encre-2); overflow: hidden; text-overflow: ellipsis; }
+
+/* ---------- Formulaire F5 et fenêtre F6 ---------- */
+
+dialog { width: 23rem; padding: 1.15rem 1.35rem; border: 1px solid var(--encre); border-radius: var(--rayon); background: var(--marge); color: inherit; }
+dialog::backdrop { background: rgba(29, 42, 46, .45); }
+#form-parcelle, #form-ndvi { display: grid; gap: .65rem; }
+#form-parcelle h2 { font: 600 1.3rem/1.2 var(--titre); }
+#form-parcelle label, #form-ndvi label { display: grid; gap: .15rem; color: var(--encre-2); }
+#form-parcelle label input, #form-parcelle label select, #form-ndvi label input { color: var(--encre); }
+#fenetre-ndvi { position: fixed; top: 5rem; left: 30%; z-index: 2000; width: 25rem; border: 1px solid var(--encre); border-radius: var(--rayon); background: var(--marge); overflow: hidden; }
+#poignee-ndvi { display: flex; justify-content: space-between; align-items: center; padding: .4rem .5rem .4rem .9rem; border-bottom: 1px solid var(--trait); font: 600 1.02rem var(--titre); cursor: move; user-select: none; touch-action: none; }
+#poignee-ndvi button { min-height: 0; padding: .2em; border-color: transparent; background: none; }
+#cadre-ndvi { display: block; width: 100%; height: 25rem; border: 0; }
+.page-ndvi { display: block; height: auto; padding: 1rem; background: var(--marge); overflow: auto; }
+.page-ndvi #form-ndvi button { justify-self: start; }
+.page-ndvi #etat, .page-ndvi #resultat { margin-top: .8rem; }
+.page-ndvi #resultat { display: grid; gap: .25rem; padding: .7rem .8rem; border-left: 3px solid var(--olivier); background: var(--blanc); }
+.page-ndvi #source-ndvi { font-size: .85rem; color: var(--encre-2); }
+.chargement { display: inline-block; width: .9em; height: .9em; border: 2px solid var(--trait); border-top-color: var(--seguia); border-radius: 50%; animation: tourner .8s linear infinite; }
+@keyframes tourner { to { transform: rotate(1turn); } }
+@media (prefers-reduced-motion: reduce) {
+    .chargement { animation-duration: 4s; }
+    button { transition: none; }
+}
+
+/* ---------- Présentation : carte et légendes agrandies, outils secondaires masqués ---------- */
+
+:root:has(body.presentation) { font-size: 18px; }
+.presentation .outils, .presentation #form-coordonnees, .presentation #map .leaflet-control-layers, .presentation #map .leaflet-control-zoom { display: none; }
+.presentation #barre { padding-block: .3rem; }
+.presentation #ouvrir-geostat { margin-left: auto; padding-block: .25em; }
+.presentation #geostat-panel { width: 28.5rem; }
+.presentation #geostat-panel h2 { font-size: 1.25rem; }
+.presentation .opacite, .presentation .note { display: none; }
+.presentation .classes { font-size: 1rem; }
+.presentation .classes i, .presentation .classes td { height: 1.75rem; }
+
+@media (max-width: 1400px) {
+    :root { font-size: 14px; }
+    :root:has(body.presentation) { font-size: 16px; }
+    #barre { gap: .5rem .8rem; }
+}
+
+@media (max-width: 1240px) {
+    #barre { flex-wrap: wrap; }
+}
+
+@media (max-width: 760px) {
+    body { grid-template: "barre" auto "plan" 1fr "panneau" auto "etat" auto / minmax(0, 1fr); }
+    #geostat-panel { width: 100%; height: 45vh; border-left: 0; border-top: 1px solid var(--encre); }
+    .outils { max-width: 100%; overflow-x: auto; }
+    .cartouche small, #message { display: none; }
+    .mode-geostat .outils, .mode-geostat #form-coordonnees, .mode-geostat #map .leaflet-control-layers { display: none; }
+    #form-coordonnees { padding-left: 0; border-left: 0; }
+    #form-coordonnees input { width: 4.5rem; }
+    #etat-carte { flex-wrap: wrap; gap: 0 1rem; font-size: .85rem; }
+    #fenetre-ndvi { left: 2vw; width: 96vw; }
+}

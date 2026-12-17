@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <title>NDVI Sentinel-2</title>
+    <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='img/favicon.svg') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="{{ url_for('static', filename='js/ndvi.js') }}" defer></script>
+</head>
+<body class="page-ndvi">
+    <form id="form-ndvi">
+        <label>Numéro de parcelle <input name="num_parcelle" value="{{ numero }}" readonly></label>
+        <label>Date de début <input name="debut" type="date" value="{{ il_y_a_60_jours }}" min="2019-01-01" max="{{ aujourd_hui }}" required></label>
+        <label>Date de fin <input name="fin" type="date" value="{{ aujourd_hui }}" min="2019-01-01" max="{{ aujourd_hui }}" required></label>
+        <p id="source-ndvi">Source : {{ source }}. Connexion Internet nécessaire.</p>
+        <button class="principal">Calculer le NDVI</button>
+    </form>
+    <p id="etat" role="status"></p>
+    <div id="resultat" hidden>
+        <p>NDVI moyen : <strong id="valeur"></strong></p>
+        <p>Images utilisées : <strong id="nb-images"></strong></p>
+        <p id="interpretation"></p>
+    </div>
+</body>
+</html>

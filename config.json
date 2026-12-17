@@ -1,0 +1,14 @@
+{
+  "_description": "Paramètres de la zone d'étude Z6 (province d'Al Haouz), lus par scripts/commun.py et application/geostat.py (source unique). Le polygone est dans data/zone/zone_z6_utm29n.geojson ; centre = origine de la tendance (centroïde arrondi de la province).",
+  "zone": "Z6 · Province d'Al Haouz",
+  "zone_polygone": "data/zone/zone_z6_utm29n.geojson",
+  "zone_source": "FAO GAUL 2025, niveau 2 (Google Earth Engine)",
+  "centre_lon": -7.86,
+  "centre_lat": 31.31,
+  "epsg": 32629,
+  "pas_grille_m": 500,
+  "echelle_tendance_m": 10000,
+  "echelle_altitude_m": 100,
+  "nb_classes_variogramme": 10,
+  "fraction_portee": 0.55
+}

@@ -1,0 +1,16 @@
+{
+ "mesure_le": "2026-12-10T08:14:22+00:00",
+ "debut": "2026-12-05T00:00:00+00:00",
+ "fin": "2026-12-10T07:55:00+00:00",
+ "minutes": 7676,
+ "parcelles": 100,
+ "grille": 3070400,
+ "presentes": 3069637,
+ "absentes": 763,
+ "regenerees": 3072651,
+ "a_publier": 720,
+ "historique_direct_min": 7416,
+ "pannes_direct": 763,
+ "absentes_pannes_direct": 763,
+ "absentes_hors_pannes": 0
+}

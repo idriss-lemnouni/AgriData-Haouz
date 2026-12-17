@@ -1,0 +1,642 @@
+{
+  "selected": {
+    "name": "gaussian",
+    "nugget": 0.1938369196796513,
+    "partial_sill": 0.9716362214053103,
+    "range_km": 26.07557011587817,
+    "slope": null,
+    "weighted_rmse": 0.17702105407806967,
+    "boundary_fit": false,
+    "sill": 1.1654731410849615,
+    "method": "ordinary"
+  },
+  "expression": "h > 0 : c₀ + c·[1 − exp(−3h²/a²)].",
+  "models": [
+    {
+      "name": "spherical",
+      "nugget": 0.01904873656113766,
+      "partial_sill": 1.1459499429174584,
+      "range_km": 30.54519720086283,
+      "slope": null,
+      "weighted_rmse": 0.17225501271699326,
+      "boundary_fit": false,
+      "sill": 1.164998679478596,
+      "method": "ordinary"
+    },
+    {
+      "name": "exponential",
+      "nugget": 3.888593637515344e-19,
+      "partial_sill": 1.262952768565006,
+      "range_km": 43.43504342016036,
+      "slope": null,
+      "weighted_rmse": 0.19731048864833575,
+      "boundary_fit": true,
+      "sill": 1.262952768565006,
+      "method": "ordinary"
+    },
+    {
+      "name": "gaussian",
+      "nugget": 0.1938369196796513,
+      "partial_sill": 0.9716362214053103,
+      "range_km": 26.07557011587817,
+      "slope": null,
+      "weighted_rmse": 0.17702105407806967,
+      "boundary_fit": false,
+      "sill": 1.1654731410849615,
+      "method": "ordinary"
+    },
+    {
+      "name": "linear",
+      "nugget": 0.37840226232604196,
+      "partial_sill": null,
+      "range_km": null,
+      "slope": 0.02286589337600991,
+      "weighted_rmse": 0.25312789224534654,
+      "boundary_fit": false,
+      "sill": null,
+      "method": "ordinary"
+    },
+    {
+      "name": "spherical",
+      "nugget": 0.1403996219257343,
+      "partial_sill": 0.687426015378456,
+      "range_km": 24.145879398066363,
+      "slope": null,
+      "weighted_rmse": 0.08751439150482575,
+      "boundary_fit": false,
+      "sill": 0.8278256373041903,
+      "method": "universal"
+    },
+    {
+      "name": "exponential",
+      "nugget": 2.578121957055672e-17,
+      "partial_sill": 0.8536864397496345,
+      "range_km": 26.4408696068171,
+      "slope": null,
+      "weighted_rmse": 0.08919800188420336,
+      "boundary_fit": true,
+      "sill": 0.8536864397496345,
+      "method": "universal"
+    },
+    {
+      "name": "gaussian",
+      "nugget": 0.22037748472662272,
+      "partial_sill": 0.6001883379284046,
+      "range_km": 19.27631351913881,
+      "slope": null,
+      "weighted_rmse": 0.08584468621078642,
+      "boundary_fit": false,
+      "sill": 0.8205658226550274,
+      "method": "universal"
+    },
+    {
+      "name": "linear",
+      "nugget": 0.4340562933045397,
+      "partial_sill": null,
+      "range_km": null,
+      "slope": 0.012269421018368943,
+      "weighted_rmse": 0.1451358937899859,
+      "boundary_fit": false,
+      "sill": null,
+      "method": "universal"
+    },
+    {
+      "name": "spherical",
+      "nugget": 0.03657197181843293,
+      "partial_sill": 0.7194967870702886,
+      "range_km": 17.80989918503935,
+      "slope": null,
+      "weighted_rmse": 0.08852704155679153,
+      "boundary_fit": false,
+      "sill": 0.7560687588887216,
+      "method": "external"
+    },
+    {
+      "name": "exponential",
+      "nugget": 1.845402987140422e-22,
+      "partial_sill": 0.7724676048760801,
+      "range_km": 20.53368674032279,
+      "slope": null,
+      "weighted_rmse": 0.10290152299731306,
+      "boundary_fit": true,
+      "sill": 0.7724676048760801,
+      "method": "external"
+    },
+    {
+      "name": "gaussian",
+      "nugget": 0.16366408945807975,
+      "partial_sill": 0.5960576152125527,
+      "range_km": 15.66385977728698,
+      "slope": null,
+      "weighted_rmse": 0.09015518297388705,
+      "boundary_fit": false,
+      "sill": 0.7597217046706325,
+      "method": "external"
+    },
+    {
+      "name": "linear",
+      "nugget": 0.49527964576732053,
+      "partial_sill": null,
+      "range_km": null,
+      "slope": 0.007855646361583505,
+      "weighted_rmse": 0.16677964773106227,
+      "boundary_fit": false,
+      "sill": null,
+      "method": "external"
+    }
+  ],
+  "validation": {
+    "N_valid": 100,
+    "ME": -0.022497941410950482,
+    "MAE": 0.4515279788592153,
+    "RMSE": 0.6250208686146911,
+    "Mean_standardized_error": -0.023266033095185507,
+    "RMS_standardized_error": 1.1909398304722874,
+    "coverage_95": 0.87
+  },
+  "validation_block": {
+    "N_valid": 100,
+    "ME": -0.02548064814162885,
+    "MAE": 0.5609010077032717,
+    "RMSE": 0.7705996341948723,
+    "Mean_standardized_error": -0.07416896318847735,
+    "RMS_standardized_error": 1.0989368464096052,
+    "coverage_95": 0.92
+  },
+  "sensitivities": {
+    "loo_sans_purge": {
+      "N_valid": 100,
+      "ME": -0.019548773068754455,
+      "MAE": 0.4488669912446157,
+      "RMSE": 0.6235981972529698,
+      "Mean_standardized_error": -0.017883225687170445,
+      "RMS_standardized_error": 1.1886028409195624,
+      "coverage_95": 0.87
+    },
+    "sans_signalements": {
+      "N_valid": 94,
+      "ME": -0.01477124137790443,
+      "MAE": 0.40062581817739673,
+      "RMSE": 0.5090313479332865,
+      "Mean_standardized_error": -0.01602254078804698,
+      "RMS_standardized_error": 1.099182116451678,
+      "coverage_95": 0.8829787234042553
+    },
+    "modele_complet_memes_cibles": {
+      "N_valid": 94,
+      "ME": 0.040931668553185925,
+      "MAE": 0.38992895057663646,
+      "RMSE": 0.5004909862269742,
+      "Mean_standardized_error": 0.08116849621302388,
+      "RMS_standardized_error": 1.0281961786149012,
+      "coverage_95": 0.9148936170212766
+    },
+    "parametres_sans_signalements": {
+      "name": "gaussian",
+      "nugget": 0.16420767441014592,
+      "partial_sill": 0.542262211244003,
+      "range_km": 24.24621318820748,
+      "slope": null,
+      "weighted_rmse": 0.08616316589901893,
+      "boundary_fit": false,
+      "sill": 0.7064698856541489,
+      "method": "ordinary"
+    }
+  },
+  "experimental": {
+    "maxlag_km": 46.26822995737327,
+    "max_distance_km": 84.1240544679514,
+    "n_pairs": 4950,
+    "n_pairs_purged": 27,
+    "class_width_km": 4.626822995737327,
+    "range_upper_bound_km": 84.1240544679514,
+    "first_pairs": 355,
+    "first_gamma": 0.22852178170764875,
+    "last_gamma": 0.6823608911041307,
+    "min_pairs_from_class_2": {
+      "ordinary": 174,
+      "universal": 174,
+      "external": 174
+    },
+    "directions": {
+      "0": {
+        "pairs": 457,
+        "short_gamma": 0.3429794460124606,
+        "mean_gamma": 0.7737196365044662,
+        "pairs_per_class": [
+          78,
+          151,
+          132,
+          96,
+          34,
+          25,
+          14,
+          4,
+          1,
+          0
+        ],
+        "gamma": [
+          0.16967991100943106,
+          0.3429794460124606,
+          0.6725380410208471,
+          1.3003631990804456,
+          1.3830375853991468,
+          5.75769886201142,
+          6.489295027063792,
+          4.981388980326832,
+          3.769726534859522,
+          NaN
+        ]
+      },
+      "45": {
+        "pairs": 2058,
+        "short_gamma": 0.30340287702562346,
+        "mean_gamma": 0.7338123892616975,
+        "pairs_per_class": [
+          88,
+          155,
+          224,
+          287,
+          314,
+          247,
+          214,
+          223,
+          255,
+          139
+        ],
+        "gamma": [
+          0.2844602195457529,
+          0.30340287702562346,
+          0.5342239921314799,
+          0.7200001829773143,
+          0.7715192549870517,
+          0.9758340359041551,
+          1.0949627465395753,
+          1.0878492729642972,
+          0.9973219027825109,
+          0.5685494077592127
+        ]
+      },
+      "90": {
+        "pairs": 1097,
+        "short_gamma": 0.4763249019208646,
+        "mean_gamma": 0.9082400068186425,
+        "pairs_per_class": [
+          81,
+          158,
+          172,
+          209,
+          187,
+          140,
+          82,
+          63,
+          51,
+          35
+        ],
+        "gamma": [
+          0.2971914468183065,
+          0.4763249019208646,
+          0.6065845166019601,
+          0.6835273815172802,
+          0.8009580417113167,
+          1.1450895654421736,
+          1.8457531149876074,
+          0.9487566308328971,
+          1.1438594005372147,
+          1.1343550678168046
+        ]
+      },
+      "135": {
+        "pairs": 369,
+        "short_gamma": 0.5219211843002973,
+        "mean_gamma": 0.6908396035412148,
+        "pairs_per_class": [
+          108,
+          146,
+          124,
+          75,
+          18,
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gamma": [
+          0.1739369716219501,
+          0.5219211843002973,
+          0.6658543714559295,
+          1.4016458867866823,
+          1.815000716782931,
+          3.584250255594881,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ]
+      }
+    },
+    "direction_ratio": 1.314690128016753,
+    "directions_residus": {
+      "universal": {
+        "0": {
+          "pairs": 457,
+          "short_gamma": 0.5051900497599081,
+          "mean_gamma": 0.8343571457682817,
+          "pairs_per_class": [
+            78,
+            151,
+            132,
+            96,
+            34,
+            25,
+            14,
+            4,
+            1,
+            0
+          ],
+          "gamma": [
+            0.20376746210906901,
+            0.5051900497599081,
+            0.9923712566155274,
+            1.4626198497819578,
+            1.0078371105749455,
+            2.6799554491988182,
+            2.3795326813645734,
+            1.693775463524325,
+            0.7540302341414593,
+            NaN
+          ]
+        },
+        "45": {
+          "pairs": 2058,
+          "short_gamma": 0.32562303475376475,
+          "mean_gamma": 0.6787553974047796,
+          "pairs_per_class": [
+            88,
+            155,
+            224,
+            287,
+            314,
+            247,
+            214,
+            223,
+            255,
+            139
+          ],
+          "gamma": [
+            0.29942979841873724,
+            0.32562303475376475,
+            0.6472588423699418,
+            0.7830980293992088,
+            0.7679223469588055,
+            0.9051199142034573,
+            1.0223564299324115,
+            0.9271826471066782,
+            0.6713451185216073,
+            0.43821781238318386
+          ]
+        },
+        "90": {
+          "pairs": 1097,
+          "short_gamma": 0.37486080753233464,
+          "mean_gamma": 0.6396784702301017,
+          "pairs_per_class": [
+            81,
+            158,
+            172,
+            209,
+            187,
+            140,
+            82,
+            63,
+            51,
+            35
+          ],
+          "gamma": [
+            0.28343227928325915,
+            0.37486080753233464,
+            0.4536279461489196,
+            0.46474515803931077,
+            0.4922505567359011,
+            0.5162358574264281,
+            0.7813264101288472,
+            0.6471967786955892,
+            1.0458925460574415,
+            1.3372163622529853
+          ]
+        },
+        "135": {
+          "pairs": 369,
+          "short_gamma": 0.5234982426799888,
+          "mean_gamma": 0.46347137236353053,
+          "pairs_per_class": [
+            108,
+            146,
+            124,
+            75,
+            18,
+            6,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gamma": [
+            0.2166338220423721,
+            0.5234982426799888,
+            0.3705659794322781,
+            0.743187445299483,
+            0.7845231989273912,
+            0.8414106282057516,
+            NaN,
+            NaN,
+            NaN,
+            NaN
+          ]
+        }
+      },
+      "external": {
+        "0": {
+          "pairs": 457,
+          "short_gamma": 0.4705428540320624,
+          "mean_gamma": 0.831014663511994,
+          "pairs_per_class": [
+            78,
+            151,
+            132,
+            96,
+            34,
+            25,
+            14,
+            4,
+            1,
+            0
+          ],
+          "gamma": [
+            0.19698764297313828,
+            0.4705428540320624,
+            0.9412835810855257,
+            1.4401293650194464,
+            1.1061298744497974,
+            1.6846720733974216,
+            1.5369281762569327,
+            1.0628896125691478,
+            0.8708004909820123,
+            NaN
+          ]
+        },
+        "45": {
+          "pairs": 2058,
+          "short_gamma": 0.3384239700549326,
+          "mean_gamma": 0.6431534183665323,
+          "pairs_per_class": [
+            88,
+            155,
+            224,
+            287,
+            314,
+            247,
+            214,
+            223,
+            255,
+            139
+          ],
+          "gamma": [
+            0.29454708323066736,
+            0.3384239700549326,
+            0.6804127940793636,
+            0.8611538810011108,
+            0.8509881079304701,
+            0.8780089716097259,
+            0.89509412137637,
+            0.8013826012082983,
+            0.4878753223164292,
+            0.3436473308579554
+          ]
+        },
+        "90": {
+          "pairs": 1097,
+          "short_gamma": 0.3947145353155578,
+          "mean_gamma": 0.6231107962603272,
+          "pairs_per_class": [
+            81,
+            158,
+            172,
+            209,
+            187,
+            140,
+            82,
+            63,
+            51,
+            35
+          ],
+          "gamma": [
+            0.28966975375438675,
+            0.3947145353155578,
+            0.47534738908147706,
+            0.5036242712523971,
+            0.5577493075513598,
+            0.5706611329027738,
+            0.7432560277624356,
+            0.6568229152189144,
+            0.923729108722029,
+            1.1155335210419393
+          ]
+        },
+        "135": {
+          "pairs": 369,
+          "short_gamma": 0.4849548704720953,
+          "mean_gamma": 0.44015561571245243,
+          "pairs_per_class": [
+            108,
+            146,
+            124,
+            75,
+            18,
+            6,
+            0,
+            0,
+            0,
+            0
+          ],
+          "gamma": [
+            0.2022676025641017,
+            0.4849548704720953,
+            0.37610457413400183,
+            0.6972954156796111,
+            0.5722507910844103,
+            1.0298844596209111,
+            NaN,
+            NaN,
+            NaN,
+            NaN
+          ]
+        }
+      }
+    },
+    "direction_ratio_residus": {
+      "universal": 1.8002344816107465,
+      "external": 1.8880019562328711
+    }
+  },
+  "min_training_points": 92,
+  "block_counts": [
+    40,
+    10,
+    40,
+    10
+  ],
+  "baseline": {
+    "mean": {
+      "point": 0.8978236197040174,
+      "blocks": 0.9446605317183017
+    },
+    "ols_xy": {
+      "point": 0.8319881215565522,
+      "blocks": 1.1115805794667588
+    },
+    "ols_xy_altitude": {
+      "point": 0.8549900762566851,
+      "blocks": 1.1197536880374876
+    }
+  },
+  "variance": 0.7974747164175664,
+  "variance_residus": {
+    "universal": 0.6393242074016477,
+    "external": 0.6130688938168288
+  },
+  "selection": {
+    "regle": "RMSSE dans [0,7 ; 1,3] au point et en blocs ; plus petite RMSE en blocs ; départage par la RMSE au point si écart < 0,02 °C",
+    "retenue": "gaussian_ordinary",
+    "admissibles": [
+      "gaussian_ordinary",
+      "exponential_ordinary",
+      "linear_ordinary",
+      "exponential_universal",
+      "exponential_external",
+      "linear_external",
+      "gaussian_external"
+    ],
+    "ex_aequo": [
+      "gaussian_ordinary"
+    ],
+    "departage": false,
+    "derive_exploration": "universal",
+    "coherent_exploration": false,
+    "classement": [
+      "gaussian_ordinary",
+      "exponential_ordinary",
+      "linear_ordinary",
+      "exponential_universal",
+      "exponential_external",
+      "linear_external",
+      "gaussian_external",
+      "spherical_ordinary",
+      "linear_universal",
+      "gaussian_universal",
+      "spherical_universal",
+      "spherical_external"
+    ]
+  }
+}

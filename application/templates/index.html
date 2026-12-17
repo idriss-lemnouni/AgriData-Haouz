@@ -1,0 +1,120 @@
+{% macro icone(nom) %}<svg class="icone" aria-hidden="true"><use href="{{ url_for('static', filename='img/icones.svg') }}#{{ nom }}"/></svg>{% endmacro -%}
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AgriParcelles, province d’Al Haouz</title>
+    <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='img/favicon.svg') }}">
+    <link rel="preload" href="{{ url_for('static', filename='fonts/barlow-latin-400-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="{{ url_for('static', filename='fonts/barlow-semi-condensed-latin-600-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="{{ url_for('static', filename='vendor/leaflet.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='vendor/leaflet-geoman.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="{{ url_for('static', filename='vendor/leaflet.js') }}" defer></script>
+    <script src="{{ url_for('static', filename='vendor/leaflet-geoman.js') }}" defer></script>
+    <script src="{{ url_for('static', filename='js/utm.js') }}" defer></script>
+    <script src="{{ url_for('static', filename='js/graphiques.js') }}" defer></script>
+    <script src="{{ url_for('static', filename='js/map.js') }}" defer></script>
+    <script src="{{ url_for('static', filename='js/geostat.js') }}" defer></script>
+</head>
+<body>
+    <header id="barre">
+        <a class="cartouche" href="/" aria-label="AgriParcelles, retour à la vue d’ensemble">
+            <img src="{{ url_for('static', filename='img/situation.svg') }}" alt="" width="34" height="37">
+            <span>
+                <strong>AgriParcelles</strong>
+                <small>Province d’Al Haouz, zone Z6</small>
+            </span>
+        </a>
+        <div class="outils" role="toolbar" aria-label="Outils de la carte">
+            <div class="groupe" role="group" aria-label="Cadrer la carte">
+                <button id="vue-maroc" type="button">{{ icone('pays') }}Maroc</button>
+                <button id="vue-zone" type="button">{{ icone('zone') }}Zone Z6</button>
+            </div>
+            <div class="groupe" role="group" aria-label="Parcelles">
+                <button id="nouvelle-parcelle" type="button">{{ icone('polygone') }}Dessiner une parcelle</button>
+                <button id="selectionner" type="button">{{ icone('feuille') }}NDVI d’une parcelle</button>
+                <button id="annuler-dessin" type="button">{{ icone('annuler') }}Annuler le dessin</button>
+            </div>
+        </div>
+        <button id="ouvrir-geostat" type="button" aria-expanded="false" aria-controls="geostat-panel">{{ icone('grille') }}Géostatistique <span class="code">F7</span></button>
+        <a id="vers-observatoire" href="/haouz">Observatoire <span class="code">F8 à F12</span></a>
+    </header>
+
+    <main id="plan">
+        <div id="map"></div>
+    </main>
+
+    <aside id="geostat-panel" aria-labelledby="geostat-title" hidden>
+        <header>
+            <div>
+                <h2 id="geostat-title">Température de surface</h2>
+                <p>LST diurne MODIS, octobre 2026</p>
+            </div>
+            <button id="presentation" type="button" aria-pressed="false">{{ icone('ecran') }}<span>Présentation</span></button>
+            <button id="fermer-geostat" type="button" aria-label="Fermer F7 et revenir à la carte">{{ icone('annuler') }}</button>
+        </header>
+        <p id="f7-variante"><span id="f7-variante-nom">Chargement…</span> <button id="f7-variante-retenue" type="button" hidden>Revenir au modèle retenu</button></p>
+        <div role="tablist" aria-label="Rubriques F7">
+            <button role="tab" id="onglet-couches" aria-controls="rubrique-couches" aria-selected="true">Couches</button>
+            <button role="tab" id="onglet-donnees" aria-controls="rubrique-donnees" aria-selected="false" tabindex="-1">Données</button>
+            <button role="tab" id="onglet-modele" aria-controls="rubrique-modele" aria-selected="false" tabindex="-1">Modèle</button>
+            <button role="tab" id="onglet-validation" aria-controls="rubrique-validation" aria-selected="false" tabindex="-1">Validation</button>
+        </div>
+        <div class="rubriques">
+            <section role="tabpanel" id="rubrique-couches" aria-labelledby="onglet-couches">
+                <div id="f7-couches"></div>
+                <div class="bloc">
+                    <label class="case"><input type="checkbox" id="f7-points" checked> Parcelles observées, couleur selon la LST mesurée</label>
+                    <label class="case"><input type="checkbox" id="f7-contour" checked> Contour de la zone Z6 (province d’Al Haouz)</label>
+                    <button id="f7-comparer" type="button" aria-pressed="false">{{ icone('volet') }}Comparer température et incertitude</button>
+                </div>
+            </section>
+            <section role="tabpanel" id="rubrique-donnees" aria-labelledby="onglet-donnees" hidden></section>
+            <section role="tabpanel" id="rubrique-modele" aria-labelledby="onglet-modele" hidden></section>
+            <section role="tabpanel" id="rubrique-validation" aria-labelledby="onglet-validation" hidden></section>
+        </div>
+    </aside>
+
+    <footer id="etat-carte">
+        <span id="coordonnees">Lat – Lon –</span>
+        <span id="coordonnees-utm">UTM 29N –</span>
+        <span id="lecture-t" class="lecture">LST –</span>
+        <span id="lecture-s" class="lecture">Écart-type –</span>
+        <span id="message" role="status"></span>
+        <form id="form-coordonnees" novalidate aria-label="Aller à des coordonnées WGS84">
+            <label>Longitude <input id="longitude" inputmode="decimal" placeholder="−7,85" aria-describedby="erreur-coordonnees"></label>
+            <label>Latitude <input id="latitude" inputmode="decimal" placeholder="31,55" aria-describedby="erreur-coordonnees"></label>
+            <button>{{ icone('cible') }}Aller</button>
+            <p id="erreur-coordonnees" class="erreur" role="alert"></p>
+        </form>
+    </footer>
+
+    <dialog id="dialogue-parcelle" aria-labelledby="titre-parcelle">
+        <form id="form-parcelle">
+            <h2 id="titre-parcelle">Nouvelle parcelle</h2>
+            <label>Numéro de parcelle <input id="num-parcelle" maxlength="7" pattern="Z6-[0-9]{4}" placeholder="Z6-0101" title="Format Z6-0001" required></label>
+            <label>Nom de l’agriculteur <input id="agriculteur" maxlength="80" required></label>
+            <label>Culture
+                <select id="culture" required>
+                    <option value="">Choisir</option>
+                    {% for culture in cultures %}<option>{{ culture }}</option>{% endfor %}
+                </select>
+            </label>
+            <label>Superficie calculée (ha) <input id="superficie" readonly></label>
+            <label>Production (t) <input id="production" type="number" min="0" step="any" required></label>
+            <p id="erreur-parcelle" class="erreur" role="alert"></p>
+            <div class="actions">
+                <button type="button" id="annuler-parcelle">Annuler</button>
+                <button class="principal">Enregistrer</button>
+            </div>
+        </form>
+    </dialog>
+
+    <div id="fenetre-ndvi" role="dialog" aria-label="NDVI Sentinel-2" hidden>
+        <div id="poignee-ndvi">NDVI Sentinel-2 <button id="fermer-ndvi" aria-label="Fermer la fenêtre NDVI">{{ icone('annuler') }}</button></div>
+        <iframe id="cadre-ndvi" title="Calcul du NDVI"></iframe>
+    </div>
+</body>
+</html>

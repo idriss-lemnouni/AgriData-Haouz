@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<configuration>
+ <property><name>dfs.replication</name><value>1</value></property>
+ <property><name>dfs.permissions.enabled</name><value>false</value></property>
+ <property><name>dfs.namenode.name.dir</name><value>file:///data/name</value></property>
+ <property><name>dfs.datanode.data.dir</name><value>file:///data/data</value></property>
+ <property><name>dfs.datanode.hostname</name><value>datanode</value></property>
+ <!-- Clients et DataNode partagent le réseau Docker : l'adresse IP enregistrée suffit. Avec le nom d'hôte,
+      chaque écriture de bloc dépend du DNS de Docker, qui expirait sous la charge du rattrapage
+      (UnknownHostException datanode:9866, redémarrage du flux). -->
+ <property><name>dfs.client.use.datanode.hostname</name><value>false</value></property>
+</configuration>

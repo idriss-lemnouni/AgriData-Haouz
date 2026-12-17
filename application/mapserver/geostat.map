@@ -1,0 +1,52 @@
+MAP
+  NAME "agri_geostat"
+  STATUS ON
+  EXTENT -8.01 31.43 -7.69 31.66
+  MAXSIZE 4096
+  IMAGETYPE "png"
+  UNITS DD
+  PROJECTION "EPSG:4326" END
+  WEB
+    METADATA
+      "wms_title" "AgriParcelles F7 — LST et incertitude"
+      "wms_onlineresource" "http://localhost/cgi-bin/mapserv.exe?map=agri_geostat&"
+      "wms_enable_request" "GetCapabilities GetMap"
+      "wms_srs" "EPSG:4326 EPSG:3857 EPSG:32629"
+    END
+  END
+  LAYER
+    NAME "temperature"
+    TYPE RASTER
+    STATUS ON
+    DATA "../../rasters/temperature_estimee.tif"
+    PROJECTION "EPSG:32629" END
+    PROCESSING "RESAMPLE=NEAREST"
+    PROCESSING "NODATA=-9999"
+    METADATA "wms_title" "LST diurne estimée" END
+    CLASS NAME "24.0–24.5 C" EXPRESSION ([pixel] >= 24.0 AND [pixel] < 24.5) STYLE COLOR 52 10 95 END END
+    CLASS NAME "24.5–25.0 C" EXPRESSION ([pixel] >= 24.5 AND [pixel] < 25.0) STYLE COLOR 90 17 110 END END
+    CLASS NAME "25.0–25.5 C" EXPRESSION ([pixel] >= 25.0 AND [pixel] < 25.5) STYLE COLOR 125 30 109 END END
+    CLASS NAME "25.5–26.0 C" EXPRESSION ([pixel] >= 25.5 AND [pixel] < 26.0) STYLE COLOR 162 43 98 END END
+    CLASS NAME "26.0–26.5 C" EXPRESSION ([pixel] >= 26.0 AND [pixel] < 26.5) STYLE COLOR 196 60 78 END END
+    CLASS NAME "26.5–27.0 C" EXPRESSION ([pixel] >= 26.5 AND [pixel] < 27.0) STYLE COLOR 225 86 53 END END
+    CLASS NAME "27.0–27.5 C" EXPRESSION ([pixel] >= 27.0 AND [pixel] < 27.5) STYLE COLOR 243 120 25 END END
+    CLASS NAME "27.5–28.0 C" EXPRESSION ([pixel] >= 27.5 AND [pixel] < 28.0) STYLE COLOR 252 161 8 END END
+    CLASS NAME "28.0–28.5 C" EXPRESSION ([pixel] >= 28.0 AND [pixel] < 28.5) STYLE COLOR 248 205 55 END END
+  END
+  LAYER
+    NAME "incertitude"
+    TYPE RASTER
+    STATUS ON
+    DATA "../../rasters/incertitude_krigeage.tif"
+    PROJECTION "EPSG:32629" END
+    PROCESSING "RESAMPLE=NEAREST"
+    PROCESSING "NODATA=-9999"
+    METADATA "wms_title" "Écart-type de krigeage" END
+    CLASS NAME "0.1–0.2 C" EXPRESSION ([pixel] >= 0.1 AND [pixel] < 0.2) STYLE COLOR 211 218 222 END END
+    CLASS NAME "0.2–0.3 C" EXPRESSION ([pixel] >= 0.2 AND [pixel] < 0.3) STYLE COLOR 179 191 201 END END
+    CLASS NAME "0.3–0.4 C" EXPRESSION ([pixel] >= 0.3 AND [pixel] < 0.4) STYLE COLOR 146 163 178 END END
+    CLASS NAME "0.4–0.5 C" EXPRESSION ([pixel] >= 0.4 AND [pixel] < 0.5) STYLE COLOR 112 135 154 END END
+    CLASS NAME "0.5–0.6 C" EXPRESSION ([pixel] >= 0.5 AND [pixel] < 0.6) STYLE COLOR 79 104 128 END END
+    CLASS NAME "0.6–0.7 C" EXPRESSION ([pixel] >= 0.6 AND [pixel] < 0.7) STYLE COLOR 49 74 99 END END
+  END
+END

@@ -1,0 +1,2240 @@
+{
+ "name": "Krigeage ordinaire, gaussien",
+ "zone": "Z6 · Province d'Al Haouz",
+ "period": "Octobre 2026",
+ "layers": {
+  "temperature": {
+   "file": "temperature_estimee.tif",
+   "image": "variantes/gaussian_ordinary_temperature.png",
+   "label": "LST diurne estimée",
+   "unit": "°C",
+   "bounds": [
+    [
+     30.852648191841748,
+     -8.618192705950007
+    ],
+    [
+     31.70678265488851,
+     -7.10854037424776
+    ]
+   ],
+   "legend": [
+    {
+     "min": 22.0,
+     "max": 23.0,
+     "color": "#d44842",
+     "cellules": 15
+    },
+    {
+     "min": 23.0,
+     "max": 24.0,
+     "color": "#e45a31",
+     "cellules": 1557
+    },
+    {
+     "min": 24.0,
+     "max": 25.0,
+     "color": "#f06f20",
+     "cellules": 4670
+    },
+    {
+     "min": 25.0,
+     "max": 26.0,
+     "color": "#f8870e",
+     "cellules": 13961
+    },
+    {
+     "min": 26.0,
+     "max": 27.0,
+     "color": "#fca108",
+     "cellules": 2945
+    },
+    {
+     "min": 27.0,
+     "max": 28.0,
+     "color": "#fbbc21",
+     "cellules": 865
+    }
+   ],
+   "min": 22.982675552368164,
+   "max": 27.397539138793945
+  },
+  "incertitude": {
+   "file": "incertitude_krigeage.tif",
+   "image": "variantes/gaussian_ordinary_incertitude.png",
+   "label": "Écart-type de krigeage",
+   "unit": "°C",
+   "bounds": [
+    [
+     30.852648191841748,
+     -8.618192705950007
+    ],
+    [
+     31.70678265488851,
+     -7.10854037424776
+    ]
+   ],
+   "legend": [
+    {
+     "min": 0.25,
+     "max": 0.5,
+     "color": "#cbd3d8",
+     "cellules": 3076
+    },
+    {
+     "min": 0.5,
+     "max": 0.75,
+     "color": "#c2cbd1",
+     "cellules": 5407
+    },
+    {
+     "min": 0.75,
+     "max": 1.0,
+     "color": "#bac3cb",
+     "cellules": 3505
+    },
+    {
+     "min": 1.0,
+     "max": 1.25,
+     "color": "#b1bcc4",
+     "cellules": 12025
+    }
+   ],
+   "min": 0.4494342803955078,
+   "max": 1.1538810729980469
+  }
+ },
+ "crs": "EPSG:32629",
+ "resolution_m": 500.0,
+ "grille": {
+  "ouest": 536500.0,
+  "nord": 3508000.0,
+  "pas_m": 500.0,
+  "lignes": 186,
+  "colonnes": 286,
+  "cellules_zone": 24013
+ },
+ "source": "NASA LP DAAC MOD11A2.061 (LST_Day_1km) ; Copernicus DEM GLO-30",
+ "rms_cv": 0.6250208686146911,
+ "rms_blocks": 0.7705996341948723,
+ "n": 100,
+ "temperature_classes": [
+  {
+   "min": null,
+   "max": 14.0,
+   "color": "#10092d"
+  },
+  {
+   "min": 14.0,
+   "max": 15.0,
+   "color": "#240c4f"
+  },
+  {
+   "min": 15.0,
+   "max": 16.0,
+   "color": "#3d0965"
+  },
+  {
+   "min": 16.0,
+   "max": 17.0,
+   "color": "#540f6d"
+  },
+  {
+   "min": 17.0,
+   "max": 18.0,
+   "color": "#6a176e"
+  },
+  {
+   "min": 18.0,
+   "max": 19.0,
+   "color": "#801f6c"
+  },
+  {
+   "min": 19.0,
+   "max": 20.0,
+   "color": "#972766"
+  },
+  {
+   "min": 20.0,
+   "max": 21.0,
+   "color": "#ad305d"
+  },
+  {
+   "min": 21.0,
+   "max": 22.0,
+   "color": "#c13a50"
+  },
+  {
+   "min": 22.0,
+   "max": 23.0,
+   "color": "#d44842"
+  },
+  {
+   "min": 23.0,
+   "max": 24.0,
+   "color": "#e45a31"
+  },
+  {
+   "min": 24.0,
+   "max": 25.0,
+   "color": "#f06f20"
+  },
+  {
+   "min": 25.0,
+   "max": 26.0,
+   "color": "#f8870e"
+  },
+  {
+   "min": 26.0,
+   "max": 27.0,
+   "color": "#fca108"
+  },
+  {
+   "min": 27.0,
+   "max": 28.0,
+   "color": "#fbbc21"
+  },
+  {
+   "min": 28.0,
+   "max": null,
+   "color": "#f6d746"
+  }
+ ],
+ "incertitude_classes": [
+  {
+   "min": 0.0,
+   "max": 0.25,
+   "color": "#d3dade"
+  },
+  {
+   "min": 0.25,
+   "max": 0.5,
+   "color": "#cbd3d8"
+  },
+  {
+   "min": 0.5,
+   "max": 0.75,
+   "color": "#c2cbd1"
+  },
+  {
+   "min": 0.75,
+   "max": 1.0,
+   "color": "#bac3cb"
+  },
+  {
+   "min": 1.0,
+   "max": 1.25,
+   "color": "#b1bcc4"
+  },
+  {
+   "min": 1.25,
+   "max": 1.5,
+   "color": "#a8b4be"
+  },
+  {
+   "min": 1.5,
+   "max": 1.75,
+   "color": "#a0adb7"
+  },
+  {
+   "min": 1.75,
+   "max": 2.0,
+   "color": "#97a5b1"
+  },
+  {
+   "min": 2.0,
+   "max": 2.25,
+   "color": "#8f9eaa"
+  },
+  {
+   "min": 2.25,
+   "max": 2.5,
+   "color": "#8696a4"
+  },
+  {
+   "min": 2.5,
+   "max": 2.75,
+   "color": "#7e8e9d"
+  },
+  {
+   "min": 2.75,
+   "max": 3.0,
+   "color": "#758697"
+  },
+  {
+   "min": 3.0,
+   "max": 3.25,
+   "color": "#6d7f90"
+  },
+  {
+   "min": 3.25,
+   "max": 3.5,
+   "color": "#64778a"
+  },
+  {
+   "min": 3.5,
+   "max": 3.75,
+   "color": "#5c7083"
+  },
+  {
+   "min": 3.75,
+   "max": 4.0,
+   "color": "#53687d"
+  },
+  {
+   "min": 4.0,
+   "max": 4.25,
+   "color": "#4a6176"
+  },
+  {
+   "min": 4.25,
+   "max": 4.5,
+   "color": "#425970"
+  },
+  {
+   "min": 4.5,
+   "max": 4.75,
+   "color": "#395169"
+  },
+  {
+   "min": 4.75,
+   "max": 5.0,
+   "color": "#314a63"
+  }
+ ],
+ "relief": {
+  "image": "relief_z6.png",
+  "bounds": [
+   [
+    29.246110670440686,
+    -9.928746278586022
+   ],
+   [
+    33.77311121727637,
+    -5.112770833332923
+   ]
+  ]
+ },
+ "variantes": {
+  "spherical_ordinary": {
+   "nom": "Krigeage ordinaire, sphérique",
+   "retenu": false,
+   "temperature": {
+    "file": "temperature_estimee.tif",
+    "image": "variantes/spherical_ordinary_temperature.png",
+    "label": "LST diurne estimée",
+    "unit": "°C",
+    "bounds": [
+     [
+      30.852648191841748,
+      -8.618192705950007
+     ],
+     [
+      31.70678265488851,
+      -7.10854037424776
+     ]
+    ],
+    "legend": [
+     {
+      "min": 22.0,
+      "max": 23.0,
+      "color": "#d44842",
+      "cellules": 142
+     },
+     {
+      "min": 23.0,
+      "max": 24.0,
+      "color": "#e45a31",
+      "cellules": 916
+     },
+     {
+      "min": 24.0,
+      "max": 25.0,
+      "color": "#f06f20",
+      "cellules": 4835
+     },
+     {
+      "min": 25.0,
+      "max": 26.0,
+      "color": "#f8870e",
+      "cellules": 14183
+     },
+     {
+      "min": 26.0,
+      "max": 27.0,
+      "color": "#fca108",
+      "cellules": 2834
+     },
+     {
+      "min": 27.0,
+      "max": 28.0,
+      "color": "#fbbc21",
+      "cellules": 1103
+     }
+    ],
+    "min": 22.58001708984375,
+    "max": 27.97185516357422
+   },
+   "incertitude": {
+    "file": "incertitude_krigeage.tif",
+    "image": "variantes/spherical_ordinary_incertitude.png",
+    "label": "Écart-type de krigeage",
+    "unit": "°C",
+    "bounds": [
+     [
+      30.852648191841748,
+      -8.618192705950007
+     ],
+     [
+      31.70678265488851,
+      -7.10854037424776
+     ]
+    ],
+    "legend": [
+     {
+      "min": 0.0,
+      "max": 0.25,
+      "color": "#d3dade",
+      "cellules": 127
+     },
+     {
+      "min": 0.25,
+      "max": 0.5,
+      "color": "#cbd3d8",
+      "cellules": 4173
+     },
+     {
+      "min": 0.5,
+      "max": 0.75,
+      "color": "#c2cbd1",
+      "cellules": 3740
+     },
+     {
+      "min": 0.75,
+      "max": 1.0,
+      "color": "#bac3cb",
+      "cellules": 3950
+     },
+     {
+      "min": 1.0,
+      "max": 1.25,
+      "color": "#b1bcc4",
+      "cellules": 12023
+     }
+    ],
+    "min": 0.1781369298696518,
+    "max": 1.1540746688842773
+   }
+  },
+  "exponential_ordinary": {
+   "nom": "Krigeage ordinaire, exponentiel",
+   "retenu": false,
+   "temperature": {
+    "file": "temperature_estimee.tif",
+    "image": "variantes/exponential_ordinary_temperature.png",
+    "label": "LST diurne estimée",
+    "unit": "°C",
+    "bounds": [
+     [
+      30.852648191841748,
+      -8.618192705950007
+     ],
+     [
+      31.70678265488851,
+      -7.10854037424776
+     ]
+    ],
+    "legend": [
+     {
+      "min": 22.0,
+      "max": 23.0,
+      "color": "#d44842",
+      "cellules": 45
+     },
+     {
+      "min": 23.0,
+      "max": 24.0,
+      "color": "#e45a31",
+      "cellules": 578
+     },
+     {
+      "min": 24.0,
+      "max": 25.0,
+      "color": "#f06f20",
+      "cellules": 4153
+     },
+     {
+      "min": 25.0,
+      "max": 26.0,
+      "color": "#f8870e",
+      "cellules": 15625
+     },
+     {
+      "min": 26.0,
+      "max": 27.0,
+      "color": "#fca108",
+      "cellules": 2438
+     },
+     {
+      "min": 27.0,
+      "max": 28.0,
+      "color": "#fbbc21",
+      "cellules": 1173
+     },
+     {
+      "min": 28.0,
+      "max": 29.0,
+      "color": "#f6d746",
+      "cellules": 1
+     }
+    ],
+    "min": 22.542434692382812,
+    "max": 28.041378021240234
+   },
+   "incertitude": {
+    "file": "incertitude_krigeage.tif",
+    "image": "variantes/exponential_ordinary_incertitude.png",
+    "label": "Écart-type de krigeage",
+    "unit": "°C",
+    "bounds": [
+     [
+      30.852648191841748,
+      -8.618192705950007
+     ],
+     [
+      31.70678265488851,
+      -7.10854037424776
+     ]
+    ],
+    "legend": [
+     {
+      "min": 0.0,
+      "max": 0.25,
+      "color": "#d3dade",
+      "cellules": 221
+     },
+     {
+      "min": 0.25,
+      "max": 0.5,
+      "color": "#cbd3d8",
+      "cellules": 3047
+     },
+     {
+      "min": 0.5,
+      "max": 0.75,
+      "color": "#c2cbd1",
+      "cellules": 3661
+     },
+     {
+      "min": 0.75,
+      "max": 1.0,
+      "color": "#bac3cb",
+      "cellules": 4035
+     },
+     {
+      "min": 1.0,
+      "max": 1.25,
+      "color": "#b1bcc4",
+      "cellules": 13049
+     }
+    ],
+    "min": 0.047374092042446136,
+    "max": 1.221003532409668
+   }
+  },
+  "gaussian_ordinary": {
+   "nom": "Krigeage ordinaire, gaussien",
+   "retenu": true,
+   "temperature": {
+    "file": "temperature_estimee.tif",
+    "image": "variantes/gaussian_ordinary_temperature.png",
+    "label": "LST diurne estimée",
+    "unit": "°C",
+    "bounds": [
+     [
+      30.852648191841748,
+      -8.618192705950007
+     ],
+     [
+      31.70678265488851,
+      -7.10854037424776
+     ]
+    ],
+    "legend": [
+     {
+      "min": 22.0,
+      "max": 23.0,
+      "color": "#d44842",
+      "cellules": 15
+     },
+     {
+      "min": 23.0,
+      "max": 24.0,
+      "color": "#e45a31",
+      "cellules": 1557
+     },
+     {
+      "min": 24.0,
+      "max": 25.0,
+      "color": "#f06f20",
+      "cellules": 4670
+     },
+     {
+      "min": 25.0,
+      "max": 26.0,
+      "color": "#f8870e",
+      "cellules": 13961
+     },
+     {
+      "min": 26.0,
+      "max": 27.0,
+      "color": "#fca108",
+      "cellules": 2945
+     },
+     {
+      "min": 27.0,
+      "max": 28.0,
+      "color": "#fbbc21",
+      "cellules": 865
+     }
+    ],
+    "min": 22.982675552368164,
+    "max": 27.397539138793945
+   },
+   "incertitude": {
+    "file": "incertitude_krigeage.tif",
+    "image": "variantes/gaussian_ordinary_incertitude.png",
+    "label": "Écart-type de krigeage",
+    "unit": "°C",
+    "bounds": [
+     [
+      30.852648191841748,
+      -8.618192705950007
+     ],
+     [
+      31.70678265488851,
+      -7.10854037424776
+     ]
+    ],
+    "legend": [
+     {
+      "min": 0.25,
+      "max": 0.5,
+      "color": "#cbd3d8",
+      "cellules": 3076
+     },
+     {
+      "min": 0.5,
+      "max": 0.75,
+      "color": "#c2cbd1",
+      "cellules": 5407
+     },
+     {
+      "min": 0.75,
+      "max": 1.0,
+      "color": "#bac3cb",
+      "cellules": 3505
+     },
+     {
+      "min": 1.0,
+      "max": 1.25,
+      "color": "#b1bcc4",
+      "cellules": 12025
+     }
+    ],
+    "min": 0.4494342803955078,
+    "max": 1.1538810729980469
+   }
+  },
+  "linear_ordinary": {
+   "nom": "Krigeage ordinaire, linéaire",
+   "retenu": false,
+   "temperature": {
+    "file": "temperature_estimee.tif",
+    "image": "variantes/linear_ordinary_temperature.png",
+    "label": "LST diurne estimée",
+    "unit": "°C",
+    "bounds": [
+     [
+      30.852648191841748,
+      -8.618192705950007
+     ],
+     [
+      31.70678265488851,
+      -7.10854037424776
+     ]
+    ],
+    "legend": [
+     {
+      "min": 23.0,
+      "max": 24.0,
+      "color": "#e45a31",
+      "cellules": 2006
+     },
+     {
+      "min": 24.0,
+      "max": 25.0,
+      "color": "#f06f20",
+      "cellules": 12939
+     },
+     {
+      "min": 25.0,
+      "max": 26.0,
+      "color": "#f8870e",
+      "cellules": 5690
+     },
+     {
+      "min": 26.0,
+      "max": 27.0,
+      "color": "#fca108",
+      "cellules": 2657
+     },
+     {
+      "min": 27.0,
+      "max": 28.0,
+      "color": "#fbbc21",
+      "cellules": 721
+     }
+    ],
+    "min": 23.789653778076172,
+    "max": 27.28733253479004
+   },
+   "incertitude": {
+    "file": "incertitude_krigeage.tif",
+    "image": "variantes/linear_ordinary_incertitude.png",
+    "label": "Écart-type de krigeage",
+    "unit": "°C",
+    "bounds": [
+     [
+      30.852648191841748,
+      -8.618192705950007
+     ],
+     [
+      31.70678265488851,
+      -7.10854037424776
+     ]
+    ],
+    "legend": [
+     {
+      "min": 0.5,
+      "max": 0.75,
+      "color": "#c2cbd1",
+      "cellules": 4829
+     },
+     {
+      "min": 0.75,
+      "max": 1.0,
+      "color": "#bac3cb",
+      "cellules": 7425
+     },
+     {
+      "min": 1.0,
+      "max": 1.25,
+      "color": "#b1bcc4",
+      "cellules": 7318
+     },
+     {
+      "min": 1.25,
+      "max": 1.5,
+      "color": "#a8b4be",
+      "cellules": 4098
+     },
+     {
+      "min": 1.5,
+      "max": 1.75,
+      "color": "#a0adb7",
+      "cellules": 343
+     }
+    ],
+    "min": 0.6447945833206177,
+    "max": 1.5949358940124512
+   }
+  },
+  "spherical_universal": {
+   "nom": "Krigeage universel X–Y, sphérique",
+   "retenu": false,
+   "temperature": {
+    "file": "temperature_estimee.tif",
+    "image": "variantes/spherical_universal_temperature.png",
+    "label": "LST diurne estimée",
+    "unit": "°C",
+    "bounds": [
+     [
+      30.852648191841748,
+      -8.618192705950007
+     ],
+     [
+      31.70678265488851,
+      -7.10854037424776
+     ]
+    ],
+    "legend": [
+     {
+      "min": 20.0,
+      "max": 21.0,
+      "color": "#ad305d",
+      "cellules": 232
+     },
+     {
+      "min": 21.0,
+      "max": 22.0,
+      "color": "#c13a50",
+      "cellules": 3110
+     },
+     {
+      "min": 22.0,
+      "max": 23.0,
+      "color": "#d44842",
+      "cellules": 6127
+     },
+     {
+      "min": 23.0,
+      "max": 24.0,
+      "color": "#e45a31",
+      "cellules": 4381
+     },
+     {
+      "min": 24.0,
+      "max": 25.0,
+      "color": "#f06f20",
+      "cellules": 3502
+     },
+     {
+      "min": 25.0,
+      "max": 26.0,
+      "color": "#f8870e",
+      "cellules": 3233
+     },
+     {
+      "min": 26.0,
+      "max": 27.0,
+      "color": "#fca108",
+      "cellules": 2310
+     },
+     {
+      "min": 27.0,
+      "max": 28.0,
+      "color": "#fbbc21",
+      "cellules": 1118
+     }
+    ],
+    "min": 20.33368682861328,
+    "max": 27.714935302734375
+   },
+   "incertitude": {
+    "file": "incertitude_krigeage.tif",
+    "image": "variantes/spherical_universal_incertitude.png",
+    "label": "Écart-type de krigeage",
+    "unit": "°C",
+    "bounds": [
+     [
+      30.852648191841748,
+      -8.618192705950007
+     ],
+     [
+      31.70678265488851,
+      -7.10854037424776
+     ]
+    ],
+    "legend": [
+     {
+      "min": 0.25,
+      "max": 0.5,
+      "color": "#cbd3d8",
+      "cellules": 1495
+     },
+     {
+      "min": 0.5,
+      "max": 0.75,
+      "color": "#c2cbd1",
+      "cellules": 5766
+     },
+     {
+      "min": 0.75,
+      "max": 1.0,
+      "color": "#bac3cb",
+      "cellules": 3438
+     },
+     {
+      "min": 1.0,
+      "max": 1.25,
+      "color": "#b1bcc4",
+      "cellules": 4999
+     },
+     {
+      "min": 1.25,
+      "max": 1.5,
+      "color": "#a8b4be",
+      "cellules": 6924
+     },
+     {
+      "min": 1.5,
+      "max": 1.75,
+      "color": "#a0adb7",
+      "cellules": 1391
+     }
+    ],
+    "min": 0.4109938442707062,
+    "max": 1.7139952182769775
+   }
+  },
+  "exponential_universal": {
+   "nom": "Krigeage universel X–Y, exponentiel",
+   "retenu": false,
+   "temperature": {
+    "file": "temperature_estimee.tif",
+    "image": "variantes/exponential_universal_temperature.png",
+    "label": "LST diurne estimée",
+    "unit": "°C",
+    "bounds": [
+     [
+      30.852648191841748,
+      -8.618192705950007
+     ],
+     [
+      31.70678265488851,
+      -7.10854037424776
+     ]
+    ],
+    "legend": [
+     {
+      "min": 20.0,
+      "max": 21.0,
+      "color": "#ad305d",
+      "cellules": 139
+     },
+     {
+      "min": 21.0,
+      "max": 22.0,
+      "color": "#c13a50",
+      "cellules": 2431
+     },
+     {
+      "min": 22.0,
+      "max": 23.0,
+      "color": "#d44842",
+      "cellules": 5870
+     },
+     {
+      "min": 23.0,
+      "max": 24.0,
+      "color": "#e45a31",
+      "cellules": 5000
+     },
+     {
+      "min": 24.0,
+      "max": 25.0,
+      "color": "#f06f20",
+      "cellules": 3884
+     },
+     {
+      "min": 25.0,
+      "max": 26.0,
+      "color": "#f8870e",
+      "cellules": 3284
+     },
+     {
+      "min": 26.0,
+      "max": 27.0,
+      "color": "#fca108",
+      "cellules": 2176
+     },
+     {
+      "min": 27.0,
+      "max": 28.0,
+      "color": "#fbbc21",
+      "cellules": 1228
+     },
+     {
+      "min": 28.0,
+      "max": 29.0,
+      "color": "#f6d746",
+      "cellules": 1
+     }
+    ],
+    "min": 20.539196014404297,
+    "max": 28.041372299194336
+   },
+   "incertitude": {
+    "file": "incertitude_krigeage.tif",
+    "image": "variantes/exponential_universal_incertitude.png",
+    "label": "Écart-type de krigeage",
+    "unit": "°C",
+    "bounds": [
+     [
+      30.852648191841748,
+      -8.618192705950007
+     ],
+     [
+      31.70678265488851,
+      -7.10854037424776
+     ]
+    ],
+    "legend": [
+     {
+      "min": 0.0,
+      "max": 0.25,
+      "color": "#d3dade",
+      "cellules": 175
+     },
+     {
+      "min": 0.25,
+      "max": 0.5,
+      "color": "#cbd3d8",
+      "cellules": 2827
+     },
+     {
+      "min": 0.5,
+      "max": 0.75,
+      "color": "#c2cbd1",
+      "cellules": 3758
+     },
+     {
+      "min": 0.75,
+      "max": 1.0,
+      "color": "#bac3cb",
+      "cellules": 3741
+     },
+     {
+      "min": 1.0,
+      "max": 1.25,
+      "color": "#b1bcc4",
+      "cellules": 5529
+     },
+     {
+      "min": 1.25,
+      "max": 1.5,
+      "color": "#a8b4be",
+      "cellules": 6326
+     },
+     {
+      "min": 1.5,
+      "max": 1.75,
+      "color": "#a0adb7",
+      "cellules": 1657
+     }
+    ],
+    "min": 0.049918487668037415,
+    "max": 1.7170385122299194
+   }
+  },
+  "gaussian_universal": {
+   "nom": "Krigeage universel X–Y, gaussien",
+   "retenu": false,
+   "temperature": {
+    "file": "temperature_estimee.tif",
+    "image": "variantes/gaussian_universal_temperature.png",
+    "label": "LST diurne estimée",
+    "unit": "°C",
+    "bounds": [
+     [
+      30.852648191841748,
+      -8.618192705950007
+     ],
+     [
+      31.70678265488851,
+      -7.10854037424776
+     ]
+    ],
+    "legend": [
+     {
+      "min": 20.0,
+      "max": 21.0,
+      "color": "#ad305d",
+      "cellules": 190
+     },
+     {
+      "min": 21.0,
+      "max": 22.0,
+      "color": "#c13a50",
+      "cellules": 2954
+     },
+     {
+      "min": 22.0,
+      "max": 23.0,
+      "color": "#d44842",
+      "cellules": 6103
+     },
+     {
+      "min": 23.0,
+      "max": 24.0,
+      "color": "#e45a31",
+      "cellules": 4757
+     },
+     {
+      "min": 24.0,
+      "max": 25.0,
+      "color": "#f06f20",
+      "cellules": 3447
+     },
+     {
+      "min": 25.0,
+      "max": 26.0,
+      "color": "#f8870e",
+      "cellules": 3111
+     },
+     {
+      "min": 26.0,
+      "max": 27.0,
+      "color": "#fca108",
+      "cellules": 2408
+     },
+     {
+      "min": 27.0,
+      "max": 28.0,
+      "color": "#fbbc21",
+      "cellules": 1043
+     }
+    ],
+    "min": 20.417463302612305,
+    "max": 27.55330467224121
+   },
+   "incertitude": {
+    "file": "incertitude_krigeage.tif",
+    "image": "variantes/gaussian_universal_incertitude.png",
+    "label": "Écart-type de krigeage",
+    "unit": "°C",
+    "bounds": [
+     [
+      30.852648191841748,
+      -8.618192705950007
+     ],
+     [
+      31.70678265488851,
+      -7.10854037424776
+     ]
+    ],
+    "legend": [
+     {
+      "min": 0.25,
+      "max": 0.5,
+      "color": "#cbd3d8",
+      "cellules": 637
+     },
+     {
+      "min": 0.5,
+      "max": 0.75,
+      "color": "#c2cbd1",
+      "cellules": 6844
+     },
+     {
+      "min": 0.75,
+      "max": 1.0,
+      "color": "#bac3cb",
+      "cellules": 3110
+     },
+     {
+      "min": 1.0,
+      "max": 1.25,
+      "color": "#b1bcc4",
+      "cellules": 5440
+     },
+     {
+      "min": 1.25,
+      "max": 1.5,
+      "color": "#a8b4be",
+      "cellules": 7001
+     },
+     {
+      "min": 1.5,
+      "max": 1.75,
+      "color": "#a0adb7",
+      "cellules": 981
+     }
+    ],
+    "min": 0.4806421995162964,
+    "max": 1.6855201721191406
+   }
+  },
+  "linear_universal": {
+   "nom": "Krigeage universel X–Y, linéaire",
+   "retenu": false,
+   "temperature": {
+    "file": "temperature_estimee.tif",
+    "image": "variantes/linear_universal_temperature.png",
+    "label": "LST diurne estimée",
+    "unit": "°C",
+    "bounds": [
+     [
+      30.852648191841748,
+      -8.618192705950007
+     ],
+     [
+      31.70678265488851,
+      -7.10854037424776
+     ]
+    ],
+    "legend": [
+     {
+      "min": 20.0,
+      "max": 21.0,
+      "color": "#ad305d",
+      "cellules": 4
+     },
+     {
+      "min": 21.0,
+      "max": 22.0,
+      "color": "#c13a50",
+      "cellules": 1002
+     },
+     {
+      "min": 22.0,
+      "max": 23.0,
+      "color": "#d44842",
+      "cellules": 5402
+     },
+     {
+      "min": 23.0,
+      "max": 24.0,
+      "color": "#e45a31",
+      "cellules": 5924
+     },
+     {
+      "min": 24.0,
+      "max": 25.0,
+      "color": "#f06f20",
+      "cellules": 4821
+     },
+     {
+      "min": 25.0,
+      "max": 26.0,
+      "color": "#f8870e",
+      "cellules": 3657
+     },
+     {
+      "min": 26.0,
+      "max": 27.0,
+      "color": "#fca108",
+      "cellules": 2513
+     },
+     {
+      "min": 27.0,
+      "max": 28.0,
+      "color": "#fbbc21",
+      "cellules": 690
+     }
+    ],
+    "min": 20.94742774963379,
+    "max": 27.480758666992188
+   },
+   "incertitude": {
+    "file": "incertitude_krigeage.tif",
+    "image": "variantes/linear_universal_incertitude.png",
+    "label": "Écart-type de krigeage",
+    "unit": "°C",
+    "bounds": [
+     [
+      30.852648191841748,
+      -8.618192705950007
+     ],
+     [
+      31.70678265488851,
+      -7.10854037424776
+     ]
+    ],
+    "legend": [
+     {
+      "min": 0.5,
+      "max": 0.75,
+      "color": "#c2cbd1",
+      "cellules": 4954
+     },
+     {
+      "min": 0.75,
+      "max": 1.0,
+      "color": "#bac3cb",
+      "cellules": 8087
+     },
+     {
+      "min": 1.0,
+      "max": 1.25,
+      "color": "#b1bcc4",
+      "cellules": 6312
+     },
+     {
+      "min": 1.25,
+      "max": 1.5,
+      "color": "#a8b4be",
+      "cellules": 3934
+     },
+     {
+      "min": 1.5,
+      "max": 1.75,
+      "color": "#a0adb7",
+      "cellules": 726
+     }
+    ],
+    "min": 0.6817501783370972,
+    "max": 1.6094180345535278
+   }
+  },
+  "spherical_external": {
+   "nom": "Krigeage à dérive externe (X–Y + altitude), sphérique",
+   "retenu": false,
+   "temperature": {
+    "file": "temperature_estimee.tif",
+    "image": "variantes/spherical_external_temperature.png",
+    "label": "LST diurne estimée",
+    "unit": "°C",
+    "bounds": [
+     [
+      30.852648191841748,
+      -8.618192705950007
+     ],
+     [
+      31.70678265488851,
+      -7.10854037424776
+     ]
+    ],
+    "legend": [
+     {
+      "min": 13.0,
+      "max": 14.0,
+      "color": "#10092d",
+      "cellules": 1
+     },
+     {
+      "min": 14.0,
+      "max": 15.0,
+      "color": "#240c4f",
+      "cellules": 40
+     },
+     {
+      "min": 15.0,
+      "max": 16.0,
+      "color": "#3d0965",
+      "cellules": 140
+     },
+     {
+      "min": 16.0,
+      "max": 17.0,
+      "color": "#540f6d",
+      "cellules": 313
+     },
+     {
+      "min": 17.0,
+      "max": 18.0,
+      "color": "#6a176e",
+      "cellules": 762
+     },
+     {
+      "min": 18.0,
+      "max": 19.0,
+      "color": "#801f6c",
+      "cellules": 1609
+     },
+     {
+      "min": 19.0,
+      "max": 20.0,
+      "color": "#972766",
+      "cellules": 2145
+     },
+     {
+      "min": 20.0,
+      "max": 21.0,
+      "color": "#ad305d",
+      "cellules": 2703
+     },
+     {
+      "min": 21.0,
+      "max": 22.0,
+      "color": "#c13a50",
+      "cellules": 2865
+     },
+     {
+      "min": 22.0,
+      "max": 23.0,
+      "color": "#d44842",
+      "cellules": 2527
+     },
+     {
+      "min": 23.0,
+      "max": 24.0,
+      "color": "#e45a31",
+      "cellules": 2268
+     },
+     {
+      "min": 24.0,
+      "max": 25.0,
+      "color": "#f06f20",
+      "cellules": 2466
+     },
+     {
+      "min": 25.0,
+      "max": 26.0,
+      "color": "#f8870e",
+      "cellules": 2920
+     },
+     {
+      "min": 26.0,
+      "max": 27.0,
+      "color": "#fca108",
+      "cellules": 2101
+     },
+     {
+      "min": 27.0,
+      "max": 28.0,
+      "color": "#fbbc21",
+      "cellules": 1153
+     }
+    ],
+    "min": 13.992633819580078,
+    "max": 27.913406372070312
+   },
+   "incertitude": {
+    "file": "incertitude_krigeage.tif",
+    "image": "variantes/spherical_external_incertitude.png",
+    "label": "Écart-type de krigeage",
+    "unit": "°C",
+    "bounds": [
+     [
+      30.852648191841748,
+      -8.618192705950007
+     ],
+     [
+      31.70678265488851,
+      -7.10854037424776
+     ]
+    ],
+    "legend": [
+     {
+      "min": 0.0,
+      "max": 0.25,
+      "color": "#d3dade",
+      "cellules": 5
+     },
+     {
+      "min": 0.25,
+      "max": 0.5,
+      "color": "#cbd3d8",
+      "cellules": 3492
+     },
+     {
+      "min": 0.5,
+      "max": 0.75,
+      "color": "#c2cbd1",
+      "cellules": 3374
+     },
+     {
+      "min": 0.75,
+      "max": 1.0,
+      "color": "#bac3cb",
+      "cellules": 2623
+     },
+     {
+      "min": 1.0,
+      "max": 1.25,
+      "color": "#b1bcc4",
+      "cellules": 2448
+     },
+     {
+      "min": 1.25,
+      "max": 1.5,
+      "color": "#a8b4be",
+      "cellules": 3008
+     },
+     {
+      "min": 1.5,
+      "max": 1.75,
+      "color": "#a0adb7",
+      "cellules": 2544
+     },
+     {
+      "min": 1.75,
+      "max": 2.0,
+      "color": "#97a5b1",
+      "cellules": 1932
+     },
+     {
+      "min": 2.0,
+      "max": 2.25,
+      "color": "#8f9eaa",
+      "cellules": 1429
+     },
+     {
+      "min": 2.25,
+      "max": 2.5,
+      "color": "#8696a4",
+      "cellules": 997
+     },
+     {
+      "min": 2.5,
+      "max": 2.75,
+      "color": "#7e8e9d",
+      "cellules": 686
+     },
+     {
+      "min": 2.75,
+      "max": 3.0,
+      "color": "#758697",
+      "cellules": 557
+     },
+     {
+      "min": 3.0,
+      "max": 3.25,
+      "color": "#6d7f90",
+      "cellules": 337
+     },
+     {
+      "min": 3.25,
+      "max": 3.5,
+      "color": "#64778a",
+      "cellules": 246
+     },
+     {
+      "min": 3.5,
+      "max": 3.75,
+      "color": "#5c7083",
+      "cellules": 163
+     },
+     {
+      "min": 3.75,
+      "max": 4.0,
+      "color": "#53687d",
+      "cellules": 83
+     },
+     {
+      "min": 4.0,
+      "max": 4.25,
+      "color": "#4a6176",
+      "cellules": 57
+     },
+     {
+      "min": 4.25,
+      "max": 4.5,
+      "color": "#425970",
+      "cellules": 23
+     },
+     {
+      "min": 4.5,
+      "max": 4.75,
+      "color": "#395169",
+      "cellules": 9
+     }
+    ],
+    "min": 0.23308181762695312,
+    "max": 4.723282337188721
+   }
+  },
+  "exponential_external": {
+   "nom": "Krigeage à dérive externe (X–Y + altitude), exponentiel",
+   "retenu": false,
+   "temperature": {
+    "file": "temperature_estimee.tif",
+    "image": "variantes/exponential_external_temperature.png",
+    "label": "LST diurne estimée",
+    "unit": "°C",
+    "bounds": [
+     [
+      30.852648191841748,
+      -8.618192705950007
+     ],
+     [
+      31.70678265488851,
+      -7.10854037424776
+     ]
+    ],
+    "legend": [
+     {
+      "min": 13.0,
+      "max": 14.0,
+      "color": "#10092d",
+      "cellules": 5
+     },
+     {
+      "min": 14.0,
+      "max": 15.0,
+      "color": "#240c4f",
+      "cellules": 50
+     },
+     {
+      "min": 15.0,
+      "max": 16.0,
+      "color": "#3d0965",
+      "cellules": 163
+     },
+     {
+      "min": 16.0,
+      "max": 17.0,
+      "color": "#540f6d",
+      "cellules": 318
+     },
+     {
+      "min": 17.0,
+      "max": 18.0,
+      "color": "#6a176e",
+      "cellules": 819
+     },
+     {
+      "min": 18.0,
+      "max": 19.0,
+      "color": "#801f6c",
+      "cellules": 1598
+     },
+     {
+      "min": 19.0,
+      "max": 20.0,
+      "color": "#972766",
+      "cellules": 2091
+     },
+     {
+      "min": 20.0,
+      "max": 21.0,
+      "color": "#ad305d",
+      "cellules": 2628
+     },
+     {
+      "min": 21.0,
+      "max": 22.0,
+      "color": "#c13a50",
+      "cellules": 2799
+     },
+     {
+      "min": 22.0,
+      "max": 23.0,
+      "color": "#d44842",
+      "cellules": 2422
+     },
+     {
+      "min": 23.0,
+      "max": 24.0,
+      "color": "#e45a31",
+      "cellules": 2281
+     },
+     {
+      "min": 24.0,
+      "max": 25.0,
+      "color": "#f06f20",
+      "cellules": 2667
+     },
+     {
+      "min": 25.0,
+      "max": 26.0,
+      "color": "#f8870e",
+      "cellules": 2934
+     },
+     {
+      "min": 26.0,
+      "max": 27.0,
+      "color": "#fca108",
+      "cellules": 2019
+     },
+     {
+      "min": 27.0,
+      "max": 28.0,
+      "color": "#fbbc21",
+      "cellules": 1218
+     },
+     {
+      "min": 28.0,
+      "max": 29.0,
+      "color": "#f6d746",
+      "cellules": 1
+     }
+    ],
+    "min": 13.703790664672852,
+    "max": 28.019981384277344
+   },
+   "incertitude": {
+    "file": "incertitude_krigeage.tif",
+    "image": "variantes/exponential_external_incertitude.png",
+    "label": "Écart-type de krigeage",
+    "unit": "°C",
+    "bounds": [
+     [
+      30.852648191841748,
+      -8.618192705950007
+     ],
+     [
+      31.70678265488851,
+      -7.10854037424776
+     ]
+    ],
+    "legend": [
+     {
+      "min": 0.0,
+      "max": 0.25,
+      "color": "#d3dade",
+      "cellules": 128
+     },
+     {
+      "min": 0.25,
+      "max": 0.5,
+      "color": "#cbd3d8",
+      "cellules": 2455
+     },
+     {
+      "min": 0.5,
+      "max": 0.75,
+      "color": "#c2cbd1",
+      "cellules": 3366
+     },
+     {
+      "min": 0.75,
+      "max": 1.0,
+      "color": "#bac3cb",
+      "cellules": 3419
+     },
+     {
+      "min": 1.0,
+      "max": 1.25,
+      "color": "#b1bcc4",
+      "cellules": 2518
+     },
+     {
+      "min": 1.25,
+      "max": 1.5,
+      "color": "#a8b4be",
+      "cellules": 2850
+     },
+     {
+      "min": 1.5,
+      "max": 1.75,
+      "color": "#a0adb7",
+      "cellules": 2536
+     },
+     {
+      "min": 1.75,
+      "max": 2.0,
+      "color": "#97a5b1",
+      "cellules": 1980
+     },
+     {
+      "min": 2.0,
+      "max": 2.25,
+      "color": "#8f9eaa",
+      "cellules": 1430
+     },
+     {
+      "min": 2.25,
+      "max": 2.5,
+      "color": "#8696a4",
+      "cellules": 1039
+     },
+     {
+      "min": 2.5,
+      "max": 2.75,
+      "color": "#7e8e9d",
+      "cellules": 718
+     },
+     {
+      "min": 2.75,
+      "max": 3.0,
+      "color": "#758697",
+      "cellules": 576
+     },
+     {
+      "min": 3.0,
+      "max": 3.25,
+      "color": "#6d7f90",
+      "cellules": 364
+     },
+     {
+      "min": 3.25,
+      "max": 3.5,
+      "color": "#64778a",
+      "cellules": 263
+     },
+     {
+      "min": 3.5,
+      "max": 3.75,
+      "color": "#5c7083",
+      "cellules": 175
+     },
+     {
+      "min": 3.75,
+      "max": 4.0,
+      "color": "#53687d",
+      "cellules": 99
+     },
+     {
+      "min": 4.0,
+      "max": 4.25,
+      "color": "#4a6176",
+      "cellules": 56
+     },
+     {
+      "min": 4.25,
+      "max": 4.5,
+      "color": "#425970",
+      "cellules": 27
+     },
+     {
+      "min": 4.5,
+      "max": 4.75,
+      "color": "#395169",
+      "cellules": 13
+     },
+     {
+      "min": 4.75,
+      "max": 5.0,
+      "color": "#314a63",
+      "cellules": 1
+     }
+    ],
+    "min": 0.05388364940881729,
+    "max": 4.765750885009766
+   }
+  },
+  "gaussian_external": {
+   "nom": "Krigeage à dérive externe (X–Y + altitude), gaussien",
+   "retenu": false,
+   "temperature": {
+    "file": "temperature_estimee.tif",
+    "image": "variantes/gaussian_external_temperature.png",
+    "label": "LST diurne estimée",
+    "unit": "°C",
+    "bounds": [
+     [
+      30.852648191841748,
+      -8.618192705950007
+     ],
+     [
+      31.70678265488851,
+      -7.10854037424776
+     ]
+    ],
+    "legend": [
+     {
+      "min": 13.0,
+      "max": 14.0,
+      "color": "#10092d",
+      "cellules": 1
+     },
+     {
+      "min": 14.0,
+      "max": 15.0,
+      "color": "#240c4f",
+      "cellules": 40
+     },
+     {
+      "min": 15.0,
+      "max": 16.0,
+      "color": "#3d0965",
+      "cellules": 136
+     },
+     {
+      "min": 16.0,
+      "max": 17.0,
+      "color": "#540f6d",
+      "cellules": 304
+     },
+     {
+      "min": 17.0,
+      "max": 18.0,
+      "color": "#6a176e",
+      "cellules": 738
+     },
+     {
+      "min": 18.0,
+      "max": 19.0,
+      "color": "#801f6c",
+      "cellules": 1568
+     },
+     {
+      "min": 19.0,
+      "max": 20.0,
+      "color": "#972766",
+      "cellules": 2120
+     },
+     {
+      "min": 20.0,
+      "max": 21.0,
+      "color": "#ad305d",
+      "cellules": 2683
+     },
+     {
+      "min": 21.0,
+      "max": 22.0,
+      "color": "#c13a50",
+      "cellules": 2867
+     },
+     {
+      "min": 22.0,
+      "max": 23.0,
+      "color": "#d44842",
+      "cellules": 2521
+     },
+     {
+      "min": 23.0,
+      "max": 24.0,
+      "color": "#e45a31",
+      "cellules": 2380
+     },
+     {
+      "min": 24.0,
+      "max": 25.0,
+      "color": "#f06f20",
+      "cellules": 2477
+     },
+     {
+      "min": 25.0,
+      "max": 26.0,
+      "color": "#f8870e",
+      "cellules": 2868
+     },
+     {
+      "min": 26.0,
+      "max": 27.0,
+      "color": "#fca108",
+      "cellules": 2221
+     },
+     {
+      "min": 27.0,
+      "max": 28.0,
+      "color": "#fbbc21",
+      "cellules": 1089
+     }
+    ],
+    "min": 13.973451614379883,
+    "max": 27.70005226135254
+   },
+   "incertitude": {
+    "file": "incertitude_krigeage.tif",
+    "image": "variantes/gaussian_external_incertitude.png",
+    "label": "Écart-type de krigeage",
+    "unit": "°C",
+    "bounds": [
+     [
+      30.852648191841748,
+      -8.618192705950007
+     ],
+     [
+      31.70678265488851,
+      -7.10854037424776
+     ]
+    ],
+    "legend": [
+     {
+      "min": 0.25,
+      "max": 0.5,
+      "color": "#cbd3d8",
+      "cellules": 3028
+     },
+     {
+      "min": 0.5,
+      "max": 0.75,
+      "color": "#c2cbd1",
+      "cellules": 3906
+     },
+     {
+      "min": 0.75,
+      "max": 1.0,
+      "color": "#bac3cb",
+      "cellules": 2522
+     },
+     {
+      "min": 1.0,
+      "max": 1.25,
+      "color": "#b1bcc4",
+      "cellules": 2449
+     },
+     {
+      "min": 1.25,
+      "max": 1.5,
+      "color": "#a8b4be",
+      "cellules": 2955
+     },
+     {
+      "min": 1.5,
+      "max": 1.75,
+      "color": "#a0adb7",
+      "cellules": 2520
+     },
+     {
+      "min": 1.75,
+      "max": 2.0,
+      "color": "#97a5b1",
+      "cellules": 1945
+     },
+     {
+      "min": 2.0,
+      "max": 2.25,
+      "color": "#8f9eaa",
+      "cellules": 1426
+     },
+     {
+      "min": 2.25,
+      "max": 2.5,
+      "color": "#8696a4",
+      "cellules": 1017
+     },
+     {
+      "min": 2.5,
+      "max": 2.75,
+      "color": "#7e8e9d",
+      "cellules": 711
+     },
+     {
+      "min": 2.75,
+      "max": 3.0,
+      "color": "#758697",
+      "cellules": 561
+     },
+     {
+      "min": 3.0,
+      "max": 3.25,
+      "color": "#6d7f90",
+      "cellules": 353
+     },
+     {
+      "min": 3.25,
+      "max": 3.5,
+      "color": "#64778a",
+      "cellules": 255
+     },
+     {
+      "min": 3.5,
+      "max": 3.75,
+      "color": "#5c7083",
+      "cellules": 177
+     },
+     {
+      "min": 3.75,
+      "max": 4.0,
+      "color": "#53687d",
+      "cellules": 95
+     },
+     {
+      "min": 4.0,
+      "max": 4.25,
+      "color": "#4a6176",
+      "cellules": 52
+     },
+     {
+      "min": 4.25,
+      "max": 4.5,
+      "color": "#425970",
+      "cellules": 27
+     },
+     {
+      "min": 4.5,
+      "max": 4.75,
+      "color": "#395169",
+      "cellules": 13
+     },
+     {
+      "min": 4.75,
+      "max": 5.0,
+      "color": "#314a63",
+      "cellules": 1
+     }
+    ],
+    "min": 0.41588330268859863,
+    "max": 4.772149562835693
+   }
+  },
+  "linear_external": {
+   "nom": "Krigeage à dérive externe (X–Y + altitude), linéaire",
+   "retenu": false,
+   "temperature": {
+    "file": "temperature_estimee.tif",
+    "image": "variantes/linear_external_temperature.png",
+    "label": "LST diurne estimée",
+    "unit": "°C",
+    "bounds": [
+     [
+      30.852648191841748,
+      -8.618192705950007
+     ],
+     [
+      31.70678265488851,
+      -7.10854037424776
+     ]
+    ],
+    "legend": [
+     {
+      "min": 15.0,
+      "max": 16.0,
+      "color": "#3d0965",
+      "cellules": 1
+     },
+     {
+      "min": 16.0,
+      "max": 17.0,
+      "color": "#540f6d",
+      "cellules": 58
+     },
+     {
+      "min": 17.0,
+      "max": 18.0,
+      "color": "#6a176e",
+      "cellules": 239
+     },
+     {
+      "min": 18.0,
+      "max": 19.0,
+      "color": "#801f6c",
+      "cellules": 680
+     },
+     {
+      "min": 19.0,
+      "max": 20.0,
+      "color": "#972766",
+      "cellules": 1836
+     },
+     {
+      "min": 20.0,
+      "max": 21.0,
+      "color": "#ad305d",
+      "cellules": 2680
+     },
+     {
+      "min": 21.0,
+      "max": 22.0,
+      "color": "#c13a50",
+      "cellules": 3253
+     },
+     {
+      "min": 22.0,
+      "max": 23.0,
+      "color": "#d44842",
+      "cellules": 3134
+     },
+     {
+      "min": 23.0,
+      "max": 24.0,
+      "color": "#e45a31",
+      "cellules": 2491
+     },
+     {
+      "min": 24.0,
+      "max": 25.0,
+      "color": "#f06f20",
+      "cellules": 3171
+     },
+     {
+      "min": 25.0,
+      "max": 26.0,
+      "color": "#f8870e",
+      "cellules": 3333
+     },
+     {
+      "min": 26.0,
+      "max": 27.0,
+      "color": "#fca108",
+      "cellules": 2658
+     },
+     {
+      "min": 27.0,
+      "max": 28.0,
+      "color": "#fbbc21",
+      "cellules": 479
+     }
+    ],
+    "min": 15.902597427368164,
+    "max": 27.438438415527344
+   },
+   "incertitude": {
+    "file": "incertitude_krigeage.tif",
+    "image": "variantes/linear_external_incertitude.png",
+    "label": "Écart-type de krigeage",
+    "unit": "°C",
+    "bounds": [
+     [
+      30.852648191841748,
+      -8.618192705950007
+     ],
+     [
+      31.70678265488851,
+      -7.10854037424776
+     ]
+    ],
+    "legend": [
+     {
+      "min": 0.5,
+      "max": 0.75,
+      "color": "#c2cbd1",
+      "cellules": 2078
+     },
+     {
+      "min": 0.75,
+      "max": 1.0,
+      "color": "#bac3cb",
+      "cellules": 8080
+     },
+     {
+      "min": 1.0,
+      "max": 1.25,
+      "color": "#b1bcc4",
+      "cellules": 2967
+     },
+     {
+      "min": 1.25,
+      "max": 1.5,
+      "color": "#a8b4be",
+      "cellules": 3042
+     },
+     {
+      "min": 1.5,
+      "max": 1.75,
+      "color": "#a0adb7",
+      "cellules": 2553
+     },
+     {
+      "min": 1.75,
+      "max": 2.0,
+      "color": "#97a5b1",
+      "cellules": 1743
+     },
+     {
+      "min": 2.0,
+      "max": 2.25,
+      "color": "#8f9eaa",
+      "cellules": 1225
+     },
+     {
+      "min": 2.25,
+      "max": 2.5,
+      "color": "#8696a4",
+      "cellules": 854
+     },
+     {
+      "min": 2.5,
+      "max": 2.75,
+      "color": "#7e8e9d",
+      "cellules": 618
+     },
+     {
+      "min": 2.75,
+      "max": 3.0,
+      "color": "#758697",
+      "cellules": 366
+     },
+     {
+      "min": 3.0,
+      "max": 3.25,
+      "color": "#6d7f90",
+      "cellules": 231
+     },
+     {
+      "min": 3.25,
+      "max": 3.5,
+      "color": "#64778a",
+      "cellules": 143
+     },
+     {
+      "min": 3.5,
+      "max": 3.75,
+      "color": "#5c7083",
+      "cellules": 71
+     },
+     {
+      "min": 3.75,
+      "max": 4.0,
+      "color": "#53687d",
+      "cellules": 30
+     },
+     {
+      "min": 4.0,
+      "max": 4.25,
+      "color": "#4a6176",
+      "cellules": 12
+     }
+    ],
+    "min": 0.722661554813385,
+    "max": 4.205258369445801
+   }
+  }
+ }
+}

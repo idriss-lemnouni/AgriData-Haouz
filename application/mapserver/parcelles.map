@@ -1,0 +1,29 @@
+# Bonus : les parcelles en WMS. MapServer lit le même fichier que Flask, en lecture seule.
+MAP
+  EXTENT -17.5 20.5 -0.9 36.1
+  UNITS DD
+  PROJECTION "init=epsg:4326" END
+  WEB
+    METADATA
+      "wms_title" "AgriParcelles - parcelles (WMS)"
+      "wms_onlineresource" "http://localhost/cgi-bin/mapserv.exe?map=parcelles&"
+      "wms_enable_request" "GetCapabilities GetMap"
+      # Leaflet demande du EPSG:3857 ; les données sont en 4326 : MapServer reprojette.
+      "wms_srs" "EPSG:4326 EPSG:3857"
+    END
+  END
+  LAYER
+    NAME "parcelles"
+    TYPE POLYGON
+    # OGR (GDAL) sait lire une table SpatiaLite.
+    CONNECTIONTYPE OGR
+    CONNECTION "../data/agriparcelles.sqlite"
+    DATA "parcelles"
+    PROJECTION "init=epsg:4326" END
+    METADATA "wms_title" "Parcelles" END
+    CLASS
+      # Contour orange et remplissage semi-transparent, différent de la couche GeoJSON jaune.
+      STYLE COLOR 255 152 0 OPACITY 40 OUTLINECOLOR 230 81 0 WIDTH 2 END
+    END
+  END
+END
