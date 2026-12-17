@@ -88,7 +88,7 @@ The image shows the 15 surveyed parcels in natural-colour Sentinel-2 L2A, April 
 
 ## Run it
 
-**Requirements.** Windows 10 or 11 with Docker Desktop on WSL 2, 8 GiB for the Docker VM, preferably on an SSD. Python 3.11 or later on the host for acquisition, checks and reports.
+**Requirements.** Windows 10 or 11 with Docker Desktop on WSL 2, 8 GiB for the Docker VM, preferably on an SSD. Python 3.12 or later on the host for acquisition, checks and reports (`scripts/livrables.py` uses 3.12 f-string syntax; the API container runs 3.11).
 
 ```powershell
 Copy-Item .env.example .env        # optional: database password, Earth Engine project
